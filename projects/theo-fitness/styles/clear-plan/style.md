@@ -1,6 +1,6 @@
 # Clear Plan
 
-Calm, exact and honest, with the next step impossible to miss.
+Simple, patient and encouraging, with the next step impossible to miss.
 
 **Why:** serves `one-job-today` and `forgiving-streak`. The market is loud video cards and long lists. Clear Plan is a quiet grid, with the job, the time and the streak in plain type, and a jade accent no competitor uses.
 
@@ -8,7 +8,7 @@ Calm, exact and honest, with the next step impossible to miss.
 A strict grid, with a top bar, then the job, then three choices in a row. Small radii, no shadows, clear dividers. Desktop uses a left sidebar with Today, Move, Progress, and a main column with the week and the session list beside it.
 
 ## Type
-Bricolage Grotesque display, tight and clear, for headings and the timer. Figtree body, plain and readable. Mono for labels, times and XP, so numbers line up.
+Schibsted Grotesk display, tight and clear, for headings and the timer. Public Sans body, plain and readable. Mono for labels, times and XP, so numbers line up.
 
 ## Colour
 Near white background with a hint of green, white cards, jade accent for the Start button and the timer. Done uses blue, so done and accent are never the same thing.

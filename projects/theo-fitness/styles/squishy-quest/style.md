@@ -1,8 +1,8 @@
 # Squishy Quest
 
-Warm, soft and playful, like a game to start, not a workout.
+Bright, soft and playful, like a game to start, not a workout.
 
-**Why:** serves `one-job-today` and `start-in-one-tap`. The market is loud and young, with bright blue, pink and yellow video cards. Squishy Quest keeps the playfulness, but puts one job, one Start button and one move at a time first, with a magenta accent no competitor uses.
+**Why:** serves `one-job-today` and `start-in-one-tap`. The market is loud and young, with bright blue, pink and yellow video cards. Squishy Quest keeps the playfulness, but puts one job, one Start button and one move at a time first, with a vermilion accent no competitor uses.
 
 ## Layout
 One column on phone, with the guide at the top, the job card next, and three choices below. Large rounded cards, generous space, nothing crowded. Desktop adds a side panel with the guide, the streak and the week, and the main column stays narrow and centred.
@@ -11,10 +11,10 @@ One column on phone, with the guide at the top, the job card next, and three cho
 Nunito display, heavy and round, for headings and the timer. DM Sans body, plain and easy to read. Numbers in the timer use the display font, large and bold. No uppercase headings, no jargon.
 
 ## Colour
-Soft pink paper background, white cards, magenta accent for the Start button and the timer. XP and the streak use jade green, so done and accent are never the same thing.
+Soft pink paper background, white cards, vermilion accent for the Start button and the timer. XP and the streak use jade green, so done and accent are never the same thing.
 
 ## Components
-- **Primary button** (`start-button-says-next`): full width, pill shaped, magenta, white text, in the thumb zone. Label says the session and the time, for example Start Squishy Quest 10.
+- **Primary button** (`start-button-says-next`): full width, pill shaped, vermilion, white text, in the thumb zone. Label says the session and the time, for example Start Squishy Quest 10.
   ```html
   <button class="primary">Start Squishy Quest 10</button>
   <p class="terms">10 minutes · 6 moves · 50 XP</p>
@@ -46,7 +46,7 @@ Soft pink paper background, white cards, magenta accent for the Start button and
   ```css
   .streak { display:inline-block; padding:var(--space-2) var(--space-3); border-radius:var(--radius-pill); background:var(--color-accent-soft); color:var(--color-text); font-size:var(--text-sm); }
   ```
-- **Week strip** (`progress-in-minutes`): seven dots, done days filled in jade, today in magenta, rest days plain.
+- **Week strip** (`progress-in-minutes`): seven dots, done days filled in jade, today in vermilion, rest days plain.
   ```html
   <ol class="week"><li class="done">Mon</li><li>Sun</li></ol>
   ```

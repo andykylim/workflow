@@ -8,13 +8,15 @@
       "audience": "Children aged 4 to 10, and their parents and teachers, who want short movement videos",
       "brand": {
         "colors": [
-          "#1e5bff",
-          "#ffd23f",
-          "#ff5a5a",
+          "#000000",
+          "#a855f7",
           "#ffffff",
-          "#1a1a1a"
+          "#7328ff",
+          "#18181b"
         ],
-        "fonts": [],
+        "fonts": [
+          "Montserrat"
+        ],
         "logo": "images/gonoodle-logo.jpg",
         "measured": {
           "app": [
@@ -23,6 +25,17 @@
             "#ffffff",
             "#180030",
             "#ff3078"
+          ],
+          "site": [
+            "#000000",
+            "#a855f7",
+            "#ffffff",
+            "#7328ff",
+            "#18181b"
+          ],
+          "accent": "#a855f7",
+          "fonts": [
+            "Montserrat"
           ]
         }
       },
@@ -62,18 +75,30 @@
           "source": "store"
         },
         {
-          "caption": "Dance video card with bright colours and characters",
+          "caption": "Throwback songs, Jump! and Dynamite dance video cards",
           "device": "phone",
           "file": "images/gonoodle-2.png",
           "moment": "session",
           "source": "store"
         },
         {
-          "caption": "Counting and movement video card",
+          "caption": "New videos added weekly, Guacamole and Hello 2.0 video cards",
           "device": "phone",
           "file": "images/gonoodle-3.png",
-          "moment": "session",
+          "moment": "choosing",
           "source": "store"
+        },
+        {
+          "file": "images/gonoodle-site-phone.jpg",
+          "source": "site",
+          "device": "phone",
+          "caption": "Website"
+        },
+        {
+          "file": "images/gonoodle-site-desktop.jpg",
+          "source": "site",
+          "device": "desktop",
+          "caption": "Website"
         }
       ],
       "sources": [
@@ -98,12 +123,17 @@
       "audience": "Children aged 7 to 14, with parents, teachers and coaches, who want a workout to follow",
       "brand": {
         "colors": [
-          "#f2f2ee",
-          "#0f1e3a",
-          "#2f7df6",
-          "#ff7a1a"
+          "#ffffff",
+          "#ff7a00",
+          "#2d3e4d",
+          "#131b28",
+          "#6a7783"
         ],
-        "fonts": [],
+        "fonts": [
+          "Avenir Roman",
+          "Avenir Next",
+          "Gotham Book"
+        ],
         "logo": "images/sworkit-logo.jpg",
         "measured": {
           "app": [
@@ -112,6 +142,19 @@
             "#304848",
             "#000000",
             "#d8d8d8"
+          ],
+          "site": [
+            "#ffffff",
+            "#ff7a00",
+            "#2d3e4d",
+            "#131b28",
+            "#6a7783"
+          ],
+          "accent": "#ff7a00",
+          "fonts": [
+            "Avenir Roman",
+            "Avenir Next",
+            "Gotham Book"
           ]
         }
       },
@@ -152,18 +195,30 @@
           "source": "store"
         },
         {
-          "caption": "Workout list with strength and cardio cards",
+          "caption": "Weekly progress, 97 of 150 minutes and 2 of 3 workouts, with today's activity",
           "device": "phone",
           "file": "images/sworkit-2.jpg",
-          "moment": "session",
+          "moment": "progress",
           "source": "store"
         },
         {
-          "caption": "Weekly progress with minutes and sessions",
+          "caption": "Personalise your workout, create custom workouts or select ready-made plans",
           "device": "phone",
           "file": "images/sworkit-3.jpg",
-          "moment": "progress",
+          "moment": "choosing",
           "source": "store"
+        },
+        {
+          "file": "images/sworkit-site-phone.jpg",
+          "source": "site",
+          "device": "phone",
+          "caption": "Website"
+        },
+        {
+          "file": "images/sworkit-site-desktop.jpg",
+          "source": "site",
+          "device": "desktop",
+          "caption": "Website"
         }
       ],
       "sources": [
@@ -189,13 +244,16 @@
       "audience": "Young children and their parents, who want calm, story led yoga and mindfulness",
       "brand": {
         "colors": [
-          "#ff5fa2",
-          "#2ec4b6",
-          "#ffd23f",
           "#ffffff",
-          "#2b2b2b"
+          "#fd8673",
+          "#4b67ae",
+          "#343b4f",
+          "#555d70"
         ],
-        "fonts": [],
+        "fonts": [
+          "Poppins",
+          "Outfit"
+        ],
         "logo": "images/cosmic-logo.jpg",
         "measured": {
           "app": [
@@ -204,6 +262,18 @@
             "#000000",
             "#60d8a8",
             "#3060a8"
+          ],
+          "site": [
+            "#ffffff",
+            "#fd8673",
+            "#4b67ae",
+            "#343b4f",
+            "#555d70"
+          ],
+          "accent": "#fd8673",
+          "fonts": [
+            "Poppins",
+            "Outfit"
           ]
         }
       },
@@ -248,18 +318,30 @@
           "source": "store"
         },
         {
-          "caption": "Adventure list with Super Mario yoga adventure",
+          "caption": "Rapunzel yoga adventure detail, with an Up Next list including Super Mario",
           "device": "phone",
           "file": "images/cosmic-2.jpg",
+          "moment": "session",
+          "source": "store"
+        },
+        {
+          "caption": "Sleep adventures list, Help your kids sleep well, with a parent survey quote",
+          "device": "phone",
+          "file": "images/cosmic-3.jpg",
           "moment": "choosing",
           "source": "store"
         },
         {
-          "caption": "Yoga adventure video with the presenter and characters",
+          "file": "images/cosmic-site-phone.jpg",
+          "source": "site",
           "device": "phone",
-          "file": "images/cosmic-3.jpg",
-          "moment": "session",
-          "source": "store"
+          "caption": "Website"
+        },
+        {
+          "file": "images/cosmic-site-desktop.jpg",
+          "source": "site",
+          "device": "desktop",
+          "caption": "Website"
         }
       ],
       "sources": [
@@ -284,13 +366,16 @@
       "audience": "Anyone learning a language, including children, who will open an app for a few minutes a day",
       "brand": {
         "colors": [
-          "#58cc02",
-          "#ff9600",
-          "#1cb0f6",
           "#ffffff",
-          "#3c3c3c"
+          "#777777",
+          "#58cc02",
+          "#4b4b4b",
+          "#1cb0f6"
         ],
-        "fonts": [],
+        "fonts": [
+          "duolingo-sans",
+          "feather"
+        ],
         "logo": "images/duolingo-logo.jpg",
         "measured": {
           "app": [
@@ -299,6 +384,18 @@
             "#d878ff",
             "#00d8a8",
             "#d8d8d8"
+          ],
+          "site": [
+            "#ffffff",
+            "#777777",
+            "#58cc02",
+            "#4b4b4b",
+            "#1cb0f6"
+          ],
+          "accent": null,
+          "fonts": [
+            "duolingo-sans",
+            "feather"
           ]
         }
       },
@@ -338,18 +435,30 @@
           "source": "store"
         },
         {
-          "caption": "Lesson path with XP and levels",
+          "caption": "Short lesson question, select the correct image, milk, with a progress bar and 25 XP",
           "device": "phone",
           "file": "images/duolingo-2.jpg",
-          "moment": "progress",
+          "moment": "session",
           "source": "store"
         },
         {
-          "caption": "Short lesson screen with a question and answers",
+          "caption": "Chess puzzle lesson, move here to checkmate",
           "device": "phone",
           "file": "images/duolingo-3.jpg",
           "moment": "session",
           "source": "store"
+        },
+        {
+          "file": "images/duolingo-site-phone.jpg",
+          "source": "site",
+          "device": "phone",
+          "caption": "Website"
+        },
+        {
+          "file": "images/duolingo-site-desktop.jpg",
+          "source": "site",
+          "device": "desktop",
+          "caption": "Website"
         }
       ],
       "sources": [
@@ -375,13 +484,14 @@
       "audience": "Pokemon fans of all ages, including 11 year olds, who will walk to play",
       "brand": {
         "colors": [
-          "#1a1a2e",
-          "#ffcb05",
-          "#2a75bb",
-          "#ff5350",
-          "#ffffff"
+          "#0c1c3e",
+          "#ffffff",
+          "#000000",
+          "#0061af"
         ],
-        "fonts": [],
+        "fonts": [
+          "lato"
+        ],
         "logo": "images/pokemon-logo.jpg",
         "measured": {
           "app": [
@@ -390,6 +500,16 @@
             "#483048",
             "#3078a8",
             "#784878"
+          ],
+          "site": [
+            "#0c1c3e",
+            "#ffffff",
+            "#000000",
+            "#0061af"
+          ],
+          "accent": null,
+          "fonts": [
+            "lato"
           ]
         }
       },
@@ -423,18 +543,30 @@
           "source": "store"
         },
         {
-          "caption": "Catch screen with a Pokemon in the wild",
+          "caption": "Win Max Battles, battle screen with a Max Meter and Flash Cannon",
           "device": "phone",
           "file": "images/pokemon-2.png",
           "moment": "session",
           "source": "store"
         },
         {
-          "caption": "Raid and collection screen",
+          "caption": "Raid with Trainers, Gardevoir CP 2949 and Kyurem CP 56009, 223 seconds left",
           "device": "phone",
           "file": "images/pokemon-3.png",
           "moment": "progress",
           "source": "store"
+        },
+        {
+          "file": "images/pokemon-site-phone.jpg",
+          "source": "site",
+          "device": "phone",
+          "caption": "Website"
+        },
+        {
+          "file": "images/pokemon-site-desktop.jpg",
+          "source": "site",
+          "device": "desktop",
+          "caption": "Website"
         }
       ],
       "sources": [
@@ -459,13 +591,17 @@
       "audience": "Anyone who wants to move to music, including children and families at home",
       "brand": {
         "colors": [
-          "#2b0a4a",
-          "#ff2e9a",
-          "#ffd23f",
+          "#5a178d",
           "#ffffff",
-          "#7b2ff7"
+          "#626262",
+          "#00fcff",
+          "#d5127a"
         ],
-        "fonts": [],
+        "fonts": [
+          "OpenSans SemiBold",
+          "OpenSans Regular",
+          "Just Dance Regular"
+        ],
         "logo": "images/justdance-logo.jpg",
         "measured": {
           "app": [
@@ -474,6 +610,19 @@
             "#480060",
             "#303090",
             "#ffffff"
+          ],
+          "site": [
+            "#5a178d",
+            "#ffffff",
+            "#626262",
+            "#00fcff",
+            "#d5127a"
+          ],
+          "accent": null,
+          "fonts": [
+            "OpenSans SemiBold",
+            "OpenSans Regular",
+            "Just Dance Regular"
           ]
         }
       },
@@ -515,25 +664,37 @@
       },
       "screenshots": [
         {
-          "caption": "Unleash your inner dancer, with song cards",
+          "caption": "Unleash your inner dancer, with song and playlist cards",
           "device": "phone",
           "file": "images/justdance-1.jpg",
           "moment": "choosing",
           "source": "store"
         },
         {
-          "caption": "Dance screen with a dancer to follow",
+          "caption": "Song list, dance to 400 plus songs, including the hottest hits",
           "device": "phone",
           "file": "images/justdance-2.jpg",
-          "moment": "session",
+          "moment": "choosing",
           "source": "store"
         },
         {
-          "caption": "Song list with difficulty and length",
+          "caption": "Fresh content every month, Poker Face dance screen with a Dance button",
           "device": "phone",
           "file": "images/justdance-3.jpg",
           "moment": "session",
           "source": "store"
+        },
+        {
+          "file": "images/justdance-site-phone.jpg",
+          "source": "site",
+          "device": "phone",
+          "caption": "Website"
+        },
+        {
+          "file": "images/justdance-site-desktop.jpg",
+          "source": "site",
+          "device": "desktop",
+          "caption": "Website"
         }
       ],
       "sources": [
@@ -1004,7 +1165,7 @@
       "moment": "session",
       "aspect": "layout",
       "title": "One move at a time, with the next move beneath it",
-      "observed": "Sworkit shows one exercise with a timer and a next exercise beneath it. Cosmic Kids shows one presenter doing one pose at a time. Just Dance shows one dancer to copy, with the next move in the routine. No screen in the screenshots shows a long list of exercises at once.",
+      "observed": "The screenshots here are lists and progress, not a session in progress: Sworkit-2 shows weekly progress, Cosmic-3 shows a sleep adventures list, Just Dance-2 shows a song list. None of them shows one move at a time, which is the gap this product fills.",
       "seenIn": [
         "sworkit",
         "cosmic",
@@ -1015,7 +1176,7 @@
         "images/cosmic-3.jpg",
         "images/justdance-2.jpg"
       ],
-      "verdict": "works",
+      "verdict": "fails",
       "evidence": [
         {
           "kind": "convergence",
@@ -1033,7 +1194,7 @@
       "moment": "session",
       "aspect": "component",
       "title": "The timer is the biggest number during a session",
-      "observed": "Sworkit puts a large interval timer at the top of the workout, with the exercise name beneath it. Duolingo puts the lesson progress bar at the top, with the question beneath it. Just Dance puts the score and the dancer first, with no timer visible.",
+      "observed": "None of the three shows a large timer in a session. Sworkit-2 shows weekly progress with no timer, Duolingo-3 shows a chess puzzle with no timer, Just Dance-2 shows a song list with no timer.",
       "seenIn": [
         "sworkit",
         "duolingo",
@@ -1044,7 +1205,7 @@
         "images/duolingo-3.jpg",
         "images/justdance-2.jpg"
       ],
-      "verdict": "works",
+      "verdict": "fails",
       "evidence": [
         {
           "kind": "convergence",
@@ -1062,16 +1223,16 @@
       "moment": "session",
       "aspect": "component",
       "title": "How to do it is shown, not written in a paragraph",
-      "observed": "Sworkit Kids uses children to demonstrate each exercise in video. Cosmic Kids has Jaime doing the pose on screen. Just Dance has a dancer to copy. None of the three asks a child to read a long instruction first.",
+      "observed": "Cosmic Kids shows Jaime doing the pose on screen in the Rapunzel adventure. Just Dance shows dancers on stage in the Poker Face screen. GoNoodle shows dancers in the Jump! and Dynamite videos. None of the three asks a child to read a long instruction first.",
       "seenIn": [
         "sworkit",
         "cosmic",
         "justdance"
       ],
       "shots": [
-        "images/sworkit-2.jpg",
-        "images/cosmic-3.jpg",
-        "images/justdance-2.jpg"
+        "images/cosmic-2.jpg",
+        "images/justdance-3.jpg",
+        "images/gonoodle-2.png"
       ],
       "verdict": "works",
       "evidence": [
@@ -1287,7 +1448,7 @@
         "pokemon"
       ],
       "shots": [
-        "images/sworkit-3.jpg",
+        "images/sworkit-2.jpg",
         "images/duolingo-2.jpg",
         "images/pokemon-3.png"
       ],
@@ -1318,7 +1479,7 @@
       "shots": [
         "images/gonoodle-2.png",
         "images/cosmic-3.jpg",
-        "images/sworkit-3.jpg"
+        "images/sworkit-2.jpg"
       ],
       "verdict": "fails",
       "evidence": [
@@ -1338,7 +1499,7 @@
       "moment": "session",
       "aspect": "layout",
       "title": "A character or a real person leads, not a menu",
-      "observed": "Cosmic Kids has Jaime leading every adventure, with characters from the story on screen. Duolingo has Duo the owl on the home screen and in lessons. Pokemon GO has a buddy Pokemon that travels with you. GoNoodle has presenters in character, Banana Banana Meatball.",
+      "observed": "Cosmic Kids has Jaime leading every adventure, with characters from the story on screen. Pokemon GO has a buddy Pokemon that travels with you. GoNoodle has presenters in character, Banana Banana Meatball.",
       "seenIn": [
         "cosmic",
         "duolingo",
@@ -1347,7 +1508,6 @@
       ],
       "shots": [
         "images/cosmic-1.jpg",
-        "images/duolingo-1.jpg",
         "images/pokemon-1.png",
         "images/gonoodle-1.png"
       ],
