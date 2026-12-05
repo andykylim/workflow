@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");
+
+:root {
+  --color-bg: #eef4ff;
+  --color-surface: #ffffff;
+  --color-surface-2: #dbe8ff;
+  --color-text: #101828;
+  --color-text-muted: #5b6b8a;
+  --color-border: #c7d6f5;
+  --color-accent: #1e5bff;
+  --color-accent-text: #eef4ff;
+  --color-accent-soft: #dbe8ff;
+  --color-positive: #58cc02;
+  --color-negative: #ff5350;
+  --color-chart-1: #1e5bff;
+  --color-chart-2: #101828;
+  --color-chart-3: #ff5fa2;
+  --color-chart-4: #ffd23f;
+
+  --font-display: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --weight-body: 400;
+  --weight-strong: 600;
+  --weight-display: 600;
+  --case-display: none;
+  --tracking-display: -0.035em;
+  --leading-tight: 1.05;
+  --leading-body: 1.5;
+
+  --text-xs: 0.6875rem;
+  --text-sm: 0.8125rem;
+  --text-md: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2.125rem;
+  --text-3xl: 3rem;
+  --text-4xl: 4.5rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+  --shadow-sm: none;
+  --shadow-md: 0 1px 2px color-mix(in srgb, var(--color-text) 6%, transparent);
+}

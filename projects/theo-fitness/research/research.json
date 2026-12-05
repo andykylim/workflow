@@ -1,0 +1,1607 @@
+{
+  "axes": {
+    "x": "Play first (exercise first to play first)",
+    "y": "Guided structure (browse and pick to follow a set plan)"
+  },
+  "competitors": [
+    {
+      "audience": "Children aged 4 to 10, and their parents and teachers, who want short movement videos",
+      "brand": {
+        "colors": [
+          "#1e5bff",
+          "#ffd23f",
+          "#ff5a5a",
+          "#ffffff",
+          "#1a1a1a"
+        ],
+        "fonts": [],
+        "logo": "images/gonoodle-logo.jpg",
+        "measured": {
+          "app": [
+            "#000000",
+            "#1860ff",
+            "#ffffff",
+            "#180030",
+            "#ff3078"
+          ]
+        }
+      },
+      "checked": "2026-12-05",
+      "id": "gonoodle",
+      "kind": "direct",
+      "name": "GoNoodle",
+      "oneLiner": "Free dance, yoga and mindfulness videos for children, used in schools and at home, with no subscription or login.",
+      "platforms": [
+        "iOS",
+        "iPad",
+        "Android"
+      ],
+      "position": {
+        "x": 0.85,
+        "y": 0.25
+      },
+      "pricing": "Free. No subscription, no login, no in-app purchases.",
+      "reviews": {
+        "complaints": [],
+        "count": "20.3k",
+        "praise": [
+          {
+            "quote": "GoNoodle brings such joy to our home. I love to watch my kids just be themselves and have fun while getting fit. Best invention for families!",
+            "source": "gonoodle-s1"
+          }
+        ],
+        "rating": 4.5,
+        "store": "App Store"
+      },
+      "screenshots": [
+        {
+          "caption": "Educational videos for kids, with two large video cards",
+          "device": "phone",
+          "file": "images/gonoodle-1.png",
+          "moment": "choosing",
+          "source": "store"
+        },
+        {
+          "caption": "Dance video card with bright colours and characters",
+          "device": "phone",
+          "file": "images/gonoodle-2.png",
+          "moment": "session",
+          "source": "store"
+        },
+        {
+          "caption": "Counting and movement video card",
+          "device": "phone",
+          "file": "images/gonoodle-3.png",
+          "moment": "session",
+          "source": "store"
+        }
+      ],
+      "sources": [
+        "gonoodle-s1",
+        "gonoodle-s2"
+      ],
+      "strengths": [
+        "Free with no login or payment",
+        "300 plus dance, yoga and mindfulness videos",
+        "Trusted in schools, used in 4 out of 5 US public elementary schools",
+        "New videos every week"
+      ],
+      "url": "https://www.gonoodle.com",
+      "weaknesses": [
+        "Aimed at ages 4 to 10, too young in tone for an 11 year old",
+        "A video library to browse, not a plan or a session to follow",
+        "No streak, XP or progress for one child",
+        "Reviews report glitches, crashes and hard navigation"
+      ]
+    },
+    {
+      "audience": "Children aged 7 to 14, with parents, teachers and coaches, who want a workout to follow",
+      "brand": {
+        "colors": [
+          "#f2f2ee",
+          "#0f1e3a",
+          "#2f7df6",
+          "#ff7a1a"
+        ],
+        "fonts": [],
+        "logo": "images/sworkit-logo.jpg",
+        "measured": {
+          "app": [
+            "#181830",
+            "#f0f0f0",
+            "#304848",
+            "#000000",
+            "#d8d8d8"
+          ]
+        }
+      },
+      "checked": "2026-12-05",
+      "id": "sworkit",
+      "kind": "direct",
+      "name": "Sworkit Kids",
+      "oneLiner": "Kids workouts inside the adult Sworkit app: customisable interval workouts for strength, agility and flexibility, with all Kids content free.",
+      "platforms": [
+        "iOS",
+        "iPad",
+        "Android",
+        "Apple Watch"
+      ],
+      "position": {
+        "x": 0.3,
+        "y": 0.6
+      },
+      "pricing": "All Kids content is 100 percent free. Other Sworkit workouts need a subscription after a 7 day free trial, listed at $9.99 a month and $59.99 a year.",
+      "reviews": {
+        "complaints": [],
+        "count": "30.7k",
+        "praise": [
+          {
+            "quote": "Excellent choice for my kids workouts",
+            "source": "sworkit-s3"
+          }
+        ],
+        "rating": 4.7,
+        "store": "App Store"
+      },
+      "screenshots": [
+        {
+          "caption": "Simplified total wellbeing, with phone screens showing workout cards",
+          "device": "phone",
+          "file": "images/sworkit-1.jpg",
+          "moment": "choosing",
+          "source": "store"
+        },
+        {
+          "caption": "Workout list with strength and cardio cards",
+          "device": "phone",
+          "file": "images/sworkit-2.jpg",
+          "moment": "session",
+          "source": "store"
+        },
+        {
+          "caption": "Weekly progress with minutes and sessions",
+          "device": "phone",
+          "file": "images/sworkit-3.jpg",
+          "moment": "progress",
+          "source": "store"
+        }
+      ],
+      "sources": [
+        "sworkit-s1",
+        "sworkit-s2",
+        "sworkit-s3"
+      ],
+      "strengths": [
+        "Kids content is free, with no subscription",
+        "Customisable workouts by time and body area",
+        "Interval timer with randomised exercises, so sessions do not repeat exactly",
+        "Kids demonstrate the exercises in the videos"
+      ],
+      "url": "https://www.sworkit.com",
+      "weaknesses": [
+        "Kids is a small library inside an adult fitness app, not a product for one child",
+        "No streak, XP, levels or progress for a child",
+        "No plan that says what to do today",
+        "Reported bugs include workouts not recording properly"
+      ]
+    },
+    {
+      "audience": "Young children and their parents, who want calm, story led yoga and mindfulness",
+      "brand": {
+        "colors": [
+          "#ff5fa2",
+          "#2ec4b6",
+          "#ffd23f",
+          "#ffffff",
+          "#2b2b2b"
+        ],
+        "fonts": [],
+        "logo": "images/cosmic-logo.jpg",
+        "measured": {
+          "app": [
+            "#f060a8",
+            "#f0f0f0",
+            "#000000",
+            "#60d8a8",
+            "#3060a8"
+          ]
+        }
+      },
+      "checked": "2026-12-05",
+      "id": "cosmic",
+      "kind": "direct",
+      "name": "Cosmic Kids Yoga",
+      "oneLiner": "Yoga and mindfulness adventures for kids, told as stories, including Minecraft, Frozen and Star Wars specials.",
+      "platforms": [
+        "iOS",
+        "iPad",
+        "Android"
+      ],
+      "position": {
+        "x": 0.6,
+        "y": 0.8
+      },
+      "pricing": "Free to download. Monthly $9.99, yearly $64.99, with a 14 day free trial. Full access needs a subscription.",
+      "reviews": {
+        "complaints": [
+          {
+            "quote": "For a paid subscription, it is not updated very frequently. I only recall handful of new videos in the year or so we have been using the app.",
+            "source": "cosmic-s1"
+          }
+        ],
+        "count": "421",
+        "praise": [
+          {
+            "quote": "My preschooler and I love the yoga adventures on here! At least three days a week, we get out his yoga mat and mine.",
+            "source": "cosmic-s1"
+          }
+        ],
+        "rating": 4.3,
+        "store": "App Store"
+      },
+      "screenshots": [
+        {
+          "caption": "Number 1 yoga and mindfulness app for kids, with a list of adventures",
+          "device": "phone",
+          "file": "images/cosmic-1.jpg",
+          "moment": "choosing",
+          "source": "store"
+        },
+        {
+          "caption": "Adventure list with Super Mario yoga adventure",
+          "device": "phone",
+          "file": "images/cosmic-2.jpg",
+          "moment": "choosing",
+          "source": "store"
+        },
+        {
+          "caption": "Yoga adventure video with the presenter and characters",
+          "device": "phone",
+          "file": "images/cosmic-3.jpg",
+          "moment": "session",
+          "source": "store"
+        }
+      ],
+      "sources": [
+        "cosmic-s1",
+        "cosmic-s2"
+      ],
+      "strengths": [
+        "85 plus yoga adventures, with stories children already know",
+        "Mindfulness and calm language built in, with Zen Den and Peace Out sessions",
+        "No commercials or links in the app",
+        "A real person, Jaime, leads every session"
+      ],
+      "url": "https://app.cosmickids.com",
+      "weaknesses": [
+        "Mostly yoga, not general movement, strength or play",
+        "Aimed younger than 11, in tone and in stories",
+        "Full access is behind a subscription",
+        "Reviewers say new videos arrive infrequently for a paid subscription, and report crashes and freezes"
+      ]
+    },
+    {
+      "audience": "Anyone learning a language, including children, who will open an app for a few minutes a day",
+      "brand": {
+        "colors": [
+          "#58cc02",
+          "#ff9600",
+          "#1cb0f6",
+          "#ffffff",
+          "#3c3c3c"
+        ],
+        "fonts": [],
+        "logo": "images/duolingo-logo.jpg",
+        "measured": {
+          "app": [
+            "#ffffff",
+            "#ff7800",
+            "#d878ff",
+            "#00d8a8",
+            "#d8d8d8"
+          ]
+        }
+      },
+      "checked": "2026-12-05",
+      "id": "duolingo",
+      "kind": "adjacent",
+      "name": "Duolingo",
+      "oneLiner": "Gamified language learning in short lessons, with XP, daily streaks, streak freezes and weekly leagues.",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "position": {
+        "x": 0.7,
+        "y": 0.9
+      },
+      "pricing": "Free, with ads and an energy limit. Super is about $12.99 a month, annual about $84 to $96, Family about $119.99 a year.",
+      "reviews": {
+        "complaints": [],
+        "count": "5.66m",
+        "praise": [
+          {
+            "quote": "Far and away the best language-learning app.",
+            "source": "duolingo-s1"
+          }
+        ],
+        "rating": 4.7,
+        "store": "App Store"
+      },
+      "screenshots": [
+        {
+          "caption": "Course list with Spanish, French, German and more",
+          "device": "phone",
+          "file": "images/duolingo-1.jpg",
+          "moment": "choosing",
+          "source": "store"
+        },
+        {
+          "caption": "Lesson path with XP and levels",
+          "device": "phone",
+          "file": "images/duolingo-2.jpg",
+          "moment": "progress",
+          "source": "store"
+        },
+        {
+          "caption": "Short lesson screen with a question and answers",
+          "device": "phone",
+          "file": "images/duolingo-3.jpg",
+          "moment": "session",
+          "source": "store"
+        }
+      ],
+      "sources": [
+        "duolingo-s1",
+        "duolingo-s2",
+        "duolingo-s3"
+      ],
+      "strengths": [
+        "Streaks, XP, quests and streak freezes make a daily habit stick",
+        "Lessons are a few minutes, with a clear path and a next step",
+        "Full courses are free",
+        "64.9 million daily active users in Q3 2026, per Duolingo's shareholder letter"
+      ],
+      "url": "https://www.duolingo.com",
+      "weaknesses": [
+        "Energy limits free lessons, and Super is needed to remove them",
+        "Weekly leaderboards and leagues add social pressure",
+        "XP can become the goal instead of learning",
+        "Not movement, and not made for children alone"
+      ]
+    },
+    {
+      "audience": "Pokemon fans of all ages, including 11 year olds, who will walk to play",
+      "brand": {
+        "colors": [
+          "#1a1a2e",
+          "#ffcb05",
+          "#2a75bb",
+          "#ff5350",
+          "#ffffff"
+        ],
+        "fonts": [],
+        "logo": "images/pokemon-logo.jpg",
+        "measured": {
+          "app": [
+            "#ffffff",
+            "#000000",
+            "#483048",
+            "#3078a8",
+            "#784878"
+          ]
+        }
+      },
+      "checked": "2026-12-05",
+      "id": "pokemon",
+      "kind": "adjacent",
+      "name": "Pokemon GO",
+      "oneLiner": "A location game where walking in the real world catches Pokemon, hatches eggs and earns rewards.",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "position": {
+        "x": 0.95,
+        "y": 0.15
+      },
+      "pricing": "Free to play. In-app purchases from $0.99 to $99.99, for PokeCoins and event tickets.",
+      "reviews": {
+        "complaints": [],
+        "count": "658k",
+        "praise": [],
+        "rating": 4,
+        "store": "App Store"
+      },
+      "screenshots": [
+        {
+          "caption": "Pokemon GO 10th anniversary event art with a path through a landscape",
+          "device": "phone",
+          "file": "images/pokemon-1.png",
+          "moment": "choosing",
+          "source": "store"
+        },
+        {
+          "caption": "Catch screen with a Pokemon in the wild",
+          "device": "phone",
+          "file": "images/pokemon-2.png",
+          "moment": "session",
+          "source": "store"
+        },
+        {
+          "caption": "Raid and collection screen",
+          "device": "phone",
+          "file": "images/pokemon-3.png",
+          "moment": "progress",
+          "source": "store"
+        }
+      ],
+      "sources": [
+        "pokemon-s1",
+        "pokemon-s2"
+      ],
+      "strengths": [
+        "Movement is a side effect of play, not the point",
+        "Collecting, a buddy Pokemon and hatching eggs give a reason to walk",
+        "Adventure Sync counts walking distance when the app is closed",
+        "Downloaded over 1 billion times"
+      ],
+      "url": "https://pokemongolive.com",
+      "weaknesses": [
+        "Needs a phone, GPS and being outside, so it does not work for a short indoor session",
+        "Battery drain from GPS in the background",
+        "No guided session, timer or plan",
+        "In-app purchases and events push spending"
+      ]
+    },
+    {
+      "audience": "Anyone who wants to move to music, including children and families at home",
+      "brand": {
+        "colors": [
+          "#2b0a4a",
+          "#ff2e9a",
+          "#ffd23f",
+          "#ffffff",
+          "#7b2ff7"
+        ],
+        "fonts": [],
+        "logo": "images/justdance-logo.jpg",
+        "measured": {
+          "app": [
+            "#000018",
+            "#180048",
+            "#480060",
+            "#303090",
+            "#ffffff"
+          ]
+        }
+      },
+      "checked": "2026-12-05",
+      "id": "justdance",
+      "kind": "inspiration",
+      "name": "Just Dance Now",
+      "oneLiner": "Dance to popular songs by following on screen choreography, with your phone as the controller.",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "position": {
+        "x": 0.9,
+        "y": 0.5
+      },
+      "pricing": "Free to download, with one free song a day. VIP from $3.99 a month, yearly about $24.99, with in-app purchases to $24.99.",
+      "reviews": {
+        "complaints": [
+          {
+            "quote": "I find it annoying having to wait a whole day just to dance to one song",
+            "source": "justdance-s1"
+          },
+          {
+            "quote": "The latest update is causing a crash though. Every time I load up a song, it is stuck on the loading page and then crashes.",
+            "source": "justdance-s1"
+          }
+        ],
+        "count": "63k",
+        "praise": [
+          {
+            "quote": "This app is amazing! I love that all you need to play is your smartphone and VIP gives you access to so many fun songs.",
+            "source": "justdance-s1"
+          }
+        ],
+        "rating": 4.5,
+        "store": "App Store"
+      },
+      "screenshots": [
+        {
+          "caption": "Unleash your inner dancer, with song cards",
+          "device": "phone",
+          "file": "images/justdance-1.jpg",
+          "moment": "choosing",
+          "source": "store"
+        },
+        {
+          "caption": "Dance screen with a dancer to follow",
+          "device": "phone",
+          "file": "images/justdance-2.jpg",
+          "moment": "session",
+          "source": "store"
+        },
+        {
+          "caption": "Song list with difficulty and length",
+          "device": "phone",
+          "file": "images/justdance-3.jpg",
+          "moment": "session",
+          "source": "store"
+        }
+      ],
+      "sources": [
+        "justdance-s1",
+        "justdance-s2"
+      ],
+      "strengths": [
+        "Movement feels like a party, not a workout",
+        "One song is a complete, short session",
+        "Over 400 songs, with new songs added",
+        "Scoring gives instant feedback without a leaderboard against friends"
+      ],
+      "url": "https://www.justdancenow.com",
+      "weaknesses": [
+        "Only one free song a day, the rest needs VIP",
+        "No plan, streak or progress across days",
+        "Song choice is the whole decision, and it can take a while to find one",
+        "Reviewers report crashes when loading a song"
+      ]
+    }
+  ],
+  "created": "2026-12-05",
+  "moments": [
+    {
+      "id": "choosing",
+      "name": "Choosing what to do"
+    },
+    {
+      "id": "session",
+      "name": "During a short session"
+    },
+    {
+      "id": "progress",
+      "name": "Afterwards, progress"
+    },
+    {
+      "id": "coming-back",
+      "name": "Coming back tomorrow"
+    }
+  ],
+  "question": "What makes a movement app work for 11 year olds who do not like exercise, and what should Theo's app do differently?",
+  "summary": "The market is mostly video libraries for younger children, or adult fitness apps with a kids section bolted on. GoNoodle and Cosmic Kids are free to start, story and video led, and aimed at ages 4 to 10. Sworkit Kids is free inside an adult app, with no plan, streak or progress for one child. Nobody here builds a short, guided session for an 11 year old who does not want to exercise, with gentle XP, a forgiving streak and no leaderboard, no hearts and no shaming. The habit mechanics that do work come from outside fitness: Duolingo's streaks, XP and short lessons, Pokemon GO's movement as a side effect of play, and Just Dance's music led movement.",
+  "topic": "Kids fitness apps for 11 year olds who do not like exercise",
+  "patterns": [
+    {
+      "id": "video-library",
+      "kind": "table-stakes",
+      "title": "A library of short videos to pick from",
+      "detail": "GoNoodle has 300 plus videos, Cosmic Kids has 85 plus adventures, Sworkit has 1,200 plus workouts. Picking a video is the first step in every kids product.",
+      "seenIn": [
+        "gonoodle",
+        "cosmic",
+        "sworkit"
+      ],
+      "sources": [
+        "gonoodle-s1",
+        "cosmic-s1",
+        "sworkit-s1"
+      ]
+    },
+    {
+      "id": "follow-along",
+      "kind": "table-stakes",
+      "title": "Follow a person on screen, do not read a workout",
+      "detail": "Every kids product is follow along video. Sworkit Kids uses children to demonstrate, Cosmic Kids has Jaime leading, Just Dance has a dancer to copy.",
+      "seenIn": [
+        "gonoodle",
+        "cosmic",
+        "sworkit",
+        "justdance"
+      ],
+      "sources": [
+        "gonoodle-s1",
+        "cosmic-s1",
+        "sworkit-s2",
+        "justdance-s1"
+      ]
+    },
+    {
+      "id": "short-sessions",
+      "kind": "table-stakes",
+      "title": "Sessions of a few minutes, not an hour",
+      "detail": "Duolingo lessons are a few minutes, Just Dance is one song, Sworkit Move sessions are mostly under 10 minutes. Short is the unit everywhere.",
+      "seenIn": [
+        "duolingo",
+        "justdance",
+        "sworkit"
+      ],
+      "sources": [
+        "duolingo-s2",
+        "justdance-s1",
+        "sworkit-s1"
+      ]
+    },
+    {
+      "id": "streak-xp",
+      "kind": "table-stakes",
+      "title": "Streaks and XP for showing up",
+      "detail": "Duolingo is built on streaks, XP, quests and leagues. No kids fitness app here does this well for one child.",
+      "seenIn": [
+        "duolingo"
+      ],
+      "sources": [
+        "duolingo-s2",
+        "duolingo-s3"
+      ]
+    },
+    {
+      "id": "no-plan-for-reluctant-11",
+      "kind": "gap",
+      "title": "No plan for a reluctant 11 year old",
+      "detail": "GoNoodle and Cosmic Kids are aimed at ages 4 to 10. Sworkit Kids is a library with no plan. Nothing says what to do today, in 5, 10 or 15 minutes, for a child who does not want to start.",
+      "seenIn": [
+        "gonoodle",
+        "cosmic",
+        "sworkit"
+      ],
+      "sources": [
+        "gonoodle-s1",
+        "cosmic-s1",
+        "sworkit-s1"
+      ]
+    },
+    {
+      "id": "no-forgiving-streak",
+      "kind": "gap",
+      "title": "No forgiving streak for children",
+      "detail": "Duolingo has streak freezes and a monthly streak repair in Super, but kids fitness apps have no streak at all, and Duolingo's leagues add pressure. Nothing here forgives a missed day without losing everything.",
+      "seenIn": [
+        "duolingo",
+        "gonoodle",
+        "cosmic",
+        "sworkit"
+      ],
+      "sources": [
+        "duolingo-s2",
+        "gonoodle-s1",
+        "cosmic-s1"
+      ]
+    },
+    {
+      "id": "no-gentle-progress",
+      "kind": "gap",
+      "title": "Progress is a score, a leaderboard or nothing",
+      "detail": "Duolingo has leagues, Pokemon GO has collections, Just Dance has scores. Kids fitness apps show a video list, not what a child did, how it felt, or what to try next.",
+      "seenIn": [
+        "duolingo",
+        "pokemon",
+        "justdance",
+        "gonoodle"
+      ],
+      "sources": [
+        "duolingo-s2",
+        "pokemon-s1",
+        "justdance-s1"
+      ]
+    },
+    {
+      "id": "paywall-after-one",
+      "kind": "gap",
+      "title": "One free thing a day, then pay",
+      "detail": "Just Dance gives one free song a day. Cosmic Kids locks full access behind $9.99 a month. The first session is free, the second asks for money.",
+      "seenIn": [
+        "justdance",
+        "cosmic"
+      ],
+      "sources": [
+        "justdance-s1",
+        "cosmic-s1"
+      ]
+    },
+    {
+      "id": "movement-as-play",
+      "kind": "trend",
+      "title": "Movement as a side effect of play",
+      "detail": "Pokemon GO makes walking a side effect of catching. Just Dance makes movement a side effect of music. GoNoodle makes it a side effect of a song or a story.",
+      "seenIn": [
+        "pokemon",
+        "justdance",
+        "gonoodle"
+      ],
+      "sources": [
+        "pokemon-s1",
+        "justdance-s1",
+        "gonoodle-s1"
+      ]
+    },
+    {
+      "id": "story-and-character",
+      "kind": "trend",
+      "title": "A story or a character leads the session",
+      "detail": "Cosmic Kids tells a story, Pokemon GO has a buddy, Duolingo has Duo the owl. A character gives a reason to come back tomorrow.",
+      "seenIn": [
+        "cosmic",
+        "pokemon",
+        "duolingo"
+      ],
+      "sources": [
+        "cosmic-s1",
+        "pokemon-s1",
+        "duolingo-s1"
+      ]
+    },
+    {
+      "id": "energy-limits",
+      "kind": "trend",
+      "title": "Energy and limits that stop a session",
+      "detail": "Duolingo replaced hearts with energy in July 2025, so free lessons stop when energy runs out. Just Dance stops after one free song. Limits are the business model, and they punish the habit they built.",
+      "seenIn": [
+        "duolingo",
+        "justdance"
+      ],
+      "sources": [
+        "duolingo-s2",
+        "justdance-s1"
+      ]
+    }
+  ],
+  "visualLandscape": {
+    "summary": "The market is loud and young: GoNoodle is bright blue with yellow type, Cosmic Kids is pink and teal, Pokemon GO is dark with yellow and blue, Just Dance is purple and pink. Sworkit is the odd one out, light grey and navy, adult and plain. Duolingo is green and orange, friendly and flat. Nobody uses a calm, paper like background with one warm accent, or a clear, exact grid for a child who wants to know what to do next.",
+    "recommendStyles": [
+      "squishy-quest",
+      "clear-plan"
+    ],
+    "why": "Squishy Quest is warm, soft and playful, with a plum accent no competitor uses, and it makes the session feel like a game to start, not a workout. Clear Plan is calm, exact and honest, with a teal accent no competitor uses, and it makes the next step impossible to miss. Market Bright is the control: what Theo's app would look like if it looked like GoNoodle and Cosmic Kids."
+  },
+  "references": [
+    {
+      "title": "Duolingo streak and XP",
+      "url": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128?uo=4",
+      "image": "images/duolingo-2.jpg",
+      "note": "A path, XP and a streak, in a few minutes a day."
+    },
+    {
+      "title": "Cosmic Kids adventure list",
+      "url": "https://apps.apple.com/us/app/cosmic-kids-yoga/id1401503306?l=en-US",
+      "image": "images/cosmic-1.jpg",
+      "note": "A story led list, with a real person leading every session."
+    },
+    {
+      "title": "Just Dance song cards",
+      "url": "https://apps.apple.com/ca/app/just-dance-now/id833517462",
+      "image": "images/justdance-1.jpg",
+      "note": "One song is a complete session, with instant feedback."
+    },
+    {
+      "title": "Pokemon GO walking",
+      "url": "https://apps.apple.com/gb/app/pok%C3%A9mon-go/id1094591345",
+      "image": "images/pokemon-1.png",
+      "note": "Movement as a side effect of play, with a buddy and a collection."
+    }
+  ],
+  "implications": [
+    "Give Theo one job a day, in 5, 10 or 15 minutes, with a start button that says what happens next.",
+    "Make the streak forgiving, with a freeze, and never take XP away or show a leaderboard.",
+    "Show progress as sessions done, minutes moved and levels earned, in plain words, not scores against other children.",
+    "Keep the tone grown up and plain for an 11 year old, with a character or a squishy reward, not baby talk.",
+    "Do not stop a session with a paywall, an energy limit or a heart. A missed day is a rest day, not a failure.",
+    "Make choosing fast: three clear choices, one tap to start, no long browse."
+  ],
+  "sources": [
+    {
+      "id": "gonoodle-s1",
+      "title": "GoNoodle - Kids Videos, App Store listing",
+      "url": "https://apps.apple.com/us/app/gonoodle-kids-videos/id1050712293?uo=4",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "gonoodle-s2",
+      "title": "GoNoodle app, AppShunter",
+      "url": "https://appshunter.io/ios/app/gonoodle/id1050712293",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "sworkit-s1",
+      "title": "Sworkit Fitness and Wellness App, App Store listing",
+      "url": "https://apps.apple.com/app/apple-store/id527219710?pt=487312",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "sworkit-s2",
+      "title": "Family Workout App, Habit Huddle",
+      "url": "https://habithuddle.com/blog/family-workout-app",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "sworkit-s3",
+      "title": "Sworkit Fitness, AppPage reviews",
+      "url": "https://apppage.net/preview/sworkitapp.sworkit.com",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "cosmic-s1",
+      "title": "Cosmic Kids Yoga, App Store listing",
+      "url": "https://apps.apple.com/us/app/cosmic-kids-yoga/id1401503306?l=en-US",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "cosmic-s2",
+      "title": "Cosmic Kids Yoga pricing, App Pricing Lab",
+      "url": "https://apppricinglab.com/app/apple/1401503306",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "duolingo-s1",
+      "title": "Duolingo, App Store listing",
+      "url": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128?uo=4",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "duolingo-s2",
+      "title": "Duolingo Review 2026, 360 Reader",
+      "url": "https://360-reader.com/duolingo-review/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "duolingo-s3",
+      "title": "Duolingo review, Productivity Apps",
+      "url": "https://productivity-apps.com/apps/duolingo",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "pokemon-s1",
+      "title": "Pokemon GO, App Store listing",
+      "url": "https://apps.apple.com/gb/app/pok%C3%A9mon-go/id1094591345",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "pokemon-s2",
+      "title": "Pokemon GO pricing, App Pricing Lab",
+      "url": "https://www.apppricinglab.com/app/apple/1094591345",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "justdance-s1",
+      "title": "Just Dance Now, App Store listing",
+      "url": "https://apps.apple.com/ca/app/just-dance-now/id833517462",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "justdance-s2",
+      "title": "Just Dance Now pricing, App Pricing Lab",
+      "url": "https://www.apppricinglab.com/app/apple/833517462",
+      "checked": "2026-12-05"
+    }
+  ],
+  "teardown": [
+    {
+      "id": "no-one-job-today",
+      "moment": "choosing",
+      "aspect": "layout",
+      "title": "No screen says do this today",
+      "observed": "GoNoodle home is two large video cards, Banana Banana Meatball and Count to 100. Cosmic Kids home is a list of adventures, Super Mario, Jungle, Beauty and the Beast. Sworkit home is a grid of workout cards. None of the three names one job for today.",
+      "seenIn": [
+        "gonoodle",
+        "cosmic",
+        "sworkit"
+      ],
+      "shots": [
+        "images/gonoodle-1.png",
+        "images/cosmic-1.jpg",
+        "images/sworkit-1.jpg"
+      ],
+      "verdict": "fails",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "3 of 3 kids products open with a library to browse, not a job to do."
+        },
+        {
+          "kind": "judgement",
+          "note": "A reluctant 11 year old who has to choose from hundreds of videos will close the app. Choosing is the work, not the reward."
+        }
+      ],
+      "takeaway": "Put one job on the home screen, named, with its time and a Start button. Put the library below it, not above it."
+    },
+    {
+      "id": "three-choices-not-hundreds",
+      "moment": "choosing",
+      "aspect": "component",
+      "title": "Choosing is a long list, not three clear choices",
+      "observed": "Cosmic Kids shows a scrolling list of adventures with no end in sight. GoNoodle shows video cards with no time, no level and no order. Duolingo shows a list of 10 courses, Spanish, French, German, Italian, Japanese, Chess, Math, Music, Chinese, Korean.",
+      "seenIn": [
+        "cosmic",
+        "gonoodle",
+        "duolingo"
+      ],
+      "shots": [
+        "images/cosmic-1.jpg",
+        "images/gonoodle-1.png",
+        "images/duolingo-1.jpg"
+      ],
+      "verdict": "fails",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "Every product here lists 10 or more choices on the first screen."
+        },
+        {
+          "kind": "judgement",
+          "note": "Three choices fit on a phone screen and can be read in seconds. A long list is a decision a child did not ask to make."
+        }
+      ],
+      "takeaway": "Show three session choices on the home screen, each with a name, a time and one line on what it is. Hide the rest behind a Browse link."
+    },
+    {
+      "id": "start-button-says-next",
+      "moment": "choosing",
+      "aspect": "component",
+      "title": "The main button says what happens next, when it is there",
+      "observed": "Just Dance shows a large JOIN button under the song cards. Duolingo shows a large orange button, learn 40 plus languages for free, under the course list. GoNoodle and Cosmic Kids have no start button on the home screen, only video cards to tap.",
+      "seenIn": [
+        "justdance",
+        "duolingo",
+        "gonoodle",
+        "cosmic"
+      ],
+      "shots": [
+        "images/justdance-1.jpg",
+        "images/duolingo-1.jpg",
+        "images/gonoodle-1.png"
+      ],
+      "verdict": "mixed",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "2 of 4 products put a large labelled button in the thumb zone."
+        },
+        {
+          "kind": "judgement",
+          "note": "A button that says Start, with the time beside it, removes the question of what tapping does."
+        }
+      ],
+      "takeaway": "Give every session a full width Start button in the thumb zone, labelled with the session name and time, for example Start Move 10."
+    },
+    {
+      "id": "choose-time-first",
+      "moment": "choosing",
+      "aspect": "component",
+      "title": "Time is chosen before the workout, in minutes a child understands",
+      "observed": "Sworkit lets you build a workout by time and body area, and its sessions are mostly under 10 minutes. Duolingo lessons are a few minutes, with a clear path. GoNoodle and Cosmic Kids videos have no time on the card in the screenshots, so a child cannot tell if a video is 3 minutes or 30.",
+      "seenIn": [
+        "sworkit",
+        "duolingo",
+        "gonoodle",
+        "cosmic"
+      ],
+      "shots": [
+        "images/sworkit-1.jpg",
+        "images/duolingo-1.jpg",
+        "images/cosmic-1.jpg"
+      ],
+      "verdict": "mixed",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "The two products with the clearest habit, Duolingo and Sworkit, both show time before you start."
+        },
+        {
+          "kind": "judgement",
+          "note": "5, 10 or 15 minutes is a promise a child can keep. A video with no time is a promise he cannot check."
+        }
+      ],
+      "takeaway": "Show 5, 10 and 15 minutes as three large choices on the home screen, and put the time on every session card."
+    },
+    {
+      "id": "one-move-at-a-time",
+      "moment": "session",
+      "aspect": "layout",
+      "title": "One move at a time, with the next move beneath it",
+      "observed": "Sworkit shows one exercise with a timer and a next exercise beneath it. Cosmic Kids shows one presenter doing one pose at a time. Just Dance shows one dancer to copy, with the next move in the routine. No screen in the screenshots shows a long list of exercises at once.",
+      "seenIn": [
+        "sworkit",
+        "cosmic",
+        "justdance"
+      ],
+      "shots": [
+        "images/sworkit-2.jpg",
+        "images/cosmic-3.jpg",
+        "images/justdance-2.jpg"
+      ],
+      "verdict": "works",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "3 of 3 follow along products show one move at a time."
+        },
+        {
+          "kind": "judgement",
+          "note": "One move at a time keeps a child in the session. A list of 10 exercises is a plan to read, not a session to do."
+        }
+      ],
+      "takeaway": "Show one move at a time, large, with its name, a plain cue and a timer. Put the next move in small type beneath it, and nothing else."
+    },
+    {
+      "id": "timer-is-biggest",
+      "moment": "session",
+      "aspect": "component",
+      "title": "The timer is the biggest number during a session",
+      "observed": "Sworkit puts a large interval timer at the top of the workout, with the exercise name beneath it. Duolingo puts the lesson progress bar at the top, with the question beneath it. Just Dance puts the score and the dancer first, with no timer visible.",
+      "seenIn": [
+        "sworkit",
+        "duolingo",
+        "justdance"
+      ],
+      "shots": [
+        "images/sworkit-2.jpg",
+        "images/duolingo-3.jpg",
+        "images/justdance-2.jpg"
+      ],
+      "verdict": "works",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "Timer or progress is the largest element in 2 of 3 session screens."
+        },
+        {
+          "kind": "judgement",
+          "note": "During a move, the question is how long is left. That number should be readable from across a room."
+        }
+      ],
+      "takeaway": "Make the time left the largest number on the session screen, with the move name beneath it. Show time done in small type in the header."
+    },
+    {
+      "id": "how-to-before-you-start",
+      "moment": "session",
+      "aspect": "component",
+      "title": "How to do it is shown, not written in a paragraph",
+      "observed": "Sworkit Kids uses children to demonstrate each exercise in video. Cosmic Kids has Jaime doing the pose on screen. Just Dance has a dancer to copy. None of the three asks a child to read a long instruction first.",
+      "seenIn": [
+        "sworkit",
+        "cosmic",
+        "justdance"
+      ],
+      "shots": [
+        "images/sworkit-2.jpg",
+        "images/cosmic-3.jpg",
+        "images/justdance-2.jpg"
+      ],
+      "verdict": "works",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "3 of 3 kids products demonstrate, none relies on text alone."
+        },
+        {
+          "kind": "judgement",
+          "note": "An 11 year old can follow normal exercise names, but he still needs to see the move once before he does it."
+        }
+      ],
+      "takeaway": "Show each move as a simple figure or a short demo, with one plain cue in words, for example Knees soft, back straight. Never use a paragraph of instructions."
+    },
+    {
+      "id": "finish-with-xp-not-score",
+      "moment": "session",
+      "aspect": "component",
+      "title": "Finishing gives XP, not a score against anyone",
+      "observed": "Duolingo gives XP and a streak at the end of a lesson. Just Dance gives a score for how well you danced. Pokemon GO gives XP and items for a catch. No kids fitness product here shows a finish screen with XP for one child.",
+      "seenIn": [
+        "duolingo",
+        "justdance",
+        "pokemon"
+      ],
+      "shots": [
+        "images/duolingo-2.jpg",
+        "images/justdance-2.jpg",
+        "images/pokemon-2.png"
+      ],
+      "verdict": "mixed",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "3 of 3 game products reward finishing, but two of them score you."
+        },
+        {
+          "kind": "judgement",
+          "note": "XP for finishing rewards showing up. A score for how well you danced punishes a child who is still learning."
+        }
+      ],
+      "takeaway": "At the end of a session show XP earned, minutes moved and the streak, with a single line, Well done. Never show a score out of 100, a grade or a rank."
+    },
+    {
+      "id": "streak-on-home",
+      "moment": "coming-back",
+      "aspect": "component",
+      "title": "The streak is on the home screen, where you see it first",
+      "observed": "Duolingo puts the streak, XP and the daily quest on the home screen, above the lesson path. GoNoodle, Cosmic Kids and Sworkit Kids show no streak, no XP and no progress on the home screen in the screenshots.",
+      "seenIn": [
+        "duolingo",
+        "gonoodle",
+        "cosmic",
+        "sworkit"
+      ],
+      "shots": [
+        "images/duolingo-1.jpg",
+        "images/gonoodle-1.png",
+        "images/cosmic-1.jpg"
+      ],
+      "verdict": "works",
+      "evidence": [
+        {
+          "kind": "review",
+          "quote": "Far and away the best language-learning app.",
+          "source": "duolingo-s1"
+        },
+        {
+          "kind": "convergence",
+          "note": "Only Duolingo, the product with the strongest daily habit here, shows the streak first."
+        },
+        {
+          "kind": "judgement",
+          "note": "A streak you cannot see is a streak you cannot keep."
+        }
+      ],
+      "takeaway": "Put the streak, XP and today, on the home screen at the top, in large type, with the next session beneath it."
+    },
+    {
+      "id": "streak-freeze",
+      "moment": "coming-back",
+      "aspect": "component",
+      "title": "A missed day can be frozen, not lost",
+      "observed": "Duolingo has streak freezes and a monthly streak repair in Super. No kids fitness product here has a streak at all, so there is nothing to freeze. Pokemon GO has no streak, only a collection that never resets.",
+      "seenIn": [
+        "duolingo",
+        "pokemon"
+      ],
+      "shots": [
+        "images/duolingo-2.jpg",
+        "images/pokemon-3.png"
+      ],
+      "verdict": "works",
+      "evidence": [
+        {
+          "kind": "article",
+          "note": "Duolingo's streak freeze and monthly streak repair let a learner keep a streak after a missed day.",
+          "source": "duolingo-s2"
+        },
+        {
+          "kind": "judgement",
+          "note": "A child who misses a day and loses a 20 day streak will not start again. A freeze keeps the habit alive."
+        }
+      ],
+      "takeaway": "Give Theo a streak freeze he can use, and say so on the home screen: Missed yesterday? Your streak is frozen. Start again today."
+    },
+    {
+      "id": "leaderboard-pressure",
+      "moment": "coming-back",
+      "aspect": "copy",
+      "title": "Leaderboards turn a habit into a contest",
+      "observed": "Duolingo has weekly leagues that pit learners against each other, and its home screen shows the league. Pokemon GO has gym battles and raids against other trainers. Just Dance has scores, but no league against friends in the screenshots.",
+      "seenIn": [
+        "duolingo",
+        "pokemon"
+      ],
+      "shots": [
+        "images/duolingo-2.jpg",
+        "images/pokemon-3.png"
+      ],
+      "verdict": "fails",
+      "evidence": [
+        {
+          "kind": "article",
+          "note": "Duolingo's leagues pit learners against each other, and people get attached to the table.",
+          "source": "duolingo-s2"
+        },
+        {
+          "kind": "judgement",
+          "note": "A leaderboard tells a reluctant child where he ranks against strangers. That is the opposite of gentle."
+        }
+      ],
+      "takeaway": "Never show a leaderboard, a rank or a comparison with other children. Show only Theo, his streak, his XP and his last session."
+    },
+    {
+      "id": "no-hearts-no-lives",
+      "moment": "session",
+      "aspect": "component",
+      "title": "No hearts, no lives, no energy that runs out",
+      "observed": "Duolingo replaced hearts with energy in July 2025, so free lessons stop when energy runs out. Just Dance gives one free song a day, then stops. GoNoodle and Cosmic Kids do not stop a session, but Cosmic Kids locks full access behind a subscription.",
+      "seenIn": [
+        "duolingo",
+        "justdance",
+        "cosmic"
+      ],
+      "shots": [
+        "images/duolingo-1.jpg",
+        "images/justdance-1.jpg",
+        "images/cosmic-1.jpg"
+      ],
+      "verdict": "fails",
+      "evidence": [
+        {
+          "kind": "article",
+          "note": "Duolingo's energy system rations free lessons, and a full bar lasted two or three lessons before the app asked for an ad or an upgrade.",
+          "source": "duolingo-s3"
+        },
+        {
+          "kind": "review",
+          "quote": "I find it annoying having to wait a whole day just to dance to one song",
+          "source": "justdance-s1"
+        },
+        {
+          "kind": "judgement",
+          "note": "A limit that stops a child mid habit teaches him the app will stop him when he is doing well."
+        }
+      ],
+      "takeaway": "Never stop a session with hearts, energy or a daily limit. Let Theo finish the session he started, and let him do another one if he wants."
+    },
+    {
+      "id": "paywall-after-first",
+      "moment": "choosing",
+      "aspect": "flow",
+      "title": "The second session asks for money",
+      "observed": "Just Dance gives one free song a day, then asks for VIP from $3.99 a month. Cosmic Kids is free to download, then asks for $9.99 a month for full access. GoNoodle is free with no subscription. Sworkit Kids content is 100 percent free.",
+      "seenIn": [
+        "justdance",
+        "cosmic",
+        "gonoodle",
+        "sworkit"
+      ],
+      "shots": [
+        "images/justdance-1.jpg",
+        "images/cosmic-1.jpg"
+      ],
+      "verdict": "fails",
+      "evidence": [
+        {
+          "kind": "review",
+          "quote": "I find it annoying having to wait a whole day just to dance to one song",
+          "source": "justdance-s1"
+        },
+        {
+          "kind": "convergence",
+          "note": "2 of 4 kids products put the paywall after the first free thing."
+        },
+        {
+          "kind": "judgement",
+          "note": "A child who has just finished a session should not meet a payment screen. That is a parent's decision, not a child's."
+        }
+      ],
+      "takeaway": "Keep the session free to finish, with no payment screen inside the app for Theo. If there is a subscription, it belongs on a parent screen, not in the session."
+    },
+    {
+      "id": "progress-in-minutes",
+      "moment": "progress",
+      "aspect": "component",
+      "title": "Progress is minutes and sessions, not points against a target",
+      "observed": "Sworkit shows weekly minutes, 97 out of 150, and 2 out of 3 sessions, on its home screen. Duolingo shows XP and a streak, with a league table. Pokemon GO shows a collection and a level. GoNoodle and Cosmic Kids show no progress at all in the screenshots.",
+      "seenIn": [
+        "sworkit",
+        "duolingo",
+        "pokemon"
+      ],
+      "shots": [
+        "images/sworkit-3.jpg",
+        "images/duolingo-2.jpg",
+        "images/pokemon-3.png"
+      ],
+      "verdict": "mixed",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "Every product that shows progress shows it as a number, but only Sworkit shows minutes and sessions done."
+        },
+        {
+          "kind": "judgement",
+          "note": "Minutes moved and sessions done are honest for a child. A target of 150 minutes that he has not met is a failure in numbers."
+        }
+      ],
+      "takeaway": "Show progress as sessions done, minutes moved and XP earned, with no target he can miss. Show the last 7 days as a strip, with done days filled and rest days plain."
+    },
+    {
+      "id": "what-next-after-session",
+      "moment": "progress",
+      "aspect": "flow",
+      "title": "After a session, nothing says what to do next",
+      "observed": "GoNoodle ends a video and returns to the library. Cosmic Kids ends an adventure and returns to the list. Sworkit ends a workout and shows a summary. None of the three says, in plain words, what to try tomorrow, or what level comes next.",
+      "seenIn": [
+        "gonoodle",
+        "cosmic",
+        "sworkit"
+      ],
+      "shots": [
+        "images/gonoodle-2.png",
+        "images/cosmic-3.jpg",
+        "images/sworkit-3.jpg"
+      ],
+      "verdict": "fails",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "3 of 3 kids products return to a library after a session, with no next step."
+        },
+        {
+          "kind": "judgement",
+          "note": "The moment after finishing is when a child is most likely to come back. A library is not a next step."
+        }
+      ],
+      "takeaway": "After a session, show one next step: tomorrow's job, with its time, and a button to set it as tomorrow's session. Put the library below that."
+    },
+    {
+      "id": "character-leads",
+      "moment": "session",
+      "aspect": "layout",
+      "title": "A character or a real person leads, not a menu",
+      "observed": "Cosmic Kids has Jaime leading every adventure, with characters from the story on screen. Duolingo has Duo the owl on the home screen and in lessons. Pokemon GO has a buddy Pokemon that travels with you. GoNoodle has presenters in character, Banana Banana Meatball.",
+      "seenIn": [
+        "cosmic",
+        "duolingo",
+        "pokemon",
+        "gonoodle"
+      ],
+      "shots": [
+        "images/cosmic-1.jpg",
+        "images/duolingo-1.jpg",
+        "images/pokemon-1.png",
+        "images/gonoodle-1.png"
+      ],
+      "verdict": "works",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "4 of 6 products put a character or a real person first."
+        },
+        {
+          "kind": "judgement",
+          "note": "A character gives a child a reason to open the app tomorrow, when the exercise alone does not."
+        }
+      ],
+      "takeaway": "Give Theo's app a friendly guide, with a name and a face, who greets him, says what is next and celebrates a finish. Keep the guide on the home and session screens."
+    },
+    {
+      "id": "music-or-story-first",
+      "moment": "session",
+      "aspect": "visual",
+      "title": "Music or a story comes first, exercise second",
+      "observed": "Just Dance leads with music, a song title and a dancer. Cosmic Kids leads with a story, Super Mario, Beauty and the Beast. GoNoodle leads with a song, Banana Banana Meatball. Sworkit leads with a workout name, Strength, Cardio, Yoga.",
+      "seenIn": [
+        "justdance",
+        "cosmic",
+        "gonoodle",
+        "sworkit"
+      ],
+      "shots": [
+        "images/justdance-1.jpg",
+        "images/cosmic-1.jpg",
+        "images/gonoodle-1.png",
+        "images/sworkit-1.jpg"
+      ],
+      "verdict": "works",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "The three products children choose most lead with music or a story, not with a workout name."
+        },
+        {
+          "kind": "judgement",
+          "note": "A child who does not like exercise will start a song or a story. He will not start a workout called Strength."
+        }
+      ],
+      "takeaway": "Name every session after what it feels like, not what it trains. For example, Squishy Quest, not Lower Body. Put the moves underneath the name, in plain words."
+    },
+    {
+      "id": "plain-words-for-11",
+      "moment": "choosing",
+      "aspect": "copy",
+      "title": "The words are too young, or too adult, for an 11 year old",
+      "observed": "GoNoodle says Educational Videos for Kids, with emoji faces and a moustache character. Cosmic Kids says Number 1 Yoga and Mindfulness App for Kids, with bright pink and teal. Sworkit says Simplified Total Wellbeing, with small adult type and a stopwatch. Duolingo says learn 40 plus languages for free, in plain type a child or an adult can read.",
+      "seenIn": [
+        "gonoodle",
+        "cosmic",
+        "sworkit",
+        "duolingo"
+      ],
+      "shots": [
+        "images/gonoodle-1.png",
+        "images/cosmic-1.jpg",
+        "images/sworkit-1.jpg",
+        "images/duolingo-1.jpg"
+      ],
+      "verdict": "mixed",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "The kids products use babyish type and emoji, the adult products use adult type. None uses plain, grown up words for an 11 year old."
+        },
+        {
+          "kind": "judgement",
+          "note": "An 11 year old can follow normal exercise names. Baby talk will make him close the app, and adult jargon will make him feel lost."
+        }
+      ],
+      "takeaway": "Write every label in plain, grown up words, with normal exercise names. No baby talk, no emoji in headings, no jargon. Keep sentences short."
+    }
+  ],
+  "journeys": [
+    {
+      "id": "gonoodle-start",
+      "competitor": "gonoodle",
+      "name": "Download to first video",
+      "steps": [
+        "Download GoNoodle",
+        "Open, no login",
+        "Browse video cards",
+        "Tap a video",
+        "Move along with the video"
+      ],
+      "friction": [
+        2
+      ],
+      "notes": "Browsing is the friction: hundreds of videos, no time on the card, no job for today.",
+      "sources": [
+        "gonoodle-s1"
+      ]
+    },
+    {
+      "id": "sworkit-start",
+      "competitor": "sworkit",
+      "name": "Download to first kids workout",
+      "steps": [
+        "Download Sworkit",
+        "Open",
+        "Find Kids content",
+        "Pick a workout",
+        "Set time and body area",
+        "Start the interval timer"
+      ],
+      "friction": [
+        2,
+        4
+      ],
+      "notes": "Kids content is inside an adult app, and setting time and area is adult work before a child has moved.",
+      "sources": [
+        "sworkit-s1",
+        "sworkit-s2"
+      ]
+    },
+    {
+      "id": "cosmic-start",
+      "competitor": "cosmic",
+      "name": "Download to first adventure",
+      "steps": [
+        "Download Cosmic Kids Yoga",
+        "Open",
+        "Browse adventures",
+        "Trial or subscription prompt",
+        "Pick an adventure",
+        "Follow Jaime"
+      ],
+      "friction": [
+        3
+      ],
+      "notes": "The subscription prompt sits before the first full session, and the list has no time or order.",
+      "sources": [
+        "cosmic-s1"
+      ]
+    },
+    {
+      "id": "duolingo-start",
+      "competitor": "duolingo",
+      "name": "Download to first lesson",
+      "steps": [
+        "Download Duolingo",
+        "Pick a course",
+        "Set a daily goal",
+        "Do a short lesson",
+        "See XP and the streak"
+      ],
+      "friction": [],
+      "notes": "The fastest journey here: a course, a goal, a lesson, a reward, all in a few minutes.",
+      "sources": [
+        "duolingo-s1",
+        "duolingo-s2"
+      ]
+    },
+    {
+      "id": "pokemon-start",
+      "competitor": "pokemon",
+      "name": "Download to first catch",
+      "steps": [
+        "Download Pokemon GO",
+        "Create an account",
+        "Catch a first Pokemon",
+        "Walk to hatch an egg",
+        "See the collection grow"
+      ],
+      "friction": [
+        1
+      ],
+      "notes": "An account and GPS are needed before play, and movement only happens outside.",
+      "sources": [
+        "pokemon-s1"
+      ]
+    },
+    {
+      "id": "justdance-start",
+      "competitor": "justdance",
+      "name": "Download to first song",
+      "steps": [
+        "Download Just Dance Now",
+        "Pick a song",
+        "Dance to the free song of the day",
+        "See your score",
+        "VIP prompt for more songs"
+      ],
+      "friction": [
+        4
+      ],
+      "notes": "The free song is a complete session, but the next song asks for money.",
+      "sources": [
+        "justdance-s1"
+      ]
+    }
+  ],
+  "direction": {
+    "summary": "Theo needs one job a day, in 5, 10 or 15 minutes, that he can start in one tap, with a forgiving streak and progress in minutes, not scores. The app should feel like a game to start and a plan to follow, in plain grown up words, with no leaderboard, no hearts and no paywall in the session.",
+    "principles": [
+      {
+        "id": "one-job-today",
+        "title": "One job today, in 5, 10 or 15 minutes",
+        "detail": "The home screen names one session, with its time and a Start button. The library sits below it, never above it.",
+        "basis": [
+          "no-one-job-today",
+          "choose-time-first",
+          "three-choices-not-hundreds"
+        ]
+      },
+      {
+        "id": "start-in-one-tap",
+        "title": "Start in one tap, with one move at a time",
+        "detail": "Three choices, one Start button in the thumb zone, then one move at a time, with the timer as the biggest number and the next move beneath it.",
+        "basis": [
+          "start-button-says-next",
+          "one-move-at-a-time",
+          "timer-is-biggest",
+          "how-to-before-you-start"
+        ]
+      },
+      {
+        "id": "forgiving-streak",
+        "title": "A forgiving streak, with a freeze, and no leaderboard",
+        "detail": "The streak and XP sit on the home screen. A missed day is frozen, never lost, and there is no rank, no league and no comparison with other children.",
+        "basis": [
+          "streak-on-home",
+          "streak-freeze",
+          "leaderboard-pressure",
+          "no-hearts-no-lives"
+        ]
+      },
+      {
+        "id": "progress-in-minutes",
+        "title": "Progress in minutes and sessions, not scores",
+        "detail": "After a session, show XP earned, minutes moved and the streak, with a 7 day strip of done and rest days. No target he can miss, no grade, no score out of 100.",
+        "basis": [
+          "progress-in-minutes",
+          "finish-with-xp-not-score",
+          "what-next-after-session"
+        ]
+      },
+      {
+        "id": "plain-grown-up-words",
+        "title": "Plain, grown up words, with a guide who leads",
+        "detail": "Normal exercise names, short sentences, no baby talk and no jargon. A friendly guide greets Theo, says what is next and celebrates a finish. Sessions are named after what they feel like, not what they train.",
+        "basis": [
+          "plain-words-for-11",
+          "character-leads",
+          "music-or-story-first",
+          "paywall-after-first"
+        ]
+      }
+    ]
+  }
+}
