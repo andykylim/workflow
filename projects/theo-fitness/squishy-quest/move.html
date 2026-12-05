@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Move · Squishy Quest</title><link rel="stylesheet" href="../../../styles/base.css"><link rel="stylesheet" href="../styles/squishy-quest/tokens.css"><style>
+  .app { max-width: 480px; margin: 0 auto; padding: var(--space-4) var(--space-4) var(--space-6); display: flex; flex-direction: column; }
+  .main { order: 1; display: flex; flex-direction: column; gap: var(--space-5); }
+  .side { order: 2; margin-top: var(--space-6); }
+  .head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3); }
+  h1 { font-size: var(--text-2xl); }
+  .head .meta { margin-top: var(--space-1); color: var(--color-text-muted); }
+  .finish { padding: var(--space-2) var(--space-4); border-radius: var(--radius-pill); border: var(--border-width) solid var(--color-border); background: var(--color-surface); font-weight: var(--weight-strong); }
+  .move { padding: var(--space-5); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-md); text-align: center; }
+  .move svg { width: 120px; height: 120px; margin: 0 auto var(--space-3); }
+  .timer { font-family: var(--font-display); font-size: var(--text-4xl); font-weight: var(--weight-display); color: var(--color-accent); line-height: var(--leading-tight); }
+  .move h2 { font-size: var(--text-2xl); margin-top: var(--space-2); }
+  .move .cue { margin-top: var(--space-2); color: var(--color-text-muted); }
+  .move .left { margin-top: var(--space-2); font-family: var(--font-mono); font-size: var(--text-sm); color: var(--color-text-muted); }
+  .milo { display: flex; gap: var(--space-3); align-items: flex-start; }
+  .milo svg { width: 72px; height: 60px; flex: none; }
+  .bubble { flex: 1; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); border-top-left-radius: var(--radius-sm); background: var(--color-surface); box-shadow: var(--shadow-sm); }
+  .bubble .who { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-text-muted); }
+  .progress { padding: var(--space-4); border-radius: var(--radius-md); background: var(--color-surface-2); }
+  .progress p { font-weight: var(--weight-strong); }
+  .progress .xp { margin-top: var(--space-1); font-weight: var(--weight-body); color: var(--color-text-muted); }
+  .bar { height: 12px; margin-top: var(--space-3); border-radius: var(--radius-pill); background: var(--color-surface); overflow: hidden; }
+  .bar span { display: block; height: 100%; width: 33%; border-radius: var(--radius-pill); background: var(--color-positive); }
+  .next { padding: var(--space-4); border-radius: var(--radius-md); background: var(--color-surface); box-shadow: var(--shadow-sm); display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); }
+  .next .eyebrow { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-text-muted); }
+  .next h3 { font-size: var(--text-lg); margin-top: var(--space-1); }
+  .next .count { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-xl); color: var(--color-accent); }
+  .actions { display: flex; gap: var(--space-3); }
+  .actions button { flex: 1; padding: var(--space-4); border-radius: var(--radius-pill); font-weight: var(--weight-strong); font-size: var(--text-lg); }
+  .pause { background: var(--color-surface); border: var(--border-width) solid var(--color-border); }
+  .skip { background: var(--color-accent-soft); color: var(--color-text); }
+  .list { display: flex; flex-direction: column; gap: var(--space-2); }
+  .list li { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--color-surface); }
+  .list .num { width: 32px; height: 32px; flex: none; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-pill); background: var(--color-surface-2); font-family: var(--font-display); font-weight: var(--weight-display); }
+  .list .name { flex: 1; font-weight: var(--weight-strong); }
+  .list .time { color: var(--color-text-muted); font-size: var(--text-sm); }
+  .list .state { font-family: var(--font-mono); font-size: var(--text-xs); }
+  .list li.done .num { background: var(--color-positive); color: var(--color-accent-text); }
+  .list li.done .state { color: var(--color-positive); }
+  .list li.now { border: var(--border-width) solid var(--color-accent); }
+  .list li.now .num { background: var(--color-accent); color: var(--color-accent-text); }
+  .list li.now .state { color: var(--color-accent); }
+  .list li.next .state { color: var(--color-text-muted); }
+  .tabs { display: flex; gap: var(--space-2); padding: var(--space-2); border-radius: var(--radius-pill); background: var(--color-surface); box-shadow: var(--shadow-sm); }
+  .tabs a { flex: 1; padding: var(--space-2) var(--space-1); border-radius: var(--radius-pill); text-align: center; text-decoration: none; font-weight: var(--weight-strong); font-size: var(--text-sm); }
+  .tabs a[aria-current="page"] { background: var(--color-accent); color: var(--color-accent-text); }
+  .panel { display: none; }
+  @media (min-width: 900px) {
+    .app { max-width: 1120px; display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: var(--space-7); padding: var(--space-6); align-items: start; }
+    .main { order: 2; }
+    .side { order: 1; margin-top: 0; display: flex; flex-direction: column; gap: var(--space-4); position: sticky; top: var(--space-6); }
+    .tabs { flex-direction: column; padding: var(--space-3); border-radius: var(--radius-lg); }
+    .tabs a { text-align: left; padding: var(--space-3) var(--space-4); }
+    .panel { display: block; padding: var(--space-4); border-radius: var(--radius-md); background: var(--color-surface); box-shadow: var(--shadow-sm); }
+    .panel h3 { font-size: var(--text-lg); }
+    .panel p { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .move-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: var(--space-5); align-items: start; }
+  }
+</style></head><body>
+<div class="app">
+  <aside class="side">
+    <nav class="tabs" aria-label="Sections">
+      <a href="home.html">Today</a>
+      <a href="move.html" aria-current="page">Move</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+    <section class="panel">
+      <h3>Milo is with you</h3>
+      <p>Milo is with you. No rush, take a breath when you need one.</p>
+    </section>
+  </aside>
+  <main class="main">
+    <header class="head">
+      <div>
+        <h1>Squishy Quest</h1>
+        <p class="meta">Move 3 of 6 · 6 minutes left</p>
+      </div>
+      <button class="finish" type="button">Finish</button>
+    </header>
+    <div class="move-grid">
+      <div style="display:flex;flex-direction:column;gap:var(--space-5);">
+        <section class="move">
+          <svg viewBox="0 0 120 120" role="img" aria-label="A simple figure doing jumping jacks"><g fill="none" stroke="var(--color-accent)" stroke-width="5" stroke-linecap="round"><circle cx="60" cy="22" r="10"/><path d="M60 34 V72"/><path d="M60 44 L34 24"/><path d="M60 44 L86 24"/><path d="M60 72 L38 104"/><path d="M60 72 L82 104"/></g></svg>
+          <p class="timer">0:32</p>
+          <h2>Jumping jacks</h2>
+          <p class="cue">Arms up, feet out, soft knees.</p>
+          <p class="left">0:32 left</p>
+        </section>
+        <div class="milo">
+          <svg viewBox="0 0 120 100" role="img" aria-label="Milo, a soft squishy blob"><path d="M60 8 C90 8 112 30 112 56 C112 82 90 96 60 96 C30 96 8 82 8 56 C8 30 30 8 60 8 Z" fill="var(--color-chart-2)"/><circle cx="45" cy="50" r="6" fill="var(--color-text)"/><circle cx="75" cy="50" r="6" fill="var(--color-text)"/><circle cx="36" cy="62" r="6" fill="var(--color-accent-soft)"/><circle cx="84" cy="62" r="6" fill="var(--color-accent-soft)"/><path d="M48 66 Q60 76 72 66" fill="none" stroke="var(--color-text)" stroke-width="3" stroke-linecap="round"/></svg>
+          <div class="bubble">
+            <p class="who">Milo says</p>
+            <p>Nice and steady. You are doing well.</p>
+          </div>
+        </div>
+        <section class="progress">
+          <p>2 of 6 moves done</p>
+          <p class="xp">50 XP when you finish</p>
+          <div class="bar" role="img" aria-label="2 of 6 moves done"><span></span></div>
+        </section>
+        <section class="next">
+          <div>
+            <p class="eyebrow">Next move</p>
+            <h3>Press-ups</h3>
+          </div>
+          <p class="count">8</p>
+        </section>
+        <div class="actions">
+          <button class="pause" type="button">Pause</button>
+          <button class="skip" type="button">Skip this move</button>
+        </div>
+      </div>
+      <section aria-label="Moves in this session">
+        <ol class="list">
+          <li class="done"><span class="num">1</span><span class="name">March in place</span><span class="time">1 minute</span><span class="state">done</span></li>
+          <li class="done"><span class="num">2</span><span class="name">Squats</span><span class="time">10</span><span class="state">done</span></li>
+          <li class="now"><span class="num">3</span><span class="name">Jumping jacks</span><span class="time">45 seconds</span><span class="state">now</span></li>
+          <li class="next"><span class="num">4</span><span class="name">Press-ups</span><span class="time">8</span><span class="state">next</span></li>
+          <li class="next"><span class="num">5</span><span class="name">Star jumps</span><span class="time">30 seconds</span><span class="state">next</span></li>
+          <li class="next"><span class="num">6</span><span class="name">Stretch and breathe</span><span class="time">1 minute</span><span class="state">next</span></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+</div>
+</body></html>

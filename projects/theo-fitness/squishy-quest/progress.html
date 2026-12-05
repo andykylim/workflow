@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Progress · Squishy Quest</title><link rel="stylesheet" href="../../../styles/base.css"><link rel="stylesheet" href="../styles/squishy-quest/tokens.css"><style>
+  .app { max-width: 480px; margin: 0 auto; padding: var(--space-4) var(--space-4) var(--space-6); display: flex; flex-direction: column; }
+  .main { order: 1; display: flex; flex-direction: column; gap: var(--space-5); }
+  .side { order: 2; margin-top: var(--space-6); }
+  h1 { font-size: var(--text-3xl); }
+  h2 { font-size: var(--text-xl); }
+  .card { padding: var(--space-5); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-sm); }
+  .streak-big { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--weight-display); color: var(--color-positive); }
+  .card .sub { margin-top: var(--space-2); color: var(--color-text-muted); }
+  .xp-big { font-family: var(--font-display); font-size: var(--text-3xl); font-weight: var(--weight-display); color: var(--color-accent); }
+  .xp-level { margin-top: var(--space-1); font-weight: var(--weight-strong); font-size: var(--text-lg); }
+  .bar { height: 12px; margin-top: var(--space-3); border-radius: var(--radius-pill); background: var(--color-surface-2); overflow: hidden; }
+  .bar span { display: block; height: 100%; width: 85%; border-radius: var(--radius-pill); background: var(--color-accent); }
+  .week-total { font-family: var(--font-display); font-size: var(--text-xl); font-weight: var(--weight-display); }
+  .days { display: flex; flex-direction: column; gap: var(--space-2); }
+  .days li { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--color-surface); }
+  .days .day { width: 44px; flex: none; font-family: var(--font-display); font-weight: var(--weight-display); }
+  .days .what { flex: 1; font-weight: var(--weight-strong); }
+  .days .mins { color: var(--color-text-muted); font-size: var(--text-sm); }
+  .days li.done .day { color: var(--color-positive); }
+  .days li.today .day { color: var(--color-accent); }
+  .days li.rest .what { color: var(--color-text-muted); font-weight: var(--weight-body); }
+  .routines { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .routines li { padding: var(--space-2) var(--space-3); border-radius: var(--radius-pill); background: var(--color-accent-soft); font-size: var(--text-sm); }
+  .levels { display: flex; flex-direction: column; gap: var(--space-2); }
+  .levels li { display: flex; justify-content: space-between; gap: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--color-surface); }
+  .levels li.here { border: var(--border-width) solid var(--color-accent); background: var(--color-accent-soft); font-weight: var(--weight-strong); }
+  .levels .xp { color: var(--color-text-muted); font-size: var(--text-sm); }
+  .chart { display: none; }
+  .note { display: none; }
+  .tabs { display: flex; gap: var(--space-2); padding: var(--space-2); border-radius: var(--radius-pill); background: var(--color-surface); box-shadow: var(--shadow-sm); }
+  .tabs a { flex: 1; padding: var(--space-2) var(--space-1); border-radius: var(--radius-pill); text-align: center; text-decoration: none; font-weight: var(--weight-strong); font-size: var(--text-sm); }
+  .tabs a[aria-current="page"] { background: var(--color-accent); color: var(--color-accent-text); }
+  @media (min-width: 900px) {
+    .app { max-width: 1120px; display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: var(--space-7); padding: var(--space-6); align-items: start; }
+    .main { order: 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-5); }
+    .main > header { grid-column: 1 / -1; }
+    .side { order: 1; margin-top: 0; display: flex; flex-direction: column; gap: var(--space-4); position: sticky; top: var(--space-6); }
+    .tabs { flex-direction: column; padding: var(--space-3); border-radius: var(--radius-lg); }
+    .tabs a { text-align: left; padding: var(--space-3) var(--space-4); }
+    .chart { display: block; grid-column: 1 / -1; padding: var(--space-5); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-sm); }
+    .chart h2 { margin-bottom: var(--space-4); }
+    .bars { display: flex; align-items: flex-end; gap: var(--space-3); height: 180px; }
+    .bars .col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: var(--space-2); }
+    .bars .val { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-sm); }
+    .bars .barcol { width: 100%; max-width: 56px; border-radius: var(--radius-sm); background: var(--color-positive); }
+    .bars .today .barcol { background: var(--color-accent); }
+    .bars .rest .barcol { background: var(--color-border); }
+    .bars .lab { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-text-muted); }
+    .note { display: block; grid-column: 1 / -1; padding: var(--space-4); border-radius: var(--radius-md); background: var(--color-surface-2); text-align: center; font-weight: var(--weight-strong); }
+    .span2 { grid-column: 1 / -1; }
+  }
+</style></head><body>
+<div class="app">
+  <aside class="side">
+    <nav class="tabs" aria-label="Sections">
+      <a href="home.html">Today</a>
+      <a href="move.html">Move</a>
+      <a href="progress.html" aria-current="page">Progress</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <header>
+      <h1>Your progress</h1>
+    </header>
+    <section class="card">
+      <p class="streak-big">12 day streak</p>
+      <p class="sub">Best streak: 18 days</p>
+      <p class="sub">1 freeze left. Missed yesterday? Your streak is frozen.</p>
+    </section>
+    <section class="card">
+      <p class="xp-big">340 XP</p>
+      <p class="xp-level">Level 4</p>
+      <p class="sub">Level 5 at 400 XP, 60 XP to go</p>
+      <div class="bar" role="img" aria-label="340 of 400 XP"><span></span></div>
+    </section>
+    <section class="card">
+      <p class="week-total">5 sessions, 45 minutes moved</p>
+      <p class="sub">This week</p>
+    </section>
+    <section class="card span2">
+      <h2>Last 7 days</h2>
+      <ol class="days">
+        <li class="done"><span class="day">Mon</span><span class="what">Squishy Quest</span><span class="mins">10 minutes</span></li>
+        <li class="done"><span class="day">Tue</span><span class="what">Mario Moves</span><span class="mins">5 minutes</span></li>
+        <li class="done"><span class="day">Wed</span><span class="what">Pokemon Walk</span><span class="mins">15 minutes</span></li>
+        <li class="rest"><span class="day">Thu</span><span class="what">rest</span><span class="mins"></span></li>
+        <li class="done"><span class="day">Fri</span><span class="what">Mario Moves</span><span class="mins">5 minutes</span></li>
+        <li class="today"><span class="day">Sat</span><span class="what">Squishy Quest</span><span class="mins">10 minutes</span></li>
+        <li class="rest"><span class="day">Sun</span><span class="what">rest planned</span><span class="mins"></span></li>
+      </ol>
+    </section>
+    <section class="card span2">
+      <h2>Routines done</h2>
+      <ul class="routines">
+        <li>Squishy Quest 8 times</li>
+        <li>Mario Moves 6 times</li>
+        <li>Pokemon Walk 4 times</li>
+        <li>Calm Stretch 3 times</li>
+      </ul>
+    </section>
+    <section class="card span2">
+      <h2>Levels</h2>
+      <ol class="levels">
+        <li><span>Level 1</span><span class="xp">0 XP</span></li>
+        <li><span>Level 2</span><span class="xp">100 XP</span></li>
+        <li><span>Level 3</span><span class="xp">200 XP</span></li>
+        <li class="here"><span>Level 4</span><span class="xp">300 XP, you are here</span></li>
+        <li><span>Level 5</span><span class="xp">400 XP</span></li>
+      </ol>
+    </section>
+    <section class="chart">
+      <h2>Minutes moved this week</h2>
+      <div class="bars">
+        <div class="col"><span class="val">10</span><div class="barcol" style="height:67%"></div><span class="lab">Mon</span></div>
+        <div class="col"><span class="val">5</span><div class="barcol" style="height:33%"></div><span class="lab">Tue</span></div>
+        <div class="col"><span class="val">15</span><div class="barcol" style="height:100%"></div><span class="lab">Wed</span></div>
+        <div class="col rest"><span class="val">0</span><div class="barcol" style="height:4px"></div><span class="lab">Thu</span></div>
+        <div class="col"><span class="val">5</span><div class="barcol" style="height:33%"></div><span class="lab">Fri</span></div>
+        <div class="col today"><span class="val">10</span><div class="barcol" style="height:67%"></div><span class="lab">Sat</span></div>
+        <div class="col rest"><span class="val">0</span><div class="barcol" style="height:4px"></div><span class="lab">Sun</span></div>
+      </div>
+    </section>
+    <p class="note">This is only about you. No leaderboard, no rank, no comparison.</p>
+  </main>
+</div>
+</body></html>
