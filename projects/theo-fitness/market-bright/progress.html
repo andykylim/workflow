@@ -15,7 +15,7 @@
   .bar { height: 12px; border-radius: var(--radius-pill); background: var(--color-surface-2); margin-top: var(--space-3); overflow: hidden; }
   .bar span { display: block; height: 100%; width: 85%; background: var(--color-chart-4); border-radius: var(--radius-pill); }
   .weekcard { background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); padding: var(--space-5); }
-  .weekcard .big { font-family: var(--font-display); font-size: var(--text-2xl); }
+  .weekcard .big { font-family: var(--font-display); font-size: var(--text-xl); }
   .days { display: grid; gap: var(--space-2); margin-top: var(--space-4); }
   .day { display: flex; align-items: center; gap: var(--space-3); background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); }
   .day .d { font-family: var(--font-mono); font-weight: var(--weight-strong); width: 44px; }
@@ -57,6 +57,13 @@
     .panel p { color: var(--color-text-muted); margin-top: var(--space-3); }
     .chart { width: 100%; height: auto; }
   }
+
+  .milo-img { width: 96px; height: 96px; flex: none; }
+  .move-img { width: 160px; height: 160px; display: block; margin: 0 auto; }
+  .thumb { width: 100%; height: auto; display: block; border-radius: var(--radius-md); }
+  header.top { flex-wrap: wrap; }
+  .streak { white-space: normal; }
+
 </style></head><body>
 <div class="wrap">
   <nav class="tabs" aria-label="Main navigation">
@@ -69,6 +76,7 @@
     <h1>Your progress</h1>
     <div class="topgrid">
       <section class="streakcard" aria-label="Streak">
+        <img src="../assets/market-bright/milo.svg" class="milo-img" alt="Milo, your guide">
         <p class="big">12 day streak</p>
         <p>Best streak: 18 days</p>
         <p class="freeze">1 freeze left. Missed yesterday? Your streak is frozen.</p>

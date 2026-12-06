@@ -53,6 +53,17 @@
     .sessions { flex-direction: row; }
     .session { flex: 1; }
   }
+
+  .milo-img { width: 120px; height: 96px; flex: none; }
+  .move-img { width: 160px; height: 160px; display: block; margin: 0 auto; }
+  .thumb { width: 100%; height: auto; display: block; border-radius: var(--radius-md); }
+  .job-thumb { width: 100%; height: auto; display: block; border-radius: var(--radius-md); margin-bottom: var(--space-3); }
+  .quest { display: flex; gap: var(--space-2); list-style: none; padding: 0; margin: var(--space-3) 0 0; align-items: center; }
+  .quest li { width: 28px; height: 28px; border-radius: 50%; background: var(--color-surface); border: 2px solid var(--color-border); text-align: center; font-size: var(--text-xs); line-height: 24px; font-weight: var(--weight-strong); flex: none; }
+  .quest li.done { background: var(--color-positive); border-color: var(--color-positive); color: var(--color-accent-text); }
+  .quest li.now { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-text); }
+  .quest .quest-label { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-text-muted); border: 0; width: auto; height: auto; line-height: 1.4; background: none; }
+
 </style></head><body>
 <div class="app">
   <aside class="side">
@@ -62,6 +73,7 @@
       <a href="progress.html">Progress</a>
     </nav>
     <section class="panel">
+      <img src="../assets/squishy-quest/milo.svg" class="milo-img" alt="Milo, your guide">
       <h3>Your guide, Milo</h3>
       <p>Your guide, Milo. He keeps your streak safe, and celebrates every finish.</p>
     </section>
@@ -86,19 +98,21 @@
     </header>
     <p><span class="streak"><b>12 day streak</b> · 340 XP · Level 4 · 1 freeze left</span></p>
     <div class="milo">
-      <svg viewBox="0 0 120 100" role="img" aria-label="Milo, a soft squishy blob"><path d="M60 8 C90 8 112 30 112 56 C112 82 90 96 60 96 C30 96 8 82 8 56 C8 30 30 8 60 8 Z" fill="var(--color-chart-2)"/><circle cx="45" cy="50" r="6" fill="var(--color-text)"/><circle cx="75" cy="50" r="6" fill="var(--color-text)"/><circle cx="36" cy="62" r="6" fill="var(--color-accent-soft)"/><circle cx="84" cy="62" r="6" fill="var(--color-accent-soft)"/><path d="M48 66 Q60 76 72 66" fill="none" stroke="var(--color-text)" stroke-width="3" stroke-linecap="round"/></svg>
+      <img src="../assets/squishy-quest/milo.svg" class="milo-img" alt="Milo, your guide">
       <div class="bubble">
         <p class="who">Milo says</p>
         <p>Ready when you are. Ten minutes, then done.</p>
       </div>
     </div>
     <section class="job">
+      <img src="../assets/squishy-quest/thumb-squishy-quest.svg" class="job-thumb" alt="Squishy Quest, Milo with the quest path">
       <p class="eyebrow">Today's job</p>
       <h2>Squishy Quest</h2>
       <p class="meta">10 minutes · 6 moves · 50 XP</p>
       <button class="primary" type="button">Start Squishy Quest 10</button>
       <p class="terms">10 minutes · 6 moves · 50 XP</p>
     </section>
+    <ol class="quest" aria-label="Quest path, 6 moves today"><li class="now">1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li class="quest-label">Move 1 of 6 today</li></ol>
     <section>
       <h2>Choose a time</h2>
       <div class="times" role="group" aria-label="Choose a time">
@@ -111,9 +125,9 @@
     <section>
       <h2>Other sessions</h2>
       <div class="sessions">
-        <article class="session"><h3>Mario Moves</h3><p>5 minutes · 4 moves · 25 XP</p></article>
-        <article class="session"><h3>Pokemon Walk</h3><p>15 minutes · 5 moves · 75 XP</p></article>
-        <article class="session"><h3>Calm Stretch</h3><p>5 minutes · 4 moves · 25 XP</p></article>
+        <article class="session"><img src="../assets/squishy-quest/thumb-mario-moves.svg" class="thumb" alt="Mario Moves"><h3>Mario Moves</h3><p>5 minutes · 4 moves · 25 XP</p></article>
+        <article class="session"><img src="../assets/squishy-quest/thumb-pokemon-walk.svg" class="thumb" alt="Pokemon Walk"><h3>Pokemon Walk</h3><p>15 minutes · 5 moves · 75 XP</p></article>
+        <article class="session"><img src="../assets/squishy-quest/thumb-calm-stretch.svg" class="thumb" alt="Calm Stretch"><h3>Calm Stretch</h3><p>5 minutes · 4 moves · 25 XP</p></article>
       </div>
     </section>
     <section>

@@ -56,6 +56,13 @@
     .panel p { color: var(--color-text-muted); }
     .panel .moves { display: grid; margin-top: var(--space-3); }
   }
+
+  .milo-img { width: 96px; height: 96px; flex: none; }
+  .move-img { width: 160px; height: 160px; display: block; margin: 0 auto; }
+  .thumb { width: 100%; height: auto; display: block; border-radius: var(--radius-md); }
+  header.top { flex-wrap: wrap; }
+  .streak { white-space: normal; }
+
 </style></head><body>
 <div class="wrap">
   <nav class="tabs" aria-label="Main navigation">
@@ -76,13 +83,15 @@
       <p class="timer">0:32</p>
       <h2>Jumping jacks</h2>
       <p class="left">0:32 left</p>
-      <div class="figure" aria-hidden="true">
-        <svg width="72" height="72" viewBox="0 0 72 72"><circle cx="36" cy="14" r="8" fill="var(--color-text)"/><path d="M36 24 L36 46 M36 30 L18 16 M36 30 L54 16 M36 46 L22 64 M36 46 L50 64" stroke="var(--color-text)" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
-      </div>
+      <img src="../assets/market-bright/jumping-jacks.svg" class="move-img" alt="A figure doing jumping jacks">
       <p class="cue">Arms up, feet out, soft knees.</p>
     </section>
-    <section class="milo" aria-label="Milo says">
-      <svg width="64" height="56" viewBox="0 0 64 56" role="img" aria-label="Milo, a soft squishy blob"><ellipse cx="32" cy="30" rx="30" ry="24" fill="var(--color-chart-3)"/><circle cx="22" cy="26" r="4" fill="var(--color-text)"/><circle cx="42" cy="26" r="4" fill="var(--color-text)"/><path d="M24 38 Q32 44 40 38" stroke="var(--color-text)" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+        <div class="actions">
+      <button class="secondary" type="button">Pause</button>
+      <button class="primary" type="button">Skip this move</button>
+    </div>
+<section class="milo" aria-label="Milo says">
+      <img src="../assets/market-bright/milo.svg" class="milo-img" alt="Milo, your guide">
       <p><span>Milo says</span>Nice and steady. You are doing well.</p>
     </section>
     <h2 class="section moves-heading">Moves in this session</h2>
@@ -102,10 +111,6 @@
       <span>Next move</span>
       <p>Press-ups, 8</p>
     </section>
-    <div class="actions">
-      <button class="secondary" type="button">Pause</button>
-      <button class="primary" type="button">Skip this move</button>
-    </div>
   </main>
   <aside class="desktop-only" aria-label="Session list and Milo">
     <section class="panel">

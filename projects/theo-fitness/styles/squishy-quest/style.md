@@ -4,6 +4,8 @@ Bright, soft and playful, like a game to start, not a workout.
 
 **Why:** serves `one-job-today` and `start-in-one-tap`. The market is loud and young, with bright blue, pink and yellow video cards. Squishy Quest keeps the playfulness, but puts one job, one Start button and one move at a time first, with a vermilion accent no competitor uses.
 
+**Signature:** Milo, large, with a dotted quest path of 6 dots, one per move, on every screen. Home: Milo beside the job card, path under it. Move: Milo cheering under the stage card, path showing move 3 of 6. Progress: Milo at the end of a 7 day quest trail, Mon to Sun.
+
 ## Layout
 One column on phone, with the guide at the top, the job card next, and three choices below. Large rounded cards, generous space, nothing crowded. Desktop adds a side panel with the guide, the streak and the week, and the main column stays narrow and centred.
 
@@ -23,7 +25,7 @@ Soft pink paper background, white cards, vermilion accent for the Start button a
   .primary { display:block; width:100%; padding:var(--space-4); border:0; border-radius:var(--radius-pill); background:var(--color-accent); color:var(--color-accent-text); font:var(--weight-strong) var(--text-lg) var(--font-body); }
   .terms { margin:var(--space-2) 0 0; text-align:center; font-size:var(--text-sm); color:var(--color-text-muted); }
   ```
-- **Job card** (`no-one-job-today`): the largest card on the home screen, with the guide, the session name, the time and the Start button. The library sits below it.
+- **Job card** (`no-one-job-today`): a quest card, the largest card on the home screen. Milo sits beside it at 120px, the session name, the time and the Start button are inside it, and the dotted quest path runs under it. The library sits below it, each session with a thumbnail.
   ```html
   <section class="job"><p class="eyebrow">Today's job</p><h2>Squishy Quest</h2><p>10 minutes · 6 moves</p></section>
   ```
@@ -31,7 +33,7 @@ Soft pink paper background, white cards, vermilion accent for the Start button a
   .job { padding:var(--space-5); border-radius:var(--radius-lg); background:var(--color-surface); box-shadow:var(--shadow-md); }
   .eyebrow { font-family:var(--font-mono); font-size:var(--text-xs); color:var(--color-text-muted); }
   ```
-- **Move card** (`one-move-at-a-time`): one move, large, with a simple figure, the name, one plain cue and the timer as the biggest number.
+- **Move card** (`one-move-at-a-time`): a stage card. The timer sits at the top at `--text-4xl`, the drawn figure sits below it at 160px in a soft pink disc, then the name and one plain cue. Milo cheers under the stage card, with the quest path showing which move this is.
   ```html
   <div class="move"><p class="timer">0:32</p><h2>Jumping jacks</h2><p>Arms up, feet out, soft knees.</p></div>
   ```
@@ -56,7 +58,7 @@ Soft pink paper background, white cards, vermilion accent for the Start button a
   ```
 
 ## Imagery
-Simple SVG figures, a squishy blob guide, and soft shapes. No photos, no emoji in headings.
+Drawn SVG in `assets/squishy-quest/`, made for this project and reused across screens so Milo and the figures look the same everywhere. `milo.svg` is a pink squishy blob with a face, arms and feet, 120px on home, 96px on progress, 72px beside Milo's words on move. `jumping-jacks.svg` and the other five move figures are solid figures with a shirt, shorts, shoes and hair, in a soft pink disc, 160px on the move screen. `thumb-squishy-quest.svg`, `thumb-mario-moves.svg`, `thumb-pokemon-walk.svg` and `thumb-calm-stretch.svg` are session scenes, 96px in the session cards. No photos, no emoji in headings, no competitors' art.
 
 ## Desktop
 Side panel on the left with the guide and the week, main column centred, three session cards in a row.

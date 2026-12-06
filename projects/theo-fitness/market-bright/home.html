@@ -67,6 +67,13 @@
     .panel li { padding: var(--space-2) 0; border-top: var(--border-width) solid var(--color-border); font-weight: var(--weight-strong); }
     .panel li:first-child { border-top: 0; }
   }
+
+  .milo-img { width: 96px; height: 96px; flex: none; }
+  .move-img { width: 160px; height: 160px; display: block; margin: 0 auto; }
+  .thumb { width: 100%; height: auto; display: block; border-radius: var(--radius-md); }
+  header.top { flex-wrap: wrap; }
+  .streak { white-space: normal; }
+
 </style></head><body>
 <div class="wrap">
   <nav class="tabs" aria-label="Main navigation">
@@ -84,11 +91,11 @@
       <p class="streak">12 day streak · 340 XP · Level 4 · 1 freeze left</p>
     </header>
     <section class="milo" aria-label="Milo says">
-      <svg width="64" height="56" viewBox="0 0 64 56" role="img" aria-label="Milo, a soft squishy blob"><ellipse cx="32" cy="30" rx="30" ry="24" fill="var(--color-chart-3)"/><circle cx="22" cy="26" r="4" fill="var(--color-text)"/><circle cx="42" cy="26" r="4" fill="var(--color-text)"/><path d="M24 38 Q32 44 40 38" stroke="var(--color-text)" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <img src="../assets/market-bright/milo.svg" class="milo-img" alt="Milo, your guide">
       <p><span>Milo says</span>Ready when you are. Ten minutes, then done.</p>
     </section>
     <section class="job" aria-label="Today's job">
-      <p class="tag">Today's job</p>
+      <img src="../assets/market-bright/thumb-squishy-quest.svg" class="thumb" alt="Squishy Quest"><p class="tag">Today's job</p>
       <h2>Squishy Quest</h2>
       <p class="meta">10 minutes · 6 moves · 50 XP</p>
       <button class="primary" type="button">Start Squishy Quest 10</button>
@@ -102,17 +109,17 @@
     <h2 class="section">Other sessions</h2>
     <div class="cards">
       <article class="card">
-        <h3>Mario Moves</h3>
+        <img src="../assets/market-bright/thumb-mario-moves.svg" class="thumb" alt="Mario Moves"><h3>Mario Moves</h3>
         <p>5 minutes · 4 moves</p>
         <span class="xp">25 XP</span>
       </article>
       <article class="card pink">
-        <h3>Pokemon Walk</h3>
+        <img src="../assets/market-bright/thumb-pokemon-walk.svg" class="thumb" alt="Pokemon Walk"><h3>Pokemon Walk</h3>
         <p>15 minutes · 5 moves</p>
         <span class="xp">75 XP</span>
       </article>
       <article class="card yellow">
-        <h3>Calm Stretch</h3>
+        <img src="../assets/market-bright/thumb-calm-stretch.svg" class="thumb" alt="Calm Stretch"><h3>Calm Stretch</h3>
         <p>5 minutes · 4 moves</p>
         <span class="xp">25 XP</span>
       </article>

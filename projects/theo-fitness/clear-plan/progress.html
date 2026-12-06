@@ -4,7 +4,7 @@
 body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); }
 .layout { min-height: 100vh; }
 .sidebar { display: none; }
-.main { max-width: 560px; margin: 0 auto; padding: var(--space-4) var(--space-4) var(--space-9); }
+.main { max-width: 560px; margin: 0 auto; padding: var(--space-4) var(--space-4) 120px; }
 .topbar { display: flex; justify-content: space-between; align-items: center; padding-bottom: var(--space-4); border-bottom: var(--border-width) solid var(--color-border); }
 .brand { font-family: var(--font-display); font-size: var(--text-lg); font-weight: var(--weight-display); letter-spacing: var(--tracking-display); }
 .date { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-text-muted); }
@@ -12,10 +12,10 @@ h1 { font-size: var(--text-2xl); margin: var(--space-5) 0 var(--space-2); }
 section { margin-top: var(--space-6); }
 h2.section-title { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 .card { padding: var(--space-5); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); }
-.streak-big { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--weight-display); }
+.streak-big { font-family: var(--font-display); font-size: var(--text-3xl); font-weight: var(--weight-display); }
 .streak-note { font-family: var(--font-mono); font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-2); }
 .streak-note strong { color: var(--color-text); }
-.xp-big { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--weight-display); color: var(--color-accent); }
+.xp-big { font-family: var(--font-display); font-size: var(--text-xl); font-weight: var(--weight-display); color: var(--color-accent); }
 .level { font-family: var(--font-mono); font-size: var(--text-sm); margin-top: var(--space-2); }
 .progress-track { height: 8px; margin-top: var(--space-3); border-radius: var(--radius-pill); background: var(--color-surface-2); overflow: hidden; }
 .progress-fill { height: 100%; width: 85%; background: var(--color-accent); }
@@ -55,6 +55,13 @@ h2.section-title { font-size: var(--text-lg); margin-bottom: var(--space-3); }
   .tabbar { display: none; }
   h1 { font-size: var(--text-3xl); }
 }
+
+  .milo-img { width: 64px; height: 64px; flex: none; }
+  .move-img { width: 160px; height: 160px; display: block; margin: 0 auto; }
+  .thumb { width: 100%; height: auto; display: block; border: 1px solid var(--color-border); border-radius: var(--radius-sm); }
+  .step-rail { font-family: var(--font-mono); font-size: var(--text-sm); padding: var(--space-2) var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-surface); margin-top: var(--space-3); }
+  .step-rail b { color: var(--color-accent); }
+
 </style></head><body>
 <div class="layout">
 <aside class="sidebar">
@@ -65,9 +72,11 @@ h2.section-title { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 <main class="main">
 <header class="topbar"><p class="brand">Theo Fitness</p><p class="date">Saturday 5 December</p></header>
 <h1>Your progress</h1>
+<p class="step-rail"><b>Step 3 of 3: Progress</b> · Next step: Today, tomorrow</p>
 <div class="desktop-grid">
 <div>
 <section class="card" style="margin-top: 0;">
+<img src="../assets/clear-plan/milo.svg" class="milo-img" alt="Milo, your guide">
 <p class="streak-big">12 day streak</p>
 <p class="streak-note"><strong>Best streak: 18 days</strong></p>
 <p class="streak-note">1 freeze left. Missed yesterday? Your streak is frozen.</p>

@@ -14,6 +14,8 @@ Archivo display, heavy and loud, for headings. Inter body. Mono for times.
 Light blue background, white cards, bright blue accent, yellow and pink as chart colours, green for done.
 
 ## Components
+
+Market Bright is the control, so it has no Signature. Its form is the market's form: video cards.
 - **Primary button** (`start-button-says-next`): full width, bright blue, white text.
   ```html
   <button class="primary">Start Squishy Quest 10</button>
@@ -21,14 +23,14 @@ Light blue background, white cards, bright blue accent, yellow and pink as chart
   ```css
   .primary { display:block; width:100%; padding:var(--space-4); border:0; border-radius:var(--radius-md); background:var(--color-accent); color:var(--color-accent-text); font:var(--weight-strong) var(--text-lg) var(--font-body); }
   ```
-- **Job card** (`no-one-job-today`): a large card with the session name and a Start button.
+- **Job card** (`no-one-job-today`): a blue hero video card, with a thumbnail, a play triangle, the session name in large type and a white Start button. The other sessions are video cards in a grid, each with a thumbnail, a time badge and XP.
   ```html
   <section class="job"><h2>Squishy Quest</h2><p>10 minutes · 6 moves</p></section>
   ```
   ```css
   .job { padding:var(--space-5); border-radius:var(--radius-md); background:var(--color-surface); }
   ```
-- **Move card** (`one-move-at-a-time`): one move, with the timer large.
+- **Move card** (`one-move-at-a-time`): a blue stage card. The timer is huge in white at the top, the move name under it, then the drawn figure on a yellow square at 160px, then the cue. Milo sits under the stage card.
   ```html
   <div class="move"><p class="timer">0:32</p><h2>Jumping jacks</h2></div>
   ```
@@ -52,7 +54,7 @@ Light blue background, white cards, bright blue accent, yellow and pink as chart
   ```
 
 ## Imagery
-Bright SVG shapes and video style cards. No photos.
+Drawn SVG in `assets/market-bright/`, made for this project and reused across screens. `milo.svg` is a bold pink character, 96px on home and progress, 72px beside Milo's words on move. The six move figures are solid figures in a blue shirt on a yellow disc, 160px on the move screen. The four session thumbnails are bright video-card scenes with a play triangle and a time badge. No photos, no competitors' art.
 
 ## Desktop
 Three column card grid, with the job card spanning the top.

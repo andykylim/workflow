@@ -4,7 +4,7 @@
 body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); }
 .layout { min-height: 100vh; }
 .sidebar { display: none; }
-.main { max-width: 560px; margin: 0 auto; padding: var(--space-4) var(--space-4) var(--space-9); }
+.main { max-width: 560px; margin: 0 auto; padding: var(--space-4) var(--space-4) 120px; }
 .topbar { display: flex; justify-content: space-between; align-items: center; padding-bottom: var(--space-4); border-bottom: var(--border-width) solid var(--color-border); }
 .brand { font-family: var(--font-display); font-size: var(--text-lg); font-weight: var(--weight-display); letter-spacing: var(--tracking-display); }
 .finish { padding: var(--space-2) var(--space-4); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); font-family: var(--font-mono); font-size: var(--text-sm); font-weight: var(--weight-strong); }
@@ -65,6 +65,13 @@ h2.section-title { font-size: var(--text-lg); margin-bottom: var(--space-3); }
   h1 { font-size: var(--text-3xl); }
   .timer { font-size: var(--text-4xl); }
 }
+
+  .milo-img { width: 64px; height: 64px; flex: none; }
+  .move-img { width: 160px; height: 160px; display: block; margin: 0 auto; }
+  .thumb { width: 100%; height: auto; display: block; border: 1px solid var(--color-border); border-radius: var(--radius-sm); }
+  .step-rail { font-family: var(--font-mono); font-size: var(--text-sm); padding: var(--space-2) var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-surface); margin-top: var(--space-3); }
+  .step-rail b { color: var(--color-accent); }
+
 </style></head><body>
 <div class="layout">
 <aside class="sidebar">
@@ -75,6 +82,7 @@ h2.section-title { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 <main class="main">
 <header class="topbar"><p class="brand">Theo Fitness</p><button class="finish" type="button">Finish</button></header>
 <h1>Squishy Quest</h1>
+<p class="step-rail"><b>Step 2 of 3: Move</b> · Next step: Progress, after you finish</p>
 <p class="session-meta"><strong>Move 3 of 6</strong> · 6 minutes left</p>
 <div class="desktop-grid">
 <div>
@@ -83,13 +91,11 @@ h2.section-title { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 <p class="timer-left">0:32 left</p>
 <h2>Jumping jacks</h2>
 <p class="cue">Arms up, feet out, soft knees.</p>
-<figure>
-<svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Simple figure doing jumping jacks"><circle cx="60" cy="24" r="10" fill="none" stroke="var(--color-text)" stroke-width="3"></circle><line x1="60" y1="34" x2="60" y2="68" stroke="var(--color-text)" stroke-width="3"></line><line x1="60" y1="44" x2="30" y2="24" stroke="var(--color-accent)" stroke-width="3"></line><line x1="60" y1="44" x2="90" y2="24" stroke="var(--color-accent)" stroke-width="3"></line><line x1="60" y1="68" x2="36" y2="102" stroke="var(--color-text)" stroke-width="3"></line><line x1="60" y1="68" x2="84" y2="102" stroke="var(--color-text)" stroke-width="3"></line></svg>
-<figcaption>Jumping jacks</figcaption>
-</figure>
+<img src="../assets/clear-plan/jumping-jacks.svg" class="move-img" alt="A figure doing jumping jacks">
 </div>
+<div class="actions"><button type="button">Pause</button><button type="button" class="primary-action">Skip this move</button></div>
 <div class="milo">
-<svg width="56" height="48" viewBox="0 0 56 48" role="img" aria-label="Milo, a soft squishy blob"><path d="M28 4 C44 4 52 16 52 26 C52 38 42 44 28 44 C14 44 4 38 4 26 C4 16 12 4 28 4 Z" fill="var(--color-accent-soft)" stroke="var(--color-accent)" stroke-width="2"></path><circle cx="20" cy="24" r="3" fill="var(--color-accent)"></circle><circle cx="36" cy="24" r="3" fill="var(--color-accent)"></circle></svg>
+<img src="../assets/clear-plan/milo.svg" class="milo-img" alt="Milo, your guide">
 <div><p class="milo-label">MILO SAYS</p><p class="quote">Nice and steady. You are doing well.</p></div>
 </div>
 <div class="progress-row"><p>2 of 6 moves done</p><p>50 XP when you finish</p></div>
@@ -98,7 +104,6 @@ h2.section-title { font-size: var(--text-lg); margin-bottom: var(--space-3); }
 <p class="label">NEXT MOVE</p>
 <p>Press-ups, 8</p>
 </div>
-<div class="actions"><button type="button">Pause</button><button type="button" class="primary-action">Skip this move</button></div>
 </div>
 <div>
 <section style="margin-top: 0;">

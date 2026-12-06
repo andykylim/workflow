@@ -57,6 +57,17 @@
     .panel p { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
     .move-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: var(--space-5); align-items: start; }
   }
+
+  .milo-img { width: 96px; height: 96px; flex: none; }
+  .move-img { width: 160px; height: 160px; display: block; margin: 0 auto; }
+  .thumb { width: 100%; height: auto; display: block; border-radius: var(--radius-md); }
+  .job-thumb { width: 100%; height: auto; display: block; border-radius: var(--radius-md); margin-bottom: var(--space-3); }
+  .quest { display: flex; gap: var(--space-2); list-style: none; padding: 0; margin: var(--space-3) 0 0; align-items: center; }
+  .quest li { width: 28px; height: 28px; border-radius: 50%; background: var(--color-surface); border: 2px solid var(--color-border); text-align: center; font-size: var(--text-xs); line-height: 24px; font-weight: var(--weight-strong); flex: none; }
+  .quest li.done { background: var(--color-positive); border-color: var(--color-positive); color: var(--color-accent-text); }
+  .quest li.now { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-text); }
+  .quest .quest-label { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-text-muted); border: 0; width: auto; height: auto; line-height: 1.4; background: none; }
+
 </style></head><body>
 <div class="app">
   <aside class="side">
@@ -81,19 +92,24 @@
     <div class="move-grid">
       <div style="display:flex;flex-direction:column;gap:var(--space-5);">
         <section class="move">
-          <svg viewBox="0 0 120 120" role="img" aria-label="A simple figure doing jumping jacks"><g fill="none" stroke="var(--color-accent)" stroke-width="5" stroke-linecap="round"><circle cx="60" cy="22" r="10"/><path d="M60 34 V72"/><path d="M60 44 L34 24"/><path d="M60 44 L86 24"/><path d="M60 72 L38 104"/><path d="M60 72 L82 104"/></g></svg>
           <p class="timer">0:32</p>
+          <img src="../assets/squishy-quest/jumping-jacks.svg" class="move-img" alt="A figure doing jumping jacks">
           <h2>Jumping jacks</h2>
           <p class="cue">Arms up, feet out, soft knees.</p>
           <p class="left">0:32 left</p>
         </section>
+        <div class="actions">
+          <button class="pause" type="button">Pause</button>
+          <button class="skip" type="button">Skip this move</button>
+        </div>
         <div class="milo">
-          <svg viewBox="0 0 120 100" role="img" aria-label="Milo, a soft squishy blob"><path d="M60 8 C90 8 112 30 112 56 C112 82 90 96 60 96 C30 96 8 82 8 56 C8 30 30 8 60 8 Z" fill="var(--color-chart-2)"/><circle cx="45" cy="50" r="6" fill="var(--color-text)"/><circle cx="75" cy="50" r="6" fill="var(--color-text)"/><circle cx="36" cy="62" r="6" fill="var(--color-accent-soft)"/><circle cx="84" cy="62" r="6" fill="var(--color-accent-soft)"/><path d="M48 66 Q60 76 72 66" fill="none" stroke="var(--color-text)" stroke-width="3" stroke-linecap="round"/></svg>
+          <img src="../assets/squishy-quest/milo.svg" class="milo-img" alt="Milo, your guide">
           <div class="bubble">
             <p class="who">Milo says</p>
             <p>Nice and steady. You are doing well.</p>
           </div>
         </div>
+        <ol class="quest" aria-label="Quest path, move 3 of 6"><li class="done">1</li><li class="done">2</li><li class="now">3</li><li>4</li><li>5</li><li>6</li><li class="quest-label">Move 3 of 6</li></ol>
         <section class="progress">
           <p>2 of 6 moves done</p>
           <p class="xp">50 XP when you finish</p>
@@ -106,11 +122,7 @@
           </div>
           <p class="count">8</p>
         </section>
-        <div class="actions">
-          <button class="pause" type="button">Pause</button>
-          <button class="skip" type="button">Skip this move</button>
-        </div>
-      </div>
+              </div>
       <section aria-label="Moves in this session">
         <ol class="list">
           <li class="done"><span class="num">1</span><span class="name">March in place</span><span class="time">1 minute</span><span class="state">done</span></li>
