@@ -65,14 +65,14 @@ Once the styles are reviewed, two quick ways to keep exploring:
 Once a style stands out, map the whole product in it:
 
 ```
-/deep-dive lifting-tracker dark-athletic
+/deep-dive meal-planner supper-table
 ```
 
 The agent first writes a flow map (sections, screens and the actions that link them), which appears straight away as its own tab with placeholders, so you can adjust the map before anything is designed. It then forks the style's tokens into the deep dive, so refining it never changes the shared style, and generates the remaining screens section by section. On the canvas, sections are rows and arrows show the flow; "Phone only" switches to showing desktop layouts too.
 
 ## Controls
 
-Switch views (Research, Concepts, Mood, Explore, Riffs, deep dives) from the bar, or the view menu on phones. Zoom controls sit in the bottom-right corner of the canvas. Drag or scroll to pan. Pinch, or hold ⌘/Ctrl and scroll, to zoom. Click a frame to select it, double-click to zoom into it, and press `0` to fit everything. A selected frame shows **▶ Try it**, which locks onto that screen so you can scroll and click inside it (Done, Esc or a click outside returns to the canvas), and **Open ↗** to view it on its own.
+The canvas opens on **Projects**: every project as a card with a preview, its idea and which stages are done. The **workflow** logo or the project menu's "All projects" brings you back. Inside a project, the bar shows the stages in order (1 Research, 2 Concepts, 3 Mood, 4 Explore; ones not done yet are greyed out), then the tools (Riffs, Components and deep dives). Phones get the same as a menu. Zoom controls sit in the bottom-right corner of the canvas. Drag or scroll to pan. Pinch, or hold ⌘/Ctrl and scroll, to zoom. Click a frame to select it, double-click to zoom into it, and press `0` to fit everything. A selected frame shows **▶ Try it**, which locks onto that screen so you can scroll and click inside it (Done, Esc or a click outside returns to the canvas), and **Open ↗** to view it on its own.
 
 ## Preview images
 
