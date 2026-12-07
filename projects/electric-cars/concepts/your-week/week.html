@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your week · Your Week</title>
+  <link rel="stylesheet" href="../../../../styles/base.css">
+  <link rel="stylesheet" href="../../../../styles/swiss/tokens.css">
+  <style>
+    .screen { width: 100%; min-height: 844px; background: var(--color-bg); padding: var(--space-5) var(--space-5) var(--space-7); }
+    .bar { display: flex; justify-content: space-between; align-items: baseline; }
+    .brand { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-md); letter-spacing: var(--tracking-display); }
+    .meta { font-size: var(--text-xs); color: var(--color-text-muted); }
+    h1 { margin-top: var(--space-4); font-size: var(--text-2xl); line-height: var(--leading-tight); }
+    .sub { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .qa { margin-top: var(--space-5); border-top: var(--border-width) solid var(--color-border); }
+    .qa .row { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); padding: var(--space-4) 0; border-bottom: var(--border-width) solid var(--color-border); font-size: var(--text-sm); }
+    .qa .row b { font-weight: var(--weight-strong); }
+    .qa .row span { color: var(--color-text-muted); font-size: var(--text-xs); display: block; margin-top: 2px; }
+    .answer { flex: none; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); padding: 8px 12px; font-weight: var(--weight-strong); font-size: var(--text-sm); background: var(--color-surface-2); }
+    .label { margin-top: var(--space-6); font-size: var(--text-xs); color: var(--color-text-muted); }
+    .card { margin-top: var(--space-3); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); padding: var(--space-4); }
+    .card h2 { font-size: var(--text-lg); }
+    .week-cost { margin-top: var(--space-2); font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-xl); }
+    .week-cost span { font-family: var(--font-body); font-weight: var(--weight-body); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .card p { margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.45; }
+    .card .fine { font-size: var(--text-xs); color: var(--color-text-muted); }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <div class="bar"><span class="brand">Your Week</span><span class="meta">Edit answers</span></div>
+    <h1>Tell it your week, it tells you the car.</h1>
+    <p class="sub">Three answers. Every car below is priced and ranged for your driving, not for a brochure.</p>
+    <div class="qa">
+      <div class="row"><div><b>How many miles a week?</b><span>School run, commute, errands</span></div><span class="answer">180 miles</span></div>
+      <div class="row"><div><b>Can you charge at home?</b><span>Driveway or garage, overnight</span></div><span class="answer">Yes</span></div>
+      <div class="row"><div><b>Your longest regular trip?</b><span>The one you actually make</span></div><span class="answer">London to Bristol, 120 miles</span></div>
+    </div>
+    <p class="label">For your week of 180 miles</p>
+    <div class="card">
+      <h2>Alder E1 · £289 / month</h2>
+      <div class="week-cost">£9.00 a week <span>· charging at home</span></div>
+      <p>One overnight charge covers your week. London to Bristol needs no stop: 178 winter miles against a 120-mile trip.</p>
+      <p class="fine">214 miles WLTP · 72 kW · 10 to 80% in 28 min · Grant: yes, £3,750 off</p>
+    </div>
+    <div class="card">
+      <h2>Kestrel Air · £349 / month</h2>
+      <div class="week-cost">£9.00 a week <span>· charging at home</span></div>
+      <p>One overnight charge covers your week with 65 miles to spare. London to Bristol needs no stop, and you could do it there and back.</p>
+      <p class="fine">292 miles WLTP · 135 kW · 10 to 80% in 18 min · Grant: yes, £3,750 off</p>
+    </div>
+    <div class="card">
+      <h2>Fernway Grand · £459 / month</h2>
+      <div class="week-cost">£9.00 a week <span>· charging at home</span></div>
+      <p>One overnight charge covers your week. You are paying for range you only use twice a year.</p>
+      <p class="fine">355 miles WLTP · 150 kW · 10 to 80% in 22 min · Grant: no, above the £37,000 cap</p>
+    </div>
+  </div>
+</body>
+</html>

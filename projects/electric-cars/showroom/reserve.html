@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve and finance · Showroom</title>
+  <link rel="stylesheet" href="../../../styles/base.css">
+  <link rel="stylesheet" href="../styles/showroom/tokens.css">
+  <style>
+    body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); font-size: var(--text-md); line-height: var(--leading-body); }
+    .masthead { display: flex; align-items: baseline; justify-content: space-between; padding: var(--space-4) var(--space-4) 0; max-width: 1240px; margin: 0 auto; }
+    .wordmark { font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); letter-spacing: var(--tracking-display); }
+    .wordmark span { color: var(--color-accent); }
+    .tagline { font-size: var(--text-xs); color: var(--color-text-muted); font-family: var(--font-mono); text-transform: uppercase; }
+    nav.top { display: none; }
+    main { padding: 0 var(--space-4) var(--space-8); max-width: 1240px; margin: 0 auto; }
+    .intro { padding: var(--space-5) 0 var(--space-2); }
+    .intro h1 { font: var(--weight-display) var(--text-2xl)/var(--leading-tight) var(--font-display); letter-spacing: var(--tracking-display); }
+    .progress { margin-top: var(--space-2); font: var(--weight-display) var(--text-sm)/1.4 var(--font-display); }
+    .progress span { color: var(--color-accent); }
+    .bar { height: 3px; margin-top: var(--space-2); background: var(--color-border); }
+    .bar i { display: block; height: 100%; width: calc(var(--value) * 1%); background: var(--color-accent); }
+    .ticket { position: relative; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-md); padding: var(--space-5); margin-top: var(--space-4); }
+    .seal { position: absolute; top: var(--space-4); right: var(--space-4); width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--color-accent); color: var(--color-accent); display: flex; align-items: center; justify-content: center; font: 600 var(--text-xs)/1.2 var(--font-mono); text-transform: uppercase; text-align: center; transform: rotate(8deg); }
+    .ticket h2 { font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); padding-right: 72px; }
+    .summary { margin-top: var(--space-2); font-size: var(--text-md); }
+    .summary b { font-weight: var(--weight-strong); }
+    .grant { margin-top: 2px; font-size: var(--text-sm); font-weight: var(--weight-strong); color: var(--color-positive); }
+    .terms { margin-top: var(--space-3); padding-top: var(--space-3); border-top: var(--border-width) solid var(--color-border); font-size: var(--text-sm); }
+    .block { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-sm); padding: var(--space-5); margin-top: var(--space-4); }
+    .block h2 { font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); }
+    .field { margin-top: var(--space-4); }
+    .field label { display: block; font-size: var(--text-sm); font-weight: var(--weight-strong); }
+    .field-row { display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-2); }
+    .field-row input { width: 140px; min-height: 52px; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg); color: var(--color-text); font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); padding: 0 var(--space-3); }
+    .field-row .hint { font-size: var(--text-sm); color: var(--color-text-muted); }
+    .monthly { margin-top: var(--space-4); font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); }
+    .monthly span { font: var(--weight-body) var(--text-sm)/1.4 var(--font-body); color: var(--color-text-muted); }
+    .finance-line { margin-top: var(--space-2); font-size: var(--text-sm); }
+    .finance-line b { font-weight: var(--weight-strong); }
+    .delivery label { display: flex; gap: var(--space-3); align-items: flex-start; margin-top: var(--space-3); font-size: var(--text-md); border-top: var(--border-width) solid var(--color-border); padding-top: var(--space-3); }
+    .delivery label:first-of-type { border-top: 0; padding-top: 0; }
+    .delivery input { margin-top: 5px; accent-color: var(--color-accent); }
+    .delivery b { font-weight: var(--weight-strong); }
+    .itemised { list-style: none; margin-top: var(--space-3); }
+    .itemised li { display: flex; justify-content: space-between; gap: var(--space-3); padding: var(--space-2) 0; border-top: var(--border-width) solid var(--color-border); font-size: var(--text-md); }
+    .itemised li:first-child { border-top: 0; }
+    .itemised li.total { font: var(--weight-display) var(--text-lg)/1.4 var(--font-display); border-top: 2px solid var(--color-text); }
+    .itemised li span:last-child { font-family: var(--font-mono); font-size: var(--text-sm); white-space: nowrap; }
+    .itemised li.total span:last-child { font-size: var(--text-md); }
+    .primary { display: block; width: 100%; min-height: 52px; border: 0; border-radius: var(--radius-md); background: var(--color-accent); color: var(--color-accent-text); font: 600 var(--text-md)/1.2 var(--font-body); text-align: center; text-decoration: none; line-height: 52px; margin-top: var(--space-5); }
+    .terms-under { margin: var(--space-2) 0 0; text-align: center; font-size: var(--text-xs); color: var(--color-text-muted); }
+    .back { display: block; text-align: center; margin-top: var(--space-3); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .steps { display: none; }
+    .pinned { display: none; }
+    @media (min-width: 900px) {
+      .masthead { padding: var(--space-5) var(--space-6) 0; }
+      nav.top { display: flex; gap: var(--space-5); font: var(--weight-display) var(--text-md)/1.4 var(--font-display); }
+      nav.top a { color: var(--color-text); text-decoration: none; }
+      nav.top a.on { color: var(--color-accent); border-bottom: 2px solid var(--color-accent); }
+      main { padding: 0 var(--space-6) var(--space-8); }
+      .intro h1 { font-size: var(--text-3xl); }
+      .layout { display: grid; grid-template-columns: 220px 1fr 360px; gap: var(--space-6); align-items: start; }
+      .steps { display: block; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-sm); padding: var(--space-5); position: sticky; top: var(--space-4); }
+      .steps h2 { font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); margin-bottom: var(--space-3); }
+      .steps ol { list-style: none; display: grid; gap: var(--space-3); }
+      .steps li { font-size: var(--text-md); color: var(--color-text-muted); }
+      .steps li b { display: inline-block; width: 28px; height: 28px; line-height: 28px; text-align: center; border: var(--border-width) solid var(--color-border); border-radius: 50%; font-family: var(--font-mono); font-size: var(--text-xs); margin-right: var(--space-2); }
+      .steps li.current { color: var(--color-text); font-weight: var(--weight-strong); }
+      .steps li.current b { background: var(--color-accent); color: var(--color-accent-text); border-color: var(--color-accent); }
+      .steps li.done b { color: var(--color-positive); border-color: var(--color-positive); }
+      .pinned { display: block; position: sticky; top: var(--space-4); }
+      .pinned .ticket, .pinned .block { margin-top: 0; }
+      .pinned .block { margin-top: var(--space-4); }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <p class="wordmark">All In<span>.</span></p>
+    <nav class="top" aria-label="Top navigation">
+      <a href="browse.html">Browse</a>
+      <a href="browse.html">Compare</a>
+      <a href="browse.html">How it works</a>
+      <a href="browse.html">Charging</a>
+      <a href="browse.html">Help</a>
+    </nav>
+    <p class="tagline">The showroom</p>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>Reserve the Kestrel Air</h1>
+      <p class="progress">Step 2 of 4: finance <span>· 50%</span></p>
+      <div class="bar"><i style="--value: 50"></i></div>
+    </section>
+    <div class="layout">
+      <aside class="steps" aria-label="Steps">
+        <h2>Your reservation</h2>
+        <ol>
+          <li class="done"><b>1</b>Your details</li>
+          <li class="current"><b>2</b>Finance</li>
+          <li><b>3</b>Delivery</li>
+          <li><b>4</b>Confirm</li>
+        </ol>
+      </aside>
+      <div class="form-col">
+        <section class="block" aria-label="Finance">
+          <h2>Finance</h2>
+          <div class="field">
+            <label for="deposit">Deposit</label>
+            <div class="field-row">
+              <input id="deposit" type="text" value="£3,000">
+              <span class="hint">minimum £1,000</span>
+            </div>
+          </div>
+          <p class="monthly">£349 a month <span>· updates with your deposit</span></p>
+          <p class="finance-line"><b>48 months</b> · <b>6.9% APR</b></p>
+          <p class="finance-line">£19,752 over 48 months, plus £3,000 deposit</p>
+        </section>
+        <section class="block delivery" aria-label="Delivery">
+          <h2>Delivery</h2>
+          <label><input type="radio" name="delivery" checked> <span><b>Delivered to your door by 16 December · free</b></span></label>
+          <label><input type="radio" name="delivery"> <span><b>Collect from London, 9 December</b></span></label>
+        </section>
+        <section class="block" aria-label="The whole price">
+          <h2>The whole price</h2>
+          <ul class="itemised">
+            <li><span>Cash</span><span>£31,900</span></li>
+            <li><span>Grant</span><span>−£3,750</span></li>
+            <li><span>After grant</span><span>£28,150</span></li>
+            <li><span>Deposit</span><span>£3,000</span></li>
+            <li><span>48 × £349</span><span>£16,752</span></li>
+            <li class="total"><span>Total payable</span><span>£19,752</span></li>
+          </ul>
+          <p class="terms">3-year warranty · 14-day money back · inspected · cancel free until delivery</p>
+        </section>
+        <a class="primary" href="reserve.html">Reserve for £3,000</a>
+        <p class="terms-under">6.9% APR · 48 months · £3,000 deposit · £19,752 total payable</p>
+        <a class="back" href="detail.html">Back to the car</a>
+      </div>
+      <div class="pinned">
+        <div class="ticket">
+          <div class="seal">Inspected</div>
+          <h2>Kestrel Air</h2>
+          <p class="summary"><b>Kestrel Air</b> · slate blue · £31,900 · £28,150 after grant</p>
+          <p class="grant">Grant: yes, £3,750 off · £28,150 after grant</p>
+          <p class="terms">3-year warranty · 14-day money back · inspected</p>
+        </div>
+        <section class="block" aria-label="The whole price, pinned">
+          <h2>The whole price</h2>
+          <ul class="itemised">
+            <li><span>Cash</span><span>£31,900</span></li>
+            <li><span>Grant</span><span>−£3,750</span></li>
+            <li><span>After grant</span><span>£28,150</span></li>
+            <li><span>Deposit</span><span>£3,000</span></li>
+            <li><span>48 × £349</span><span>£16,752</span></li>
+            <li class="total"><span>Total payable</span><span>£19,752</span></li>
+          </ul>
+          <p class="terms">3-year warranty · 14-day money back · inspected · cancel free until delivery</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

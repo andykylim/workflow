@@ -1,0 +1,547 @@
+{
+  "boards": [
+    {
+      "feeling": [
+        "charged",
+        "open",
+        "honest"
+      ],
+      "id": "shared",
+      "name": "The electric car, bought online",
+      "note": "The world every direction shares: the car, the charge, the road, the price."
+    },
+    {
+      "feeling": [
+        "calm",
+        "exact",
+        "honest"
+      ],
+      "id": "ledger",
+      "name": "Clear Ledger",
+      "note": "The price as a printed receipt: every figure itemised, nothing hidden."
+    },
+    {
+      "feeling": [
+        "open",
+        "bright",
+        "unhurried"
+      ],
+      "id": "long-way",
+      "name": "The Long Way",
+      "note": "The road and the trip: range as a journey with stops, not a number."
+    },
+    {
+      "feeling": [
+        "warm",
+        "personal",
+        "patient"
+      ],
+      "id": "showroom",
+      "name": "Showroom",
+      "note": "A high-street showroom in print: warm paper, a window ticket, a stamp."
+    },
+    {
+      "feeling": [
+        "brisk",
+        "precise",
+        "moving"
+      ],
+      "id": "departures",
+      "name": "Departures",
+      "note": "The borrowed world: airport and rail departure boards, flip rows and status."
+    }
+  ],
+  "created": "2026-12-07",
+  "pins": [
+    {
+      "id": "shared-3d21e7fe",
+      "board": "shared",
+      "kind": "photo",
+      "file": "images/shared-3d21e7fe.jpg",
+      "caption": "A blue electric taxi on a city street: the car as everyday transport, not a showpiece",
+      "credit": "Mic V. \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/33756577@N08/9701343182",
+      "license": "cc-by",
+      "openverse": "3d21e7fe-d7a7-487f-847f-969e51c040ba"
+    },
+    {
+      "id": "shared-ee643880",
+      "board": "shared",
+      "kind": "photo",
+      "file": "images/shared-ee643880.jpg",
+      "caption": "An orange concept car on a show floor: the car as the thing in the room",
+      "credit": "smaedli \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/75264768@N00/3297960041",
+      "license": "cc-by",
+      "openverse": "ee643880-4bd7-474c-8de4-e6d7dfd3095a"
+    },
+    {
+      "id": "shared-557df16a",
+      "board": "shared",
+      "kind": "photo",
+      "file": "images/shared-557df16a.jpg",
+      "caption": "A green bay in a car park: charging as part of the everyday, marked out in paint",
+      "credit": "jurvetson \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/44124348109@N01/7619457920",
+      "license": "cc-by",
+      "openverse": "557df16a-fb3d-4992-8520-2d94d25bd287"
+    },
+    {
+      "id": "shared-81f61dce",
+      "board": "shared",
+      "kind": "photo",
+      "file": "images/shared-81f61dce.jpg",
+      "caption": "A road through cornfields under a storm sky: the trip as the reason for the car",
+      "credit": "Nicholas_T \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/14922165@N00/1405564540",
+      "license": "cc-by",
+      "openverse": "81f61dce-0872-437f-9002-c4c5138cb7fe"
+    },
+    {
+      "id": "shared-7c324908",
+      "board": "shared",
+      "kind": "photo",
+      "file": "images/shared-7c324908.jpg",
+      "caption": "Motorway light trails at night: the long drive home, and the charge that gets you there",
+      "credit": "Fr Antunes \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/12285897@N00/2256299640",
+      "license": "cc-by",
+      "openverse": "7c324908-1fda-4934-b36b-d6297dacd546"
+    },
+    {
+      "id": "shared-5efd8dee",
+      "board": "shared",
+      "kind": "photo",
+      "file": "images/shared-5efd8dee.jpg",
+      "caption": "An empty road under a wide sky: the drive, not the dashboard",
+      "credit": "Nicholas_T \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/14922165@N00/361161401",
+      "license": "cc-by",
+      "openverse": "5efd8dee-ea28-4dbf-9269-8ba21678cd0d",
+      "size": "l"
+    },
+    {
+      "id": "ledger-386f93df",
+      "board": "ledger",
+      "kind": "photo",
+      "file": "images/ledger-386f93df.jpg",
+      "caption": "A 1918 Board of Works receipt: the total at the bottom, signed off",
+      "credit": "Laineys Repertoire \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/76283671@N00/157827178",
+      "license": "cc-by",
+      "openverse": "386f93df-d1d5-49d8-b261-1888c7a7fb0c",
+      "size": "l"
+    },
+    {
+      "id": "ledger-5f968dc1",
+      "board": "ledger",
+      "kind": "photo",
+      "file": "images/ledger-5f968dc1.jpg",
+      "caption": "A till receipt close up: one line per thing, nothing hidden",
+      "credit": "Dan4th \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/43264265@N00/2213552778",
+      "license": "cc-by",
+      "openverse": "5f968dc1-fe6b-433c-a8e7-fb7fc1fa64f1"
+    },
+    {
+      "id": "ledger-06337f52",
+      "board": "ledger",
+      "kind": "photo",
+      "file": "images/ledger-06337f52.jpg",
+      "caption": "A receipt and coins on paper: the price, itemised, in black and white",
+      "credit": "Lauren Manning \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/28541331@N00/3426926016",
+      "license": "cc-by",
+      "openverse": "06337f52-f2fa-4b0b-af94-ac4542968190"
+    },
+    {
+      "id": "ledger-6ab38e22",
+      "board": "ledger",
+      "kind": "photo",
+      "file": "images/ledger-6ab38e22.jpg",
+      "caption": "An old ledger page: ruled lines and a steady hand",
+      "credit": "peagreengirl \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/95652992@N00/384744362",
+      "license": "cc-by",
+      "openverse": "6ab38e22-fc6e-4bce-8699-dda0f14f2c2d"
+    },
+    {
+      "id": "ledger-1c855486",
+      "board": "ledger",
+      "kind": "photo",
+      "file": "images/ledger-1c855486.jpg",
+      "caption": "A payroll journal in faded ink: columns of figures, kept by hand",
+      "credit": "peagreengirl \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/95652992@N00/396463634",
+      "license": "cc-by",
+      "openverse": "1c855486-2d56-4dd2-aed4-55a93b94e55f"
+    },
+    {
+      "id": "long-way-d987164f",
+      "board": "long-way",
+      "kind": "photo",
+      "file": "images/long-way-d987164f.jpg",
+      "caption": "A road running to a village under a wide sky: the destination in sight",
+      "credit": "prague.czech.photo \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/99424477@N04/15214051925",
+      "license": "cc-by",
+      "openverse": "d987164f-4483-4ae3-b3d2-0c1898c42a5d"
+    },
+    {
+      "id": "long-way-1c8e0be6",
+      "board": "long-way",
+      "kind": "photo",
+      "file": "images/long-way-1c8e0be6.jpg",
+      "caption": "A country road through fields: the start of a long drive",
+      "credit": "\u0427\u0435\u043b\u043e\u0432\u0435\u043a \u0441 \u0423\u0440\u0430\u043b\u0430 \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/44353614@N02/6099144837",
+      "license": "cc-by",
+      "openverse": "1c8e0be6-2526-4f61-9e6b-f2b5b9e42f00"
+    },
+    {
+      "id": "long-way-a8b62815",
+      "board": "long-way",
+      "kind": "photo",
+      "file": "images/long-way-a8b62815.jpg",
+      "caption": "A straight road through green fields: the green the direction takes its colour from",
+      "credit": "Eddi 07- Free Stock \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/47231550@N07/4685330421",
+      "license": "cc-by",
+      "openverse": "a8b62815-392a-4f30-b4fa-0ecee58a4c26",
+      "size": "l"
+    },
+    {
+      "id": "long-way-8630fba6",
+      "board": "long-way",
+      "kind": "photo",
+      "file": "images/long-way-8630fba6.jpg",
+      "caption": "Birchanger Green services at night: the stop on the way, lit up",
+      "credit": "Ian S \u00b7 CC BY-SA 2.0",
+      "source": "https://www.geograph.org.uk/photo/3693929",
+      "license": "cc-by-sa",
+      "openverse": "8630fba6-eddf-4227-83fd-f66b1531a9ec"
+    },
+    {
+      "id": "long-way-2ba4aa33",
+      "board": "long-way",
+      "kind": "photo",
+      "file": "images/long-way-2ba4aa33.jpg",
+      "caption": "A folded trail map: the route, planned on paper",
+      "credit": "666isMONEY \u262e \u2665 & \u2620 \u00b7 CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/32645377@N06/4316772838",
+      "license": "cc-by-sa",
+      "openverse": "2ba4aa33-96da-482d-9e9c-f68f391bddde"
+    },
+    {
+      "id": "long-way-6eb1c160",
+      "board": "long-way",
+      "kind": "photo",
+      "file": "images/long-way-6eb1c160.jpg",
+      "caption": "A road map of Argentina: the whole journey at a glance",
+      "credit": "thejourney1972 (South America addicted) \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/50694521@N00/2746302154",
+      "license": "cc-by",
+      "openverse": "6eb1c160-da0d-428c-a3a4-6331dba3d838"
+    },
+    {
+      "id": "showroom-e57c93e5",
+      "board": "showroom",
+      "kind": "photo",
+      "file": "images/showroom-e57c93e5.jpg",
+      "caption": "A grand staircase in a warm hall: the showroom as a place worth entering",
+      "credit": "dalecruse \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/91873384@N04/52478085397",
+      "license": "cc-by",
+      "openverse": "e57c93e5-5649-4071-8e88-eebd04750f88"
+    },
+    {
+      "id": "showroom-3751feee",
+      "board": "showroom",
+      "kind": "photo",
+      "file": "images/showroom-3751feee.jpg",
+      "caption": "A blue car on a show floor: the car in the room, lit for looking",
+      "credit": "irwandy \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/15468843@N00/3124603445",
+      "license": "cc-by",
+      "openverse": "3751feee-cf4d-4899-99d7-0ddaa6e08b0c"
+    },
+    {
+      "id": "showroom-e6bb83b2",
+      "board": "showroom",
+      "kind": "photo",
+      "file": "images/showroom-e6bb83b2.jpg",
+      "caption": "A white building in daylight: calm, plain, well kept",
+      "credit": "Menachim Czertok \u00b7 CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/37042603@N05/3411564022",
+      "license": "cc-by-sa",
+      "openverse": "e6bb83b2-9e54-46fb-a046-f40ac34d0dc0"
+    },
+    {
+      "id": "showroom-ee36ede7",
+      "board": "showroom",
+      "kind": "photo",
+      "file": "images/showroom-ee36ede7.jpg",
+      "caption": "A warm room with a red sofa and wood floor: the red the direction takes its colour from",
+      "credit": "Jeremy Levine Design \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/25186605@N04/16714470544",
+      "license": "cc-by",
+      "openverse": "ee36ede7-8128-436b-b52d-47afa0ba252e",
+      "size": "l"
+    },
+    {
+      "id": "showroom-310f7618",
+      "board": "showroom",
+      "kind": "photo",
+      "file": "images/showroom-310f7618.jpg",
+      "caption": "A Route 66 gas station, red and cream: the forecourt as a friendly place",
+      "credit": "Loco Steve \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/36989019@N08/6014575502",
+      "license": "cc-by",
+      "openverse": "310f7618-ac94-48c4-a271-75dd8d932540"
+    },
+    {
+      "id": "departures-82cfbd81",
+      "board": "departures",
+      "kind": "photo",
+      "file": "images/departures-82cfbd81.jpg",
+      "caption": "Changi departures board: rows of flights, status in a column",
+      "credit": "Snipergirl \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/64885532@N00/2190339380",
+      "license": "cc-by",
+      "openverse": "82cfbd81-146f-44b4-a076-07d4e1431b66"
+    },
+    {
+      "id": "departures-b0b93650",
+      "board": "departures",
+      "kind": "photo",
+      "file": "images/departures-b0b93650.jpg",
+      "caption": "A blue departures board in Sydney: the blue the direction takes its colour from",
+      "credit": "Simon_sees \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/39551170@N02/16101202963",
+      "license": "cc-by",
+      "openverse": "b0b93650-013c-4dce-b5c9-4803556dc83e",
+      "size": "l"
+    },
+    {
+      "id": "departures-d90d4b0c",
+      "board": "departures",
+      "kind": "photo",
+      "file": "images/departures-d90d4b0c.jpg",
+      "caption": "An All Departures board with a pink header: status you can read from across the room",
+      "credit": "Karen V Bryan \u00b7 CC BY-ND 2.0",
+      "source": "https://www.flickr.com/photos/8026448@N06/30578300361",
+      "license": "cc-by-nd",
+      "openverse": "d90d4b0c-c799-4c09-8277-57ca9f2e958f"
+    },
+    {
+      "id": "departures-97ce6246",
+      "board": "departures",
+      "kind": "photo",
+      "file": "images/departures-97ce6246.jpg",
+      "caption": "A flip departures board: one line per departure, the next one first",
+      "credit": "Holiday Gems \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/117849715@N07/12585642723",
+      "license": "cc-by",
+      "openverse": "97ce6246-f13c-4e40-8f0b-0346cdf0ae68"
+    },
+    {
+      "id": "departures-bc5a3ef9",
+      "board": "departures",
+      "kind": "photo",
+      "file": "images/departures-bc5a3ef9.jpg",
+      "caption": "A next-train board at a country station: the board as a small, plain sign",
+      "credit": "Bex.Walton \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/7831824@N04/54048096274",
+      "license": "cc-by",
+      "openverse": "bc5a3ef9-4836-4387-b391-466ea4055e93"
+    },
+    {
+      "id": "departures-1b1fdfe9",
+      "board": "departures",
+      "kind": "photo",
+      "file": "images/departures-1b1fdfe9.jpg",
+      "caption": "Canary Wharf station: steel, glass and a train on time",
+      "credit": "Loco Steve \u00b7 CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/36989019@N08/8099494360",
+      "license": "cc-by-sa",
+      "openverse": "1b1fdfe9-3c40-4395-b399-7f9702d15cbe"
+    },
+    {
+      "id": "departures-0ac464b1",
+      "board": "departures",
+      "kind": "photo",
+      "file": "images/departures-0ac464b1.jpg",
+      "caption": "A red train at a platform at night: the next departure, lit up",
+      "credit": "Smeet Chowdhury \u00b7 CC BY 2.0",
+      "source": "https://www.flickr.com/photos/50628848@N07/6465446559",
+      "license": "cc-by",
+      "openverse": "0ac464b1-cac8-4ceb-8511-c831b504ab7b"
+    },
+    {
+      "id": "shared-palette",
+      "board": "shared",
+      "kind": "palette",
+      "colors": [
+        "#f4f1ea",
+        "#d8cfc0",
+        "#3a3a34",
+        "#7a6a4f",
+        "#a84830"
+      ],
+      "caption": "Paper, road and dusk: the neutrals every direction starts from"
+    },
+    {
+      "id": "shared-words",
+      "board": "shared",
+      "kind": "copy",
+      "text": "Every car, priced with everything on it.",
+      "caption": "The pitch, said plainly"
+    },
+    {
+      "id": "ledger-palette",
+      "board": "ledger",
+      "kind": "palette",
+      "colors": [
+        "#f7f3e8",
+        "#e8e0c8",
+        "#2b2620",
+        "#bb5928",
+        "#6b6252"
+      ],
+      "caption": "Receipt paper, faded ink and the red stamp: the ledger's colours"
+    },
+    {
+      "id": "ledger-type-space",
+      "board": "ledger",
+      "kind": "type",
+      "font": "Space Grotesk",
+      "sample": "\u00a3289 a month \u00b7 6.9% APR \u00b7 \u00a33,000 deposit",
+      "caption": "Technical and exact, for figures that must be read at a glance"
+    },
+    {
+      "id": "ledger-type-plex",
+      "board": "ledger",
+      "kind": "type",
+      "font": "IBM Plex Sans",
+      "sample": "214 miles WLTP, about 178 miles in winter",
+      "caption": "Plain and businesslike for the body of the receipt"
+    },
+    {
+      "id": "ledger-words",
+      "board": "ledger",
+      "kind": "copy",
+      "text": "Here is the whole price. Nothing is on another page.",
+      "caption": "The ledger's promise, in its voice"
+    },
+    {
+      "id": "long-way-palette",
+      "board": "long-way",
+      "kind": "palette",
+      "colors": [
+        "#f2f5ec",
+        "#dfe8d2",
+        "#2e3b2a",
+        "#138626",
+        "#7a8a6a"
+      ],
+      "caption": "Field green, pale sky and dark hedgerow: the long way's colours"
+    },
+    {
+      "id": "long-way-type-fraunces",
+      "board": "long-way",
+      "kind": "type",
+      "font": "Fraunces",
+      "sample": "One stop, 18 minutes, and you are in Cornwall.",
+      "caption": "Warm and open, for a direction about the journey"
+    },
+    {
+      "id": "long-way-type-figtree",
+      "board": "long-way",
+      "kind": "type",
+      "font": "Figtree",
+      "sample": "292 miles WLTP \u00b7 135 kW \u00b7 10 to 80% in 18 minutes",
+      "caption": "Friendly and clear for the figures under the headline"
+    },
+    {
+      "id": "long-way-words",
+      "board": "long-way",
+      "kind": "copy",
+      "text": "One stop, eighteen minutes, and you are in Cornwall.",
+      "caption": "The journey, told as a sentence"
+    },
+    {
+      "id": "showroom-palette",
+      "board": "showroom",
+      "kind": "palette",
+      "colors": [
+        "#f8f1e6",
+        "#e8d9c0",
+        "#33291f",
+        "#c00000",
+        "#a1694e"
+      ],
+      "caption": "Warm paper, wood and the red sofa: the showroom's colours"
+    },
+    {
+      "id": "showroom-type-newsreader",
+      "board": "showroom",
+      "kind": "type",
+      "font": "Newsreader",
+      "sample": "Come in, look around, take your time.",
+      "caption": "Literate and unhurried, for a direction that wants to be read slowly"
+    },
+    {
+      "id": "showroom-type-instrument",
+      "board": "showroom",
+      "kind": "type",
+      "font": "Instrument Sans",
+      "sample": "3-year warranty \u00b7 14-day money back \u00b7 inspected",
+      "caption": "Warm and plain for the terms on the window ticket"
+    },
+    {
+      "id": "showroom-words",
+      "board": "showroom",
+      "kind": "copy",
+      "text": "Come in. The price is on the window, and so is everything else.",
+      "caption": "The showroom's invitation"
+    },
+    {
+      "id": "departures-palette",
+      "board": "departures",
+      "kind": "palette",
+      "colors": [
+        "#f4f6f8",
+        "#dbe2e8",
+        "#101418",
+        "#0018d8",
+        "#6b7a86"
+      ],
+      "caption": "Board white, steel grey and signal blue: the departures board's colours"
+    },
+    {
+      "id": "departures-type-archivo",
+      "board": "departures",
+      "kind": "type",
+      "font": "Archivo",
+      "sample": "KESTREL AIR \u00b7 16 DEC \u00b7 ON TIME",
+      "caption": "Bold and condensed, like a board you read from across the room"
+    },
+    {
+      "id": "departures-type-inter",
+      "board": "departures",
+      "kind": "type",
+      "font": "Inter",
+      "sample": "\u00a3349 a month \u00b7 \u00a331,900 \u00b7 delivered in 9 days",
+      "caption": "Neutral and exact for the rows under the headline"
+    },
+    {
+      "id": "departures-words",
+      "board": "departures",
+      "kind": "copy",
+      "text": "Kestrel Air \u00b7 16 December \u00b7 on time \u00b7 \u00a3349 a month.",
+      "caption": "The board's voice: one line, everything in it"
+    }
+  ],
+  "summary": "The boards reach for a seller that feels like a printed price list, a road trip and a departures board at once: paper and ink where the market is black glass, journeys where the market shows a number, and status you can read at a glance.",
+  "title": "All In"
+}

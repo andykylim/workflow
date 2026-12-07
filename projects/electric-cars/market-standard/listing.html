@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store listing · Market Standard</title>
+  <link rel="stylesheet" href="../../../styles/base.css">
+  <link rel="stylesheet" href="../styles/market-standard/tokens.css">
+  <style>
+    .page { padding: var(--space-4) var(--space-4) var(--space-8); }
+    .store-head { display: flex; gap: var(--space-4); align-items: flex-start; }
+    .appicon { flex: none; width: 88px; height: 88px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); }
+    .appicon img { width: 100%; height: 100%; object-fit: cover; }
+    .store-head h1 { font-size: var(--text-2xl); }
+    .store-head .tagline { margin-top: var(--space-1); font-size: var(--text-md); color: var(--color-text-muted); }
+    .store-head .meta { margin-top: var(--space-1); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .get { display: block; width: 100%; min-height: 48px; margin-top: var(--space-4); border: 0; border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-text); font: 600 var(--text-md)/1.2 var(--font-body); }
+    .lines { margin-top: var(--space-5); }
+    .lines li { display: flex; gap: var(--space-3); padding: var(--space-3) 0; border-bottom: var(--border-width) solid var(--color-border); font-size: var(--text-md); }
+    .lines li:last-child { border-bottom: 0; }
+    .lines .num { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--color-accent-soft); color: var(--color-accent); display: flex; align-items: center; justify-content: center; font-size: var(--text-sm); font-weight: var(--weight-strong); }
+    .price-line { margin-top: var(--space-4); font-size: var(--text-md); font-weight: var(--weight-strong); }
+    .shots { margin-top: var(--space-5); }
+    .shots h2 { font-size: var(--text-lg); margin-bottom: var(--space-3); }
+    .shot { margin-top: var(--space-4); }
+    .shot figure { margin: 0; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); }
+    .mini { height: 340px; overflow: hidden; background: var(--color-bg); padding: var(--space-4); }
+    .mini img { width: 100%; height: 150px; object-fit: cover; border-radius: var(--radius-md); }
+    .mini h3 { margin-top: var(--space-3); font-size: var(--text-lg); }
+    .mini .m-price { margin-top: var(--space-1); font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); }
+    .mini .m-price span { font: var(--weight-body) var(--text-sm)/1.4 var(--font-body); color: var(--color-text-muted); }
+    .mini p { margin-top: var(--space-1); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .mini .m-hero { background: var(--color-text); color: var(--color-bg); border-radius: var(--radius-md); padding: var(--space-3); margin: calc(var(--space-4) * -1); margin-bottom: var(--space-3); }
+    .mini .m-hero h3 { color: var(--color-bg); }
+    .mini .m-hero p { color: var(--color-text-muted); }
+    .shot figcaption { padding: var(--space-3) var(--space-4); font-size: var(--text-sm); font-weight: var(--weight-strong); background: var(--color-surface); border-top: var(--border-width) solid var(--color-border); }
+    @media (min-width: 900px) {
+      .page { padding: var(--space-6) var(--space-6) var(--space-8); max-width: 1200px; margin: 0 auto; }
+      .store-top { display: flex; gap: var(--space-6); align-items: flex-start; justify-content: space-between; }
+      .store-head { flex: 1; }
+      .appicon { width: 120px; height: 120px; }
+      .get { width: 180px; margin-top: 0; flex: none; }
+      .lines { max-width: 640px; }
+      .shots-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+      .shot { margin-top: 0; }
+      .mini { height: 420px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="store-top">
+      <div class="store-head">
+        <div class="appicon">
+          <img src="../assets/market-standard/kestrel-air.jpg" alt="All In app icon">
+        </div>
+        <div>
+          <h1>All In</h1>
+          <p class="tagline">Every car, priced with everything on it.</p>
+          <p class="meta">Shopping · Free</p>
+        </div>
+      </div>
+      <button class="get" type="button">Get</button>
+    </div>
+    <ol class="lines">
+      <li><span class="num">1</span> Range with its winter figure, charging speed and 10 to 80% time on every card.</li>
+      <li><span class="num">2</span> Monthly and cash together, with APR, deposit and total before you tap Buy.</li>
+      <li><span class="num">3</span> Grant yes or no on the car, and delivery with date and cost.</li>
+    </ol>
+    <p class="price-line">Free to browse. No account needed to compare cars.</p>
+    <section class="shots" aria-label="Screenshots">
+      <h2>Screenshots</h2>
+      <div class="shots-grid">
+        <div class="shot">
+          <figure>
+            <div class="mini">
+              <div class="m-hero"><h3>Make the EV choice</h3><p>Save up to £3,750 with the EV grant. Shop EV deals now.</p></div>
+              <img src="../assets/market-standard/alder-e1.jpg" alt="Alder E1, glacier white">
+              <h3>Alder E1</h3>
+              <p class="m-price">£289 <span>/ month</span></p>
+              <p>£24,500 cash · Grant: yes, £3,750 off</p>
+            </div>
+            <figcaption>The whole price on one card</figcaption>
+          </figure>
+        </div>
+        <div class="shot">
+          <figure>
+            <div class="mini">
+              <img src="../assets/market-standard/kestrel-air.jpg" alt="Kestrel Air, slate blue">
+              <h3>Kestrel Air</h3>
+              <p class="m-price">£349 <span>/ month</span></p>
+              <p>£31,900 cash · 292 miles WLTP, about 245 in winter</p>
+            </div>
+            <figcaption>The winter range, not just WLTP</figcaption>
+          </figure>
+        </div>
+        <div class="shot">
+          <figure>
+            <div class="mini">
+              <h3>Reserve the Kestrel Air</h3>
+              <p>Step 2 of 4: finance</p>
+              <p class="m-price">£349 <span>/ month</span></p>
+              <p>6.9% APR · 48 months · £3,000 deposit · £19,752 total payable</p>
+              <p>Delivered to your door by 16 December · free</p>
+            </div>
+            <figcaption>Finance with its terms on show</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All In · Store listing · Departures</title>
+  <link rel="stylesheet" href="../../../styles/base.css">
+  <link rel="stylesheet" href="../styles/departures/tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); margin: 0; }
+    a { color: inherit; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: var(--space-4); }
+
+    .topbar { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); padding: var(--space-3) 0; border-bottom: 2px solid var(--color-text); }
+    .brand { font: var(--weight-display) var(--text-xl)/1 var(--font-display); text-transform: var(--case-display); letter-spacing: var(--tracking-display); margin: 0; }
+    .brand span { color: var(--color-positive); }
+    .clock { font: 500 var(--text-xs)/1.4 var(--font-mono); color: var(--color-text-muted); text-transform: uppercase; text-align: right; }
+    .clock b { display: block; color: var(--color-text); font-size: var(--text-sm); }
+
+    /* App header */
+    .app-head { display: flex; gap: var(--space-4); align-items: flex-start; margin-top: var(--space-5); }
+    .icon { flex: 0 0 88px; width: 88px; height: 88px; background: var(--color-accent); color: var(--color-accent-text); border-radius: var(--radius-sm); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .icon b { font: var(--weight-display) var(--text-2xl)/1 var(--font-display); text-transform: var(--case-display); }
+    .icon span { font: 600 var(--text-xs)/1.4 var(--font-mono); text-transform: uppercase; margin-top: 2px; }
+    .app-head h1 { font: var(--weight-display) var(--text-2xl)/var(--leading-tight) var(--font-display); text-transform: var(--case-display); letter-spacing: var(--tracking-display); margin: 0; }
+    .app-head .tagline { font-size: var(--text-md); color: var(--color-text-muted); margin: var(--space-2) 0 0; line-height: 1.4; }
+    .app-head .meta { font: 500 var(--text-xs)/1.4 var(--font-mono); text-transform: uppercase; color: var(--color-text-muted); margin: var(--space-2) 0 0; }
+
+    .primary { display: block; width: 100%; min-height: 56px; border: 0; border-radius: var(--radius-sm); background: var(--color-accent); color: var(--color-accent-text); font: 700 var(--text-sm)/1.2 var(--font-mono); text-transform: uppercase; letter-spacing: 0.05em; margin-top: var(--space-5); cursor: pointer; }
+
+    /* Board row (Signature): now boarding */
+    .dep { display: grid; grid-template-columns: 64px 1fr auto; gap: var(--space-2); padding: var(--space-4) 0; border-bottom: var(--border-width) solid var(--color-border); align-items: start; margin-top: var(--space-5); }
+    .date { font: 500 var(--text-sm)/1.3 var(--font-mono); }
+    .date span { display: block; font-weight: var(--weight-body); color: var(--color-text-muted); font-size: var(--text-xs); }
+    .dep h2 { font: var(--weight-display) var(--text-md)/1.2 var(--font-display); text-transform: var(--case-display); letter-spacing: var(--tracking-display); margin: 0; }
+    .dep .sub { font-size: var(--text-xs); color: var(--color-text-muted); margin: 2px 0 0; line-height: 1.4; }
+    .price { text-align: right; }
+    .price b { display: block; font: var(--weight-display) var(--text-md)/1.2 var(--font-display); }
+    .price span { font-size: var(--text-xs); color: var(--color-text-muted); }
+    .status { grid-column: 2 / 4; font: 600 var(--text-xs)/1.4 var(--font-mono); text-transform: uppercase; color: var(--color-positive); }
+
+    h2.section { font: var(--weight-display) var(--text-md)/1.2 var(--font-display); text-transform: var(--case-display); letter-spacing: var(--tracking-display); margin: var(--space-5) 0 var(--space-2); padding-bottom: var(--space-2); border-bottom: 2px solid var(--color-text); }
+    .lines { list-style: none; margin: 0; padding: 0; counter-reset: line; }
+    .lines li { counter-increment: line; display: flex; gap: var(--space-3); padding: var(--space-3) 0; border-bottom: var(--border-width) solid var(--color-border); font-size: var(--text-sm); line-height: var(--leading-body); }
+    .lines li::before { content: counter(line, decimal-leading-zero); font: 700 var(--text-sm)/1.5 var(--font-mono); color: var(--color-positive); }
+    .price-line { font: 600 var(--text-sm)/1.5 var(--font-mono); margin: var(--space-4) 0 0; }
+    .price-line span { color: var(--color-text-muted); font-weight: 500; }
+
+    /* Framed screenshots */
+    .shots { display: grid; gap: var(--space-4); margin-top: var(--space-3); }
+    .shot { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-sm); overflow: hidden; background: var(--color-surface); }
+    .mini { height: 340px; overflow: hidden; padding: var(--space-4); }
+    .mini img { width: 100%; height: 140px; object-fit: cover; border-radius: var(--radius-sm); }
+    .mini h3 { margin-top: var(--space-3); font: var(--weight-display) var(--text-md)/1.2 var(--font-display); text-transform: var(--case-display); letter-spacing: var(--tracking-display); }
+    .mini .m-price { margin-top: var(--space-1); font: var(--weight-display) var(--text-md)/1.2 var(--font-display); }
+    .mini .m-price span { font: var(--weight-body) var(--text-xs)/1.4 var(--font-body); color: var(--color-text-muted); }
+    .mini p { margin-top: var(--space-1); font-size: var(--text-xs); color: var(--color-text-muted); line-height: 1.4; }
+    .mini .m-row { display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: var(--border-width) solid var(--color-border); font-size: var(--text-sm); }
+    .mini .m-row b { font-family: var(--font-mono); font-weight: 600; }
+    .shot figcaption { padding: var(--space-3) var(--space-4); font: 600 var(--text-xs)/1.4 var(--font-mono); text-transform: uppercase; border-top: var(--border-width) solid var(--color-border); display: flex; justify-content: space-between; gap: var(--space-2); }
+    .shot figcaption span:last-child { color: var(--color-text-muted); }
+
+    @media (min-width: 900px) {
+      .wrap { padding: var(--space-5) var(--space-6); }
+      .topbar { align-items: center; }
+      .store-grid { display: grid; grid-template-columns: 1fr 340px; gap: var(--space-6); align-items: start; margin-top: var(--space-5); }
+      .app-head { margin-top: 0; }
+      .primary { width: 220px; margin-top: var(--space-4); }
+      .shots { grid-template-columns: repeat(3, 1fr); }
+      .mini { height: 420px; }
+      .shots-wrap { grid-column: 1 / 3; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <p class="brand">Store<span>.</span></p>
+      <p class="clock"><b>20:10</b>Mon 7 Dec · Departures</p>
+    </header>
+
+    <div class="store-grid">
+      <main>
+        <div class="app-head">
+          <div class="icon" aria-label="All In app icon"><b>AI</b><span>All In</span></div>
+          <div>
+            <h1>All In</h1>
+            <p class="tagline">Every car, priced with everything on it.</p>
+            <p class="meta">Shopping · Free</p>
+          </div>
+        </div>
+        <button class="primary" type="button">Get</button>
+
+        <article class="dep" aria-label="Now boarding">
+          <div class="date">16 Dec<span>Wed · 9 days</span></div>
+          <div class="car">
+            <h2>Kestrel Air</h2>
+            <p class="sub">292 miles WLTP · 135 kW · Grant: yes, £3,750 off</p>
+          </div>
+          <div class="price"><b>£349 / mo</b><span>£31,900</span></div>
+          <div class="status">On time · Now boarding</div>
+        </article>
+
+        <h2 class="section">What it does</h2>
+        <ol class="lines">
+          <li>Range with its winter figure, charging speed and 10 to 80% time on every card.</li>
+          <li>Monthly and cash together, with APR, deposit and total before you tap Buy.</li>
+          <li>Grant yes or no on the car, and delivery with date and cost.</li>
+        </ol>
+        <p class="price-line">Free to browse. <span>No account needed to compare cars.</span></p>
+      </main>
+
+      <div class="shots-wrap">
+        <h2 class="section">Screenshots</h2>
+        <div class="shots">
+          <figure class="shot">
+            <div class="mini">
+              <h3>Kestrel Air</h3>
+              <p>292 miles WLTP · 135 kW · Grant: yes, £3,750 off</p>
+              <p class="m-price">£349 / mo <span>· £31,900</span></p>
+              <p>On time · 3 in stock · Arrives 16 Dec</p>
+            </div>
+            <figcaption><span>The whole price on one card</span><span>Browse</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="mini">
+              <img src="../assets/departures/kestrel-air.jpg" alt="Kestrel Air, slate blue">
+              <h3>Kestrel Air</h3>
+              <p class="m-row"><span>Range, WLTP</span><b>292 miles</b></p>
+              <p class="m-row"><span>Range, winter</span><b>about 245 miles</b></p>
+              <p class="m-row"><span>Charge, 10 to 80%</span><b>18 min · 135 kW</b></p>
+            </div>
+            <figcaption><span>The winter range, not just WLTP</span><span>Detail</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="mini">
+              <h3>Reserve the Kestrel Air</h3>
+              <p>Step 2 of 4 · Finance · Boarding</p>
+              <p class="m-price">£349 / mo <span>· 6.9% APR</span></p>
+              <p>Deposit £3,000 · 48 months · £19,752 total payable</p>
+              <p>Delivered to your door by 16 December · free</p>
+            </div>
+            <figcaption><span>Finance with its terms on show</span><span>Reserve</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

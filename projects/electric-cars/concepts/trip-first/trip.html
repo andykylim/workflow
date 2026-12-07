@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pick a trip · Trip First</title>
+  <link rel="stylesheet" href="../../../../styles/base.css">
+  <link rel="stylesheet" href="../../../../styles/swiss/tokens.css">
+  <style>
+    .screen { width: 100%; min-height: 844px; background: var(--color-bg); padding: var(--space-5) var(--space-5) var(--space-7); }
+    .bar { display: flex; justify-content: space-between; align-items: baseline; }
+    .brand { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-md); letter-spacing: var(--tracking-display); }
+    .meta { font-size: var(--text-xs); color: var(--color-text-muted); }
+    h1 { margin-top: var(--space-4); font-size: var(--text-2xl); line-height: var(--leading-tight); }
+    .sub { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .trips { margin-top: var(--space-5); border-top: var(--border-width) solid var(--color-border); }
+    .trip { display: flex; justify-content: space-between; align-items: center; padding: var(--space-4) 0; border-bottom: var(--border-width) solid var(--color-border); font-size: var(--text-sm); }
+    .trip b { font-weight: var(--weight-strong); }
+    .trip span { display: block; color: var(--color-text-muted); font-size: var(--text-xs); margin-top: 2px; }
+    .trip.on b { text-decoration: underline; text-underline-offset: 3px; }
+    .label { margin-top: var(--space-6); font-size: var(--text-xs); color: var(--color-text-muted); }
+    .card { margin-top: var(--space-3); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); padding: var(--space-4); }
+    .card h2 { font-size: var(--text-lg); }
+    .stops { margin-top: var(--space-2); font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-xl); }
+    .stops span { font-family: var(--font-body); font-weight: var(--weight-body); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .card p { margin-top: var(--space-2); font-size: var(--text-sm); line-height: 1.45; }
+    .card .fine { font-size: var(--text-xs); color: var(--color-text-muted); }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <div class="bar"><span class="brand">Trip First</span><span class="meta">Your trips</span></div>
+    <h1>Choose the trip, then the car that does it.</h1>
+    <p class="sub">Pick a trip you actually make. Every car is shown as stops, minutes and cost.</p>
+    <div class="trips">
+      <div class="trip on"><div><b>London to Cornwall</b><span>280 miles · twice a year</span></div><span>280 mi</span></div>
+      <div class="trip"><div><b>London to the Lake District</b><span>250 miles · once a year</span></div><span>250 mi</span></div>
+      <div class="trip"><div><b>London to Bristol</b><span>120 miles · every month</span></div><span>120 mi</span></div>
+    </div>
+    <p class="label">London to Cornwall, 280 miles</p>
+    <div class="card">
+      <h2>Alder E1 · £289 / month</h2>
+      <div class="stops">1 stop · 28 minutes <span>· £14.60 charging on the way</span></div>
+      <p>Stop once at Exeter services for 28 minutes. You arrive with 40 miles left.</p>
+      <p class="fine">214 miles WLTP, about 178 in winter · 72 kW · Grant: yes, £3,750 off</p>
+    </div>
+    <div class="card">
+      <h2>Kestrel Air · £349 / month</h2>
+      <div class="stops">1 stop · 18 minutes <span>· £12.40 charging on the way</span></div>
+      <p>Stop once at Exeter services for 18 minutes. You arrive with 85 miles left.</p>
+      <p class="fine">292 miles WLTP, about 245 in winter · 135 kW · Grant: yes, £3,750 off</p>
+    </div>
+    <div class="card">
+      <h2>Fernway Grand · £459 / month</h2>
+      <div class="stops">No stop <span>· £0 charging on the way</span></div>
+      <p>Drive straight through and arrive with 55 miles left. You pay £170 a month more for the one trip a year you make without stopping.</p>
+      <p class="fine">355 miles WLTP, about 300 in winter · 150 kW · Grant: no, above the £37,000 cap</p>
+    </div>
+  </div>
+</body>
+</html>

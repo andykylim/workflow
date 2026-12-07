@@ -1,0 +1,115 @@
+{
+  "styles": [
+    {
+      "id": "ledger",
+      "name": "Clear Ledger",
+      "summary": "The price as a printed receipt: every figure itemised on ruled paper, the red stamp for the grant.",
+      "swatches": [
+        "#f7f3e8",
+        "#fffdf6",
+        "#2b2620",
+        "#bb5928",
+        "#f3e2d8"
+      ],
+      "fonts": [
+        "Space Grotesk",
+        "IBM Plex Sans"
+      ],
+      "role": "direction",
+      "why": "Leads with the whole price: the receipt strip itemises monthly, APR, deposit, total and grant on every screen.",
+      "basis": [
+        "price-with-everything-on-it",
+        "filters-that-stay-put"
+      ]
+    },
+    {
+      "id": "long-way",
+      "name": "The Long Way",
+      "summary": "The road and the trip: range as a journey line with charge stops, open and unhurried.",
+      "swatches": [
+        "#f2f5ec",
+        "#fbfdf8",
+        "#2e3b2a",
+        "#138626",
+        "#dcefd9"
+      ],
+      "fonts": [
+        "Fraunces",
+        "Figtree"
+      ],
+      "role": "direction",
+      "why": "Leads with range as a journey: the winter figure the same size as WLTP, the charge stop on the line.",
+      "basis": [
+        "range-with-its-basis",
+        "progress-you-can-see"
+      ]
+    },
+    {
+      "id": "showroom",
+      "name": "Showroom",
+      "summary": "A warm showroom in print: paper, wood and a red stamp, the price on the window ticket.",
+      "swatches": [
+        "#f8f1e6",
+        "#fffaf1",
+        "#33291f",
+        "#c00000",
+        "#f6dcdc"
+      ],
+      "fonts": [
+        "Newsreader",
+        "Instrument Sans"
+      ],
+      "role": "direction",
+      "why": "Leads with trust as terms: every car gets a window ticket with warranty, money-back and inspected stamped on it.",
+      "basis": [
+        "trust-as-terms-not-stars",
+        "price-with-everything-on-it"
+      ]
+    },
+    {
+      "id": "departures",
+      "name": "Departures",
+      "summary": "The wildcard: the whole site as a departures board, rows that flip, a status column, one line per car.",
+      "swatches": [
+        "#101418",
+        "#181e24",
+        "#f4f6f8",
+        "#184860",
+        "#1c2f3e"
+      ],
+      "fonts": [
+        "Archivo",
+        "Inter"
+      ],
+      "role": "direction",
+      "wildcard": true,
+      "why": "The wildcard, borrowed from airport and rail departure boards: status in its own column, the next car first, progress as boarding.",
+      "basis": [
+        "progress-you-can-see",
+        "filters-that-stay-put"
+      ]
+    },
+    {
+      "id": "market-standard",
+      "name": "Market Standard",
+      "summary": "The control: what the product would look like if it copied the market, dark hero, big car photo, white cards.",
+      "swatches": [
+        "#ffffff",
+        "#ffffff",
+        "#111111",
+        "#481890",
+        "#ece6f8"
+      ],
+      "fonts": [
+        "Montserrat",
+        "Inter"
+      ],
+      "role": "control",
+      "why": "Copies the market's measured palettes and fonts, so the directions can be judged against it.",
+      "basis": [
+        "monthly-and-cash-together",
+        "trustpilot-stars-first"
+      ]
+    }
+  ]
+}

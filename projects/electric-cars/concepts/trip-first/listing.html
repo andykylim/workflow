@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store listing · Trip First</title>
+  <link rel="stylesheet" href="../../../../styles/base.css">
+  <link rel="stylesheet" href="../../../../styles/swiss/tokens.css">
+  <style>
+    .screen { width: 100%; min-height: 844px; background: var(--color-bg); padding: var(--space-6) 0 var(--space-7); }
+    .top { display: flex; gap: var(--space-4); align-items: center; padding: 0 var(--space-5); }
+    .app-icon { width: 88px; height: 88px; flex: none; border-radius: 20px; background: var(--color-text); color: var(--color-bg); display: flex; align-items: center; justify-content: center; }
+    .app-icon svg { width: 56px; height: 56px; }
+    .app-name { font-size: var(--text-2xl); }
+    .pitch { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.35; }
+    .cat { margin-top: var(--space-2); font-size: var(--text-xs); color: var(--color-text-muted); }
+    .get { display: block; width: calc(100% - 2 * var(--space-5)); margin: var(--space-5) var(--space-5) 0; height: 44px; border-radius: var(--radius-md); background: var(--color-accent); color: var(--color-accent-text); font-weight: var(--weight-strong); font-size: var(--text-md); }
+    .points { margin: var(--space-6) var(--space-5) 0; border-top: var(--border-width) solid var(--color-border); }
+    .points li { display: grid; grid-template-columns: 32px 1fr; padding: var(--space-4) 0; border-bottom: var(--border-width) solid var(--color-border); font-size: var(--text-sm); line-height: 1.4; }
+    .points .n { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--color-text-muted); padding-top: 2px; }
+    .label { margin: var(--space-6) var(--space-5) var(--space-3); font-size: var(--text-xs); color: var(--color-text-muted); }
+    .frame { margin: 0 var(--space-5); height: 290px; overflow: hidden; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); }
+    .frame-inner { width: 390px; background: var(--color-bg); transform: scale(0.876); transform-origin: 0 0; padding: var(--space-5); }
+    .frame-inner .brand { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-md); }
+    .frame-inner h1 { margin-top: var(--space-4); font-size: var(--text-2xl); line-height: 1.1; }
+    .frame-inner .card { margin-top: var(--space-4); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); padding: var(--space-4); }
+    .frame-inner .card h2 { font-size: var(--text-lg); }
+    .frame-inner .stops { margin-top: var(--space-2); font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-xl); }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <div class="top">
+      <div class="app-icon">
+        <svg viewBox="0 0 56 56" fill="none"><path d="M10 40 L28 14 L46 40" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="28" cy="40" r="4" fill="currentColor"/></svg>
+      </div>
+      <div>
+        <div class="app-name">Trip First</div>
+        <div class="pitch">Choose the trip, then the car that does it.</div>
+        <div class="cat">Shopping · Electric cars</div>
+      </div>
+    </div>
+    <button class="get">Get</button>
+    <ul class="points">
+      <li><span class="n">01</span><span>Pick a trip you actually make: Cornwall, the Lakes, Bristol.</span></li>
+      <li><span class="n">02</span><span>Every car shown as stops, minutes stopped and charging cost on the way.</span></li>
+      <li><span class="n">03</span><span>See what the extra range is really worth, in minutes saved.</span></li>
+    </ul>
+    <p class="label">Preview</p>
+    <div class="frame"><div class="frame-inner">
+      <div class="brand">Trip First</div>
+      <h1>Choose the trip, then the car that does it.</h1>
+      <div class="card">
+        <h2>Kestrel Air · £349 / month</h2>
+        <div class="stops">1 stop · 18 minutes</div>
+        <p style="margin-top:8px;font-size:13px;">Stop once at Exeter services. You arrive with 85 miles left.</p>
+      </div>
+    </div></div>
+  </div>
+</body>
+</html>

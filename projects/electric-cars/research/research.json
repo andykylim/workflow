@@ -1,0 +1,1876 @@
+{
+  "topic": "Selling electric cars online in the UK",
+  "question": "What do UK buyers get when they shop for an electric car online, and what does a new EV seller have to do better?",
+  "created": "2026-12-07",
+  "axes": {
+    "x": "Choice (one maker's range \u2192 every make)",
+    "y": "Buying help (self-serve list \u2192 guided, price-first)"
+  },
+  "moments": [
+    {
+      "id": "browse",
+      "name": "Browsing cars"
+    },
+    {
+      "id": "compare",
+      "name": "Comparing range, charging and cost"
+    },
+    {
+      "id": "detail",
+      "name": "Car detail"
+    },
+    {
+      "id": "reserve",
+      "name": "Reserving and finance"
+    },
+    {
+      "id": "ownership",
+      "name": "Ownership and charging"
+    }
+  ],
+  "competitors": [
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "url": "https://www.tesla.com/en_gb",
+      "kind": "direct",
+      "oneLiner": "Buy a new Model 3 or Model Y entirely online, configured to order, with Supercharger access built in.",
+      "audience": "Buyers who want a new EV without a dealer: configure online, pay a deposit, collect or take delivery",
+      "pricing": "Model 3 from \u00a337,990 to \u00a359,990; Model Y from \u00a344,990 to \u00a361,990 (UK list prices, 1 December 2026). No model qualifies for the Electric Car Grant: the cheapest is \u00a3990 above the \u00a337,000 cap.",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "strengths": [
+        "Two-model range is simple to choose between",
+        "WLTP range up to 466 miles (Model 3 Long Range RWD)",
+        "Supercharger network is the most dependable public charging in the UK",
+        "Online ordering with no dealer visit"
+      ],
+      "weaknesses": [
+        "Only two models on sale new in the UK; Model S and Model X withdrawn",
+        "No Apple CarPlay or Android Auto",
+        "No grant eligibility at any price point",
+        "App redesign complaints: charge state hidden after the September update"
+      ],
+      "reviews": {
+        "rating": 4.59,
+        "count": "8,972",
+        "store": "App Store (GB)",
+        "praise": [
+          {
+            "quote": "Love the new visual refresh!",
+            "source": "tesla-s4"
+          },
+          {
+            "quote": "Yes I agree with last review to have a button to bump charge from grid when we get these free sessions",
+            "source": "tesla-s4"
+          }
+        ],
+        "complaints": [
+          {
+            "quote": "With the September update, Tesla have turned a very intuitive and useful app into a unclear jumble of pages. The most important aspect (current charge) is hidden away",
+            "source": "tesla-s4"
+          },
+          {
+            "quote": "I, like others have been trying to persevere with this App but find it very frustrating. On the previous version I could remain logged in all the time",
+            "source": "tesla-s4"
+          }
+        ]
+      },
+      "position": {
+        "x": 0.1,
+        "y": 0.25
+      },
+      "brand": {
+        "logo": "images/tesla-logo.jpg",
+        "colors": [
+          "#181818",
+          "#303030",
+          "#484848",
+          "#606060",
+          "#787878"
+        ],
+        "fonts": [],
+        "measured": {
+          "app": [
+            "#181818",
+            "#303030",
+            "#484848",
+            "#606060",
+            "#787878"
+          ],
+          "site": [
+            "#000000"
+          ],
+          "accent": null,
+          "fonts": []
+        }
+      },
+      "screenshots": [
+        {
+          "file": "images/tesla-1.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/tesla-2.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/tesla-3.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/tesla-4.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/tesla-5.jpg",
+          "source": "store",
+          "caption": ""
+        }
+      ],
+      "sources": [
+        "tesla-s1",
+        "tesla-s2",
+        "tesla-s3",
+        "tesla-s4"
+      ],
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "polestar",
+      "name": "Polestar",
+      "url": "https://www.polestar.com/gb",
+      "kind": "direct",
+      "oneLiner": "A premium electric-only brand selling four models online, from the Polestar 2 fastback to the Polestar 5 grand tourer.",
+      "audience": "Design-led buyers who want a premium EV and a minimal, no-haggle online purchase",
+      "pricing": "Polestar 2 from \u00a345,210; Polestar 4 from \u00a356,750; Polestar 3 from \u00a376,540; Polestar 5 from \u00a389,500 (UK list prices, November 2026). None qualifies for the Electric Car Grant.",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "strengths": [
+        "WLTP range up to 421 miles (Polestar 5)",
+        "800V cars charge at up to 350 kW, 10 to 80% in about 22 minutes",
+        "All models hold five-star Euro NCAP ratings",
+        "Minimalist design-led brand and stores"
+      ],
+      "weaknesses": [
+        "Polestar 2 is in its final months; the range is top-heavy in price",
+        "App disconnects from the car and forgets the owner, reviewers say",
+        "No rear window on the Polestar 4 (camera mirror instead)",
+        "Small UK footprint next to Tesla"
+      ],
+      "reviews": {
+        "rating": 4.39,
+        "count": "6,813",
+        "store": "App Store (GB)",
+        "praise": [
+          {
+            "quote": "This is a great app that works really well.",
+            "source": "polestar-s4"
+          }
+        ],
+        "complaints": [
+          {
+            "quote": "The app disconnects from the car at least once a week and sometimes more often\u2026 it\u2019s frustrating",
+            "source": "polestar-s4"
+          },
+          {
+            "quote": "when I really want it (e.g. I have my phone to hand but not my keys) it forgets who I am",
+            "source": "polestar-s4"
+          },
+          {
+            "quote": "Compared to other EV apps, this is just abysmal. Doesn\u2019t do half the stuff it could do",
+            "source": "polestar-s4"
+          }
+        ]
+      },
+      "position": {
+        "x": 0.15,
+        "y": 0.2
+      },
+      "brand": {
+        "logo": "images/polestar-logo.jpg",
+        "colors": [
+          "#ffffff",
+          "#d8d8d8",
+          "#c0c0c0",
+          "#a8a8a8",
+          "#909090"
+        ],
+        "fonts": [
+          "Polestar Unica"
+        ],
+        "measured": {
+          "app": [
+            "#ffffff",
+            "#d8d8d8",
+            "#c0c0c0",
+            "#a8a8a8",
+            "#909090"
+          ],
+          "site": [
+            "#ffffff",
+            "#000000"
+          ],
+          "accent": null,
+          "fonts": [
+            "Polestar Unica"
+          ]
+        }
+      },
+      "screenshots": [
+        {
+          "file": "images/polestar-1.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/polestar-2.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/polestar-3.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/polestar-4.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/polestar-5.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/polestar-6.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/polestar-site-phone.jpg",
+          "source": "site",
+          "device": "phone",
+          "caption": "Website: Polestar 2 page footer, white ground, black type"
+        },
+        {
+          "file": "images/polestar-site-desktop.jpg",
+          "source": "site",
+          "device": "desktop",
+          "caption": "Website: Polestar 2 page footer, white ground, black type"
+        }
+      ],
+      "sources": [
+        "polestar-s1",
+        "polestar-s2",
+        "polestar-s4"
+      ],
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "byd",
+      "name": "BYD",
+      "url": "https://www.byd.com/gb",
+      "kind": "direct",
+      "oneLiner": "China's biggest EV maker selling a full UK range through dealers, from the \u00a318,650 Dolphin Surf to the Seal saloon.",
+      "audience": "Value buyers who want the cheapest new EV or a lot of kit for the money",
+      "pricing": "Dolphin Surf from \u00a318,650; Atto 3 Evo from \u00a338,990; Seal from \u00a345,730; Sealion 7 from \u00a346,990 (UK list prices, 2026).",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "strengths": [
+        "Dolphin Surf is the cheapest pure-electric car from a major maker in Britain",
+        "Blade battery and a six-year warranty",
+        "Seal offers 354 miles WLTP from \u00a345,730",
+        "Fast-growing dealer network"
+      ],
+      "weaknesses": [
+        "BYD AUTO app rates 2.8 stars from only 169 ratings",
+        "Atto 3 rapid charging peaks at 80 kW, slow for the class",
+        "Brand is still unfamiliar to many UK buyers",
+        "Sold through dealers, not a single online checkout"
+      ],
+      "reviews": {
+        "rating": 2.8,
+        "count": "169",
+        "store": "App Store (GB)",
+        "praise": [],
+        "complaints": []
+      },
+      "position": {
+        "x": 0.2,
+        "y": 0.45
+      },
+      "brand": {
+        "logo": "images/byd-logo.jpg",
+        "colors": [
+          "#ffffff",
+          "#d8d8d8",
+          "#303030",
+          "#a8a8a8",
+          "#000000"
+        ],
+        "fonts": [
+          "Montserrat"
+        ],
+        "measured": {
+          "app": [
+            "#ffffff",
+            "#d8d8d8",
+            "#303030",
+            "#a8a8a8",
+            "#000000"
+          ],
+          "site": [
+            "#000000",
+            "#ffffff",
+            "#252728",
+            "#999999"
+          ],
+          "accent": null,
+          "fonts": [
+            "Montserrat"
+          ]
+        }
+      },
+      "screenshots": [
+        {
+          "file": "images/byd-1.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/byd-2.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/byd-3.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/byd-4.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/byd-5.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/byd-6.jpg",
+          "source": "store",
+          "caption": ""
+        }
+      ],
+      "sources": [
+        "byd-s1",
+        "byd-s2",
+        "byd-s3"
+      ],
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "autotrader",
+      "name": "Auto Trader",
+      "url": "https://www.autotrader.co.uk",
+      "kind": "direct",
+      "oneLiner": "The UK's biggest car marketplace: thousands of new and used EVs from dealers and private sellers, with EV-specific filters.",
+      "audience": "Anyone comparing the whole market before they buy: new or used, any make, any budget",
+      "pricing": "Free to browse; prices are the sellers' asking prices. 161 different electric cars are on sale in the UK (Auto Express, August 2026).",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "strengths": [
+        "Widest choice in the UK, new and used",
+        "EV filters for range, battery and charging",
+        "Price, mileage and distance sorting across the whole market",
+        "App has 360,715 ratings at 4.79 stars"
+      ],
+      "weaknesses": [
+        "Reviewers say the redesigned search menu takes three times as long and hides sort",
+        "Listings vary in quality; the car is the seller's, not Auto Trader's",
+        "No single checkout: each deal is with a different seller",
+        "Advertising and promoted listings sit inside results"
+      ],
+      "reviews": {
+        "rating": 4.79,
+        "count": "360,715",
+        "store": "App Store (GB)",
+        "praise": [],
+        "complaints": [
+          {
+            "quote": "Made the app much more difficult to use for no reason, used to be able to find cars within a click, now takes 3 times longer",
+            "source": "autotrader-s4"
+          },
+          {
+            "quote": "Latest update and redesign, who did your UX? Why is everything 10 taps away.. even the basic sort functionality?",
+            "source": "autotrader-s4"
+          },
+          {
+            "quote": "Adding more menus within menus does not make the app better to use at all.",
+            "source": "autotrader-s4"
+          }
+        ]
+      },
+      "position": {
+        "x": 0.9,
+        "y": 0.55
+      },
+      "brand": {
+        "logo": "images/autotrader-logo.jpg",
+        "colors": [
+          "#ffffff",
+          "#181830",
+          "#000000",
+          "#d8d8d8",
+          "#c0c0c0"
+        ],
+        "fonts": [],
+        "measured": {
+          "app": [
+            "#ffffff",
+            "#181830",
+            "#000000",
+            "#d8d8d8",
+            "#c0c0c0"
+          ],
+          "site": [],
+          "accent": null,
+          "fonts": []
+        }
+      },
+      "screenshots": [
+        {
+          "file": "images/autotrader-1.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/autotrader-2.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/autotrader-3.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/autotrader-4.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/autotrader-5.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/autotrader-6.jpg",
+          "source": "store",
+          "caption": ""
+        }
+      ],
+      "sources": [
+        "autotrader-s1",
+        "autotrader-s2",
+        "autotrader-s4"
+      ],
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "cinch",
+      "name": "cinch",
+      "url": "https://www.cinch.co.uk",
+      "kind": "direct",
+      "oneLiner": "Buy a used (or new) car entirely online and have it delivered: inspected, with a warranty and a 14-day money-back guarantee.",
+      "audience": "Buyers who want the car delivered to their door without visiting a dealer",
+      "pricing": "Used EVs from under \u00a310,000 (Nissan Leaf from \u00a39,899 in listings checked December 2026). PCP representative example: 12.4% APR on a \u00a312,500 car, \u00a3189.23 a month over 48 months with a \u00a32,000 deposit.",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "strengths": [
+        "Buy entirely online, home delivery or collection from 100+ locations",
+        "14-day money-back guarantee and a 90-day warranty",
+        "Every car inspected before listing, minimum six months' MOT",
+        "Part-exchange quote valid for 4 days; Help Me Choose tool"
+      ],
+      "weaknesses": [
+        "Mostly used stock; the exact car you see is the one you get, so choice is one-deep",
+        "PCP representative APR of 12.4% is high next to makers' finance",
+        "Range is shown as a blank field on some listings",
+        "New-car range is still small"
+      ],
+      "reviews": {
+        "rating": 4.82,
+        "count": "2,852",
+        "store": "App Store (GB)",
+        "praise": [],
+        "complaints": []
+      },
+      "position": {
+        "x": 0.75,
+        "y": 0.7
+      },
+      "brand": {
+        "logo": "images/cinch-logo.jpg",
+        "colors": [
+          "#481890",
+          "#ffffff",
+          "#9018c0",
+          "#60f0f0",
+          "#000000"
+        ],
+        "fonts": [
+          "Buenos Aires"
+        ],
+        "measured": {
+          "app": [
+            "#481890",
+            "#ffffff",
+            "#9018c0",
+            "#60f0f0",
+            "#000000"
+          ],
+          "site": [
+            "#ffffff",
+            "#1565c0",
+            "#2f2f2f",
+            "#000000",
+            "#5234b6"
+          ],
+          "accent": "#1565c0",
+          "fonts": [
+            "Buenos Aires"
+          ]
+        }
+      },
+      "screenshots": [
+        {
+          "file": "images/cinch-1.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/cinch-2.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/cinch-3.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/cinch-4.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/cinch-5.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/cinch-6.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/cinch-site-phone.jpg",
+          "source": "site",
+          "device": "phone",
+          "caption": "Website"
+        },
+        {
+          "file": "images/cinch-site-desktop.jpg",
+          "source": "site",
+          "device": "desktop",
+          "caption": "Website"
+        }
+      ],
+      "sources": [
+        "cinch-s1",
+        "cinch-s2",
+        "cinch-s3"
+      ],
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "carwow",
+      "name": "Carwow",
+      "url": "https://www.carwow.co.uk",
+      "kind": "adjacent",
+      "oneLiner": "Compare new, used and lease deals from dealers, with video reviews and a sell-your-car service alongside.",
+      "audience": "Buyers still deciding: compare the deal, the review and the monthly cost before committing",
+      "pricing": "Free to browse. Examples checked December 2026: save over \u00a37,100 on a Ford Puma Gen-E; Model 3 lease from \u00a3335 a month; Geely EX5 Max from \u00a332,300 on PCP.",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "strengths": [
+        "Side-by-side deal comparison across dealers, with savings shown",
+        "Video reviews from a named reviewer (Mat Watson) build trust",
+        "Lease, PCP and cash shown together",
+        "Sell-your-car service keeps the whole journey in one place"
+      ],
+      "weaknesses": [
+        "Reviewers report the app logging them out and search not keeping filters",
+        "Deal prices depend on the dealer; the headline saving is not the price you pay",
+        "Ads for cars outside the chosen filters appear in results",
+        "No single seller: you still buy from a dealer"
+      ],
+      "reviews": {
+        "rating": 4.82,
+        "count": "60,073",
+        "store": "App Store (GB)",
+        "praise": [],
+        "complaints": [
+          {
+            "quote": "App constantly logs you out terrible.",
+            "source": "carwow-s4"
+          },
+          {
+            "quote": "Search function terrible, doesn\u2019t retain my choices, gives me cars that do not meet my criteria.",
+            "source": "carwow-s4"
+          },
+          {
+            "quote": "Can\u2019t seem to change deposit amount and it\u2019s driving me crazy!",
+            "source": "carwow-s4"
+          }
+        ]
+      },
+      "position": {
+        "x": 0.65,
+        "y": 0.85
+      },
+      "brand": {
+        "logo": "images/carwow-logo.jpg",
+        "colors": [
+          "#181818",
+          "#ffffff",
+          "#000000",
+          "#d8d8d8",
+          "#18d8f0"
+        ],
+        "fonts": [
+          "gt-walsheim",
+          "south-east-cn"
+        ],
+        "measured": {
+          "app": [
+            "#181818",
+            "#ffffff",
+            "#000000",
+            "#d8d8d8",
+            "#18d8f0"
+          ],
+          "site": [
+            "#171717",
+            "#f5f2f8",
+            "#dedcd9",
+            "#333333",
+            "#1cdce8"
+          ],
+          "accent": null,
+          "fonts": [
+            "gt-walsheim",
+            "south-east-cn"
+          ]
+        }
+      },
+      "screenshots": [
+        {
+          "file": "images/carwow-1.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/carwow-2.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/carwow-3.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/carwow-4.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/carwow-5.jpg",
+          "source": "store",
+          "caption": ""
+        },
+        {
+          "file": "images/carwow-site-phone.jpg",
+          "source": "site",
+          "device": "phone",
+          "caption": "Website"
+        },
+        {
+          "file": "images/carwow-site-desktop.jpg",
+          "source": "site",
+          "device": "desktop",
+          "caption": "Website"
+        }
+      ],
+      "sources": [
+        "carwow-s1",
+        "carwow-s2",
+        "carwow-s4"
+      ],
+      "checked": "2026-12-07"
+    }
+  ],
+  "sources": [
+    {
+      "id": "tesla-s1",
+      "title": "Tesla UK prices, 1 December 2026 (EV Industry News)",
+      "url": "https://evinfo.info/tesla-uk-prices-december-1st-2026/",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "tesla-s2",
+      "title": "Which Tesla to buy in the UK (EV Compared, November 2026)",
+      "url": "https://www.evcompared.co.uk/news/which-tesla-to-buy-uk/",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "tesla-s3",
+      "title": "Tesla UK, tesla.com/en_gb",
+      "url": "https://www.tesla.com/en_gb",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "tesla-s4",
+      "title": "Tesla app, App Store reviews (GB)",
+      "url": "https://apps.apple.com/gb/app/tesla/id582007913",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "polestar-s1",
+      "title": "Polestar UK: every model, prices and range (EV Compared, November 2026)",
+      "url": "https://www.evcompared.co.uk/cars/polestar/",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "polestar-s2",
+      "title": "Polestar UK, polestar.com/gb",
+      "url": "https://www.polestar.com/gb",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "polestar-s4",
+      "title": "Polestar app, App Store reviews (GB)",
+      "url": "https://apps.apple.com/gb/app/polestar/id1451196635",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "byd-s1",
+      "title": "BYD electric cars: every model, prices and range (EV Compared)",
+      "url": "https://www.evcompared.co.uk/cars/byd/",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "byd-s2",
+      "title": "BYD UK, byd.com/gb",
+      "url": "https://www.byd.com/gb",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "byd-s3",
+      "title": "BYD AUTO app, App Store (GB)",
+      "url": "https://apps.apple.com/gb/app/byd-auto/id1492400299",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "autotrader-s1",
+      "title": "Auto Trader, autotrader.co.uk",
+      "url": "https://www.autotrader.co.uk",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "autotrader-s2",
+      "title": "Every new EV ranked 161 to 1 (Auto Express, August 2026)",
+      "url": "https://www.autoexpress.co.uk/every-new-EV",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "autotrader-s4",
+      "title": "Autotrader app, App Store reviews (GB)",
+      "url": "https://apps.apple.com/gb/app/autotrader-new-used-cars/id358774767",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "cinch-s1",
+      "title": "cinch, cinch.co.uk",
+      "url": "https://www.cinch.co.uk",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "cinch-s2",
+      "title": "cinch used cars for sale (PCP representative example)",
+      "url": "https://www.cinch.co.uk/used-cars",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "cinch-s3",
+      "title": "cinch app, Google Play listing",
+      "url": "https://play.google.com/store/apps/details?id=com.cinchapp&hl=en",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "carwow-s1",
+      "title": "Carwow, carwow.co.uk",
+      "url": "https://www.carwow.co.uk",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "carwow-s2",
+      "title": "5 great deals on the most efficient electric cars (Carwow)",
+      "url": "https://www.carwow.co.uk/news/11553/5-deals-on-most-efficient-electric-cars",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "carwow-s4",
+      "title": "Carwow app, App Store reviews (GB)",
+      "url": "https://apps.apple.com/gb/app/carwow-buy-sell-wow/id1465884851",
+      "checked": "2026-12-07"
+    }
+  ],
+  "summary": "Six sellers fall into two camps: makers who sell one range (Tesla, Polestar, BYD) and marketplaces that sell every make (Auto Trader, cinch, Carwow). The makers sell the car as an object: a dark hero, a big photo, a WLTP range figure with no label and no real-world figure beside it, and an app that shows charge state but logs owners out. The marketplaces sell the deal: monthly price first, Trustpilot stars up front, and a search that reviewers say forgets their filters and buries sort in menus. What nobody does is the buying maths in one place: no screen shows APR, deposit and total beside the monthly figure; no car card shows the Electric Car Grant as a yes or no; no screen shows delivery or collection, charging speed and 10 to 80 percent time, or what a charge costs. The gap is a seller that treats range, charging, finance and the grant as one set of facts on every card, instead of scattering them across a configurator, a finance form and a hero banner.",
+  "patterns": [
+    {
+      "id": "dark-hero-car-photo",
+      "kind": "table-stakes",
+      "title": "A dark hero with a big car photo over white cards",
+      "detail": "Five of six competitors open with a dark hero, a large car photo and white cards below (cinch is the exception, with a purple gradient). The frame is familiar enough that a new seller can keep it and still be recognised as a car site.",
+      "seenIn": [
+        "tesla",
+        "polestar",
+        "byd",
+        "autotrader",
+        "carwow"
+      ],
+      "sources": [
+        "tesla-s1",
+        "polestar-s1",
+        "byd-s1",
+        "autotrader-s1",
+        "carwow-s1"
+      ]
+    },
+    {
+      "id": "monthly-and-cash-together",
+      "kind": "table-stakes",
+      "title": "The monthly figure sits beside the cash price on the card",
+      "detail": "cinch shows cash and monthly together on every listing card and asks monthly or total before showing any car. Auto Trader hides the monthly figure behind a tap and lists the cash price twice on a detail page, which reviewers notice.",
+      "seenIn": [
+        "cinch",
+        "autotrader"
+      ],
+      "sources": [
+        "cinch-s1",
+        "autotrader-s1"
+      ]
+    },
+    {
+      "id": "trustpilot-stars-first",
+      "kind": "table-stakes",
+      "title": "Trust is shown as Trustpilot stars on the opening screen",
+      "detail": "All three marketplaces lead with Trustpilot stars and a rating. None of the 46 screenshots shows warranty length, a money-back period or an inspection promise on a car card.",
+      "seenIn": [
+        "autotrader",
+        "cinch",
+        "carwow"
+      ],
+      "sources": [
+        "autotrader-s1",
+        "cinch-s1",
+        "carwow-s1"
+      ]
+    },
+    {
+      "id": "search-count-on-button",
+      "kind": "table-stakes",
+      "title": "The search button tells the buyer how many cars match",
+      "detail": "Both sellers with a full search form put the live result count inside the search button (cinch: 'Search 12,526 cars'), updating as filters change. It is the one piece of feedback that works everywhere.",
+      "seenIn": [
+        "cinch",
+        "autotrader"
+      ],
+      "sources": [
+        "cinch-s1",
+        "autotrader-s1"
+      ]
+    },
+    {
+      "id": "range-never-labelled",
+      "kind": "gap",
+      "title": "Range is a bare number, never labelled WLTP or real-world",
+      "detail": "0 of 4 ownership screens that show a range figure label it as WLTP, estimated or real-world, and none shows a winter figure beside it. A buyer comparing 393 km and 317 mi cannot tell whether the two numbers were measured the same way.",
+      "seenIn": [
+        "tesla",
+        "polestar",
+        "byd"
+      ],
+      "sources": [
+        "tesla-s4",
+        "polestar-s4",
+        "byd-s1"
+      ]
+    },
+    {
+      "id": "finance-without-apr",
+      "kind": "gap",
+      "title": "The buy screen shows a monthly figure and no APR, deposit or total",
+      "detail": "0 of 2 cinch reserve screens show an APR, and the finance calculator shows a deposit but no APR or total payable. Carwow reviewers cannot change their deposit at all. The monthly figure is presented as the price, with the terms that define it missing.",
+      "seenIn": [
+        "cinch",
+        "carwow"
+      ],
+      "sources": [
+        "cinch-s2",
+        "carwow-s4"
+      ]
+    },
+    {
+      "id": "grant-not-on-the-car",
+      "kind": "gap",
+      "title": "The Electric Car Grant appears in a hero banner, never on a car",
+      "detail": "Only Carwow mentions the grant anywhere in its screenshots, and only as a homepage banner ('Save up to \u00a33,750 with the EV grant'). No car card or detail page says whether that car qualifies, even though the grant changes the price by up to \u00a33,750 and Tesla's cheapest car misses the cap by \u00a3990.",
+      "seenIn": [
+        "carwow",
+        "tesla"
+      ],
+      "sources": [
+        "carwow-s1",
+        "tesla-s1"
+      ]
+    },
+    {
+      "id": "ownership-logs-you-out",
+      "kind": "gap",
+      "title": "The ownership apps log owners out at the moment they need the car",
+      "detail": "Tesla, Polestar and Carwow reviewers all report being logged out and forced to sign in again, sometimes with the phone in hand and no keys. The app is the key and the charge meter, so a logout is a lock-out.",
+      "seenIn": [
+        "tesla",
+        "polestar",
+        "carwow"
+      ],
+      "sources": [
+        "tesla-s4",
+        "polestar-s4",
+        "carwow-s4"
+      ]
+    }
+  ],
+  "visualLandscape": {
+    "summary": "The market is black and white with one loud accent per seller: cinch's purple gradient and blue button, Carwow's black with mint-teal and a yellow car, Polestar's white ground with black type and an orange arrow, BYD's black and white with Montserrat, Tesla's dark app with grey type and a red car. Every homepage is the same shape, a dark hero, a big car photo and white cards, so the sellers are told apart by accent colour and car photography, not by layout. Type is a neutral or geometric sans everywhere; no seller uses a serif or a hand-drawn feel. Nothing in the market looks like a high-street showroom, a printed price list or a journey planner, which leaves those worlds open.",
+    "recommendStyles": [
+      "ledger",
+      "long-way",
+      "showroom",
+      "departures"
+    ],
+    "why": "The market is black and white with one loud accent per seller, so the directions stand apart by trading the dark hero for paper: a receipt, a journey line, a window ticket and a departures board, with the control keeping the market's own shape for comparison."
+  },
+  "references": [
+    {
+      "title": "EV Database",
+      "url": "https://ev-database.org/",
+      "note": "Real-world range, fast-charge speed and consumption for every EV on sale in Europe, with WLTP and real range side by side: the numbers our cards should show instead of a bare WLTP figure. Checked live 2026-12-07."
+    },
+    {
+      "title": "Zapmap",
+      "url": "https://www.zapmap.com/",
+      "note": "UK charging map and route planner with live charger status: the charging half of the buying question, which no seller in this research answers on its own screens."
+    },
+    {
+      "title": "GOV.UK: Plug-in car and van grants",
+      "url": "https://www.gov.uk/plug-in-car-van-grants",
+      "note": "The Electric Car Grant rules, including the \u00a337,000 price cap that Tesla's cheapest car misses by \u00a3990: the source for the grant yes/no line on every car card."
+    }
+  ],
+  "teardown": [
+    {
+      "aspect": "copy",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "0 of 4 ownership screens that show a range figure label it as WLTP, estimated, or real-world."
+        },
+        {
+          "kind": "judgement",
+          "note": "A buyer comparing two cars cannot tell whether 393 km and 317 mi were measured the same way, so the numbers are not comparable."
+        }
+      ],
+      "id": "range-wltp-only",
+      "moment": "compare",
+      "observed": "Polestar 1 shows '88% 393 km' with no label at all. Tesla 1 shows '317 mi' beside a battery icon. BYD 1 shows '736 km' in huge type. Polestar 4 shows '60% 273 km'. None of the 46 screenshots labels a range figure as WLTP, and none shows a real-world or winter range beside it.",
+      "seenIn": [
+        "tesla",
+        "polestar",
+        "byd"
+      ],
+      "shots": [
+        "images/polestar-1.jpg",
+        "images/tesla-1.jpg",
+        "images/byd-1.jpg",
+        "images/polestar-4.jpg"
+      ],
+      "takeaway": "Show every range figure with its basis in the same line, for example '393 km WLTP \u00b7 about 320 km in winter', and put the real-world figure in the same size as the WLTP figure on every card.",
+      "title": "Range is shown as a bare number, never labelled WLTP or real-world",
+      "verdict": "fails"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "1 of 46 screenshots shows any charging speed, and it is a live 2.0 kW trickle rate, not the car's capability."
+        },
+        {
+          "kind": "judgement",
+          "note": "For an EV buyer, how fast a car charges on a motorway stop matters as much as its range, and it is currently invisible at the point of comparison."
+        }
+      ],
+      "id": "charging-speed-hidden",
+      "moment": "compare",
+      "observed": "Only one of the 46 screenshots shows a charging rate: Polestar 4 shows '2.0 kW' while charging. No screenshot shows a peak kW figure, a 10 to 80 percent time, or a miles-per-10-minutes figure, even though Polestar's 800V cars charge at up to 350 kW and BYD's Atto 3 peaks at 80 kW.",
+      "seenIn": [
+        "polestar",
+        "byd",
+        "tesla"
+      ],
+      "shots": [
+        "images/polestar-4.jpg",
+        "images/polestar-1.jpg",
+        "images/tesla-1.jpg"
+      ],
+      "takeaway": "Put peak charging speed in kW and the 10 to 80 percent time in minutes on every car card and detail page, next to the range figure, in the same size type.",
+      "title": "Charging speed and 10 to 80 percent time appear on almost no screen",
+      "verdict": "fails"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "2 of 2 cinch listing screens show cash and monthly together; 0 of 1 Auto Trader detail screens show a monthly figure without a tap."
+        },
+        {
+          "kind": "judgement",
+          "note": "Most UK buyers shop by monthly budget, so a monthly figure hidden one tap away is a figure most browsers never see."
+        }
+      ],
+      "id": "monthly-price-first",
+      "moment": "browse",
+      "observed": "cinch's search start screen asks 'What's your budget?' with Monthly selected and Total as the alternative, and its listing cards show '\u00a39,650' beside '\u00a3197/month hp'. Auto Trader's detail screen shows 'Car price \u00a367,990' and 'Total price \u00a367,990' but the monthly cost is only a 'Get monthly price' link with a chevron.",
+      "seenIn": [
+        "cinch",
+        "autotrader"
+      ],
+      "shots": [
+        "images/cinch-2.jpg",
+        "images/cinch-3.jpg",
+        "images/autotrader-3.jpg"
+      ],
+      "takeaway": "Show the monthly figure and the cash price together on every listing card, with the monthly figure in the same size as the cash price, and let the buyer switch the whole site between monthly and total with one toggle.",
+      "title": "cinch asks monthly or total before showing any car; Auto Trader hides the monthly figure behind a tap",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "copy",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "0 of 2 cinch reserve screens show an APR, and the finance calculator screen shows a deposit of \u00a33848 and term buttons but no monthly figure, APR or total."
+        },
+        {
+          "kind": "judgement",
+          "note": "A buyer cannot judge whether \u00a3641 a month is a good deal without the APR, deposit and term that produce it."
+        }
+      ],
+      "id": "finance-apr-invisible",
+      "moment": "reserve",
+      "observed": "cinch's Car details screen shows '\u00a3641 /month' labelled 'Personal Contract Purchase' and 'Representative example*', with 'Plus a \u00a399 admin fee' between the price and the blue 'Buy now' button. No APR, no deposit, no term and no total payable are visible on that screen.",
+      "seenIn": [
+        "cinch"
+      ],
+      "shots": [
+        "images/cinch-5.jpg",
+        "images/cinch-6.jpg"
+      ],
+      "takeaway": "Put the APR, deposit, term in months and total payable on the same screen as the monthly figure and the Buy button, in plain text directly under the price, before the buyer can tap Buy.",
+      "title": "The buy screen shows a monthly figure and an admin fee but no APR, deposit or total",
+      "verdict": "fails"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "review",
+          "quote": "Can't seem to change deposit amount and it's driving me crazy!",
+          "source": "carwow-s4"
+        },
+        {
+          "kind": "convergence",
+          "note": "1 of 2 sellers with a finance flow shows an editable deposit field; the other shows none."
+        }
+      ],
+      "id": "deposit-control",
+      "moment": "reserve",
+      "observed": "cinch's Finance calculator has a 'Cash deposit' field pre-filled with '\u00a33848' and helper text 'From \u00a3250', with mileage and 36, 42, 48 and 60 month term buttons below. Carwow shows no deposit control in any screenshot.",
+      "seenIn": [
+        "cinch",
+        "carwow"
+      ],
+      "shots": [
+        "images/cinch-6.jpg",
+        "images/carwow-3.jpg"
+      ],
+      "takeaway": "Make the deposit a visible, editable field on the finance screen with the minimum shown beside it, and update the monthly figure live as the deposit changes.",
+      "title": "cinch lets the buyer type the deposit; Carwow reviewers cannot change theirs at all",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "copy",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "1 of 6 competitors mentions the grant anywhere in its screenshots, and only as a homepage banner, never attached to a car."
+        },
+        {
+          "kind": "judgement",
+          "note": "A grant that changes the price by up to \u00a33,750 is a buying fact, not a marketing banner; it belongs on the price."
+        }
+      ],
+      "id": "grant-hero-only",
+      "moment": "browse",
+      "observed": "Carwow's phone and desktop homepages both carry the hero 'MAKE THE EV CHOICE' with 'Save up to \u00a33,750 with the EV grant. Shop EV deals now!' No listing, detail or finance screen in any of the 46 screenshots says whether that specific car qualifies for the grant or how much it saves on that car.",
+      "seenIn": [
+        "carwow",
+        "tesla",
+        "polestar"
+      ],
+      "shots": [
+        "images/carwow-site-phone.jpg",
+        "images/carwow-site-desktop.jpg",
+        "images/autotrader-3.jpg"
+      ],
+      "takeaway": "On every car card and detail page, show a 'Grant: yes, \u00a33,750 off' or 'Grant: no, this car is above the cap' line directly under the price, and show the grant-adjusted price as the headline price where it applies.",
+      "title": "The EV grant appears only in Carwow's hero banner, never on a car",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "flow",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "0 of 46 screenshots mention delivery, collection, a delivery date or a delivery cost."
+        },
+        {
+          "kind": "judgement",
+          "note": "For an online purchase, how and when the car arrives is part of the price decision, and its absence leaves the buyer to discover it after committing."
+        }
+      ],
+      "id": "delivery-collection-absent",
+      "moment": "reserve",
+      "observed": "Across all 46 screenshots, no browse, detail or reserve screen mentions home delivery, a collection point, a delivery date or a delivery cost. cinch's buy screen ends at the 'Buy now' button; Auto Trader's detail screen ends at 'Call seller' and 'Email seller'.",
+      "seenIn": [
+        "cinch",
+        "autotrader",
+        "carwow",
+        "tesla",
+        "polestar",
+        "byd"
+      ],
+      "shots": [
+        "images/cinch-5.jpg",
+        "images/autotrader-3.jpg",
+        "images/carwow-3.jpg"
+      ],
+      "takeaway": "Show 'Delivered to your door by [date]' or 'Collect from [place]' with the cost on the detail page and again beside the Buy button, before the buyer commits.",
+      "title": "No screen shows delivery or collection at all",
+      "verdict": "fails"
+    },
+    {
+      "aspect": "flow",
+      "evidence": [
+        {
+          "kind": "review",
+          "quote": "Made the app much more difficult to use for no reason, used to be able to find cars within a click, now takes 3 times longer",
+          "source": "autotrader-s4"
+        },
+        {
+          "kind": "review",
+          "quote": "Latest update and redesign, who did your UX? Why is everything 10 taps away.. even the basic sort functionality?",
+          "source": "autotrader-s4"
+        },
+        {
+          "kind": "review",
+          "quote": "Adding more menus within menus does not make the app better to use at all.",
+          "source": "autotrader-s4"
+        }
+      ],
+      "id": "search-filters-buried",
+      "moment": "browse",
+      "observed": "Auto Trader's store screens show 'Refine' at the top of results and 'Filter' and 'Sort by' as small controls, but reviewers describe the redesigned search menu as taking three times as long and putting sort and model variants inside menus within menus.",
+      "seenIn": [
+        "autotrader"
+      ],
+      "shots": [
+        "images/autotrader-2.jpg",
+        "images/autotrader-4.jpg",
+        "images/autotrader-5.jpg"
+      ],
+      "takeaway": "Keep sort and the five most-used filters (price, range, make, model, distance) as visible controls at the top of the results list, one tap to change, with no filter nested inside another menu.",
+      "title": "Auto Trader's redesign buried sort and filters in menus within menus",
+      "verdict": "fails"
+    },
+    {
+      "aspect": "flow",
+      "evidence": [
+        {
+          "kind": "review",
+          "quote": "Search function terrible, doesn't retain my choices, gives me cars that do not meet my criteria.",
+          "source": "carwow-s4"
+        },
+        {
+          "kind": "review",
+          "quote": "when selecting \"lowest price first\" the list is confusing - there are so many ads for cars at various price ranges and out of scope filters (ie mileage)",
+          "source": "carwow-s4"
+        }
+      ],
+      "id": "search-retains-nothing",
+      "moment": "browse",
+      "observed": "Carwow's homepage search is a single 'Search by model' field with EV, Lease, New and Used chips below it. Reviewers report that the search does not retain their choices and returns cars that do not meet their criteria, including ads at various price ranges and outside the chosen mileage.",
+      "seenIn": [
+        "carwow"
+      ],
+      "shots": [
+        "images/carwow-site-phone.jpg",
+        "images/carwow-site-desktop.jpg",
+        "images/carwow-4.jpg"
+      ],
+      "takeaway": "Keep the buyer's filters applied across every search and sort change, show the active filters as removable chips above the results, and never insert a car that breaks a chosen filter into the results list.",
+      "title": "Carwow search does not keep the buyer's choices and shows cars outside them",
+      "verdict": "fails"
+    },
+    {
+      "aspect": "copy",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "3 of 3 marketplace opening screens lead with Trustpilot stars; 0 of 46 screenshots show a warranty, money-back or inspection term."
+        },
+        {
+          "kind": "judgement",
+          "note": "Stars say other people were happy; they do not say what happens if this car is faulty, which is the question a buyer spending thousands needs answered."
+        }
+      ],
+      "id": "trust-stars-not-proof",
+      "moment": "browse",
+      "observed": "Auto Trader's opening screen and cinch's opening screen both lead with a Trustpilot star block and the words 'Rated Excellent'. No screenshot from any competitor shows warranty length, a money-back guarantee, an inspection report or an MOT term on a browse, detail or reserve screen.",
+      "seenIn": [
+        "autotrader",
+        "cinch",
+        "carwow"
+      ],
+      "shots": [
+        "images/autotrader-1.jpg",
+        "images/cinch-1.jpg",
+        "images/carwow-1.jpg"
+      ],
+      "takeaway": "Put the warranty length, the money-back period and the inspection promise on every car card as three short lines with icons, and repeat them beside the Buy button.",
+      "title": "Trust is shown as Trustpilot stars, not as warranty, inspection or money-back terms",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "1 of 2 sellers with a shortlist offers a compare action; the other only lists favourites."
+        },
+        {
+          "kind": "judgement",
+          "note": "Stacked cards force the buyer to remember the first car's figures while reading the second; a comparison needs the same figures in the same rows."
+        }
+      ],
+      "id": "compare-side-by-side",
+      "moment": "compare",
+      "observed": "Auto Trader's Saved screen says '2 of 2 vehicles selected' with two car thumbnails, each ticked, and a blue 'Compare now' button. cinch's Favourites screen stacks a 2020 Mercedes-Benz EQC above a 2017 BMW 1 Series, each with its own photo, mileage and price, and has no compare button at all.",
+      "seenIn": [
+        "autotrader",
+        "cinch"
+      ],
+      "shots": [
+        "images/autotrader-5.jpg",
+        "images/cinch-4.jpg"
+      ],
+      "takeaway": "Give every shortlist a 'Compare' button that opens a table with the cars in columns and the same rows for each: price, monthly cost, range, charging speed, warranty and delivery.",
+      "title": "Only Auto Trader offers a real side-by-side compare; cinch stacks favourites vertically",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "layout",
+      "evidence": [
+        {
+          "kind": "review",
+          "quote": "With the September update, Tesla have turned a very intuitive and useful app into a unclear jumble of pages. The most important aspect (current charge) is hidden away",
+          "source": "tesla-s4"
+        },
+        {
+          "kind": "convergence",
+          "note": "2 of 3 maker home screens make the car photo or model numeral larger than the charge figure."
+        }
+      ],
+      "id": "charge-state-hidden",
+      "moment": "ownership",
+      "observed": "Tesla 1 puts '317 mi' in small type beside a battery icon at the top, under a large red Model S photo. Polestar 1 puts '88% 393 km' in small type at the top left while a giant pale grey '4' fills the right half of the screen. BYD 1 is the exception: '736 km' is the biggest thing on screen.",
+      "seenIn": [
+        "tesla",
+        "polestar",
+        "byd"
+      ],
+      "shots": [
+        "images/tesla-1.jpg",
+        "images/polestar-1.jpg",
+        "images/byd-1.jpg"
+      ],
+      "takeaway": "Make charge percent and remaining range the largest text on the ownership home screen, above the car image, with the time to full charge directly beneath it.",
+      "title": "The charge state is small or decorative while the car photo or model number takes the screen",
+      "verdict": "fails"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "review",
+          "quote": "I plug my car in and put a schedule on, it says scheduled, I look at my widget 30 mins later and the cars charging and the schedule has changed.",
+          "source": "polestar-s4"
+        },
+        {
+          "kind": "judgement",
+          "note": "A schedule control that silently changes itself teaches the owner not to trust it, which costs real money on an off-peak tariff."
+        }
+      ],
+      "id": "charge-schedule-unreliable",
+      "moment": "ownership",
+      "observed": "Polestar 4's Charge screen shows 'Charging', 'Done 17:09', a 'Set charge limit' stepper at 70 percent and a schedule toggle set for '00:00-10:00'. Reviewers report setting a schedule, seeing it confirmed, then finding the car charging and the schedule changed.",
+      "seenIn": [
+        "polestar"
+      ],
+      "shots": [
+        "images/polestar-4.jpg",
+        "images/polestar-3.jpg"
+      ],
+      "takeaway": "After a charging schedule is set, show the confirmed schedule on the home screen with the next start time, and send a plain confirmation the moment it changes, naming what changed and why.",
+      "title": "Polestar shows a charging schedule that reviewers say changes itself",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "flow",
+      "evidence": [
+        {
+          "kind": "review",
+          "quote": "when I really want it (e.g. I have my phone to hand but not my keys) it forgets who I am",
+          "source": "polestar-s4"
+        },
+        {
+          "kind": "review",
+          "quote": "App constantly logs you out terrible.",
+          "source": "carwow-s4"
+        },
+        {
+          "kind": "review",
+          "quote": "I, like others have been trying to persevere with this App but find it very frustrating. On the previous version I could remain logged in all the time",
+          "source": "tesla-s4"
+        }
+      ],
+      "id": "logout-breaks-ownership",
+      "moment": "ownership",
+      "observed": "No screenshot shows a login screen, but reviewers of three of the six competitors report being logged out: Polestar owners face a tedious relogin and 2FA when they have their phone but not their keys, Carwow reviewers say the app constantly logs them out, and Tesla reviewers say the previous version let them stay logged in all the time.",
+      "seenIn": [
+        "polestar",
+        "carwow",
+        "tesla"
+      ],
+      "shots": [
+        "images/polestar-1.jpg",
+        "images/carwow-1.jpg",
+        "images/tesla-1.jpg"
+      ],
+      "takeaway": "Keep the owner signed in on their own phone with biometric unlock, and never ask for a password or 2FA to lock, unlock or check charge.",
+      "title": "Three apps log owners out and force a relogin at the moment they need the car",
+      "verdict": "fails"
+    },
+    {
+      "aspect": "visual",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "5 of 6 competitors use a dark hero with a large car photo over white cards; cinch is the only one whose hero colour is a strong purple rather than black or navy."
+        },
+        {
+          "kind": "judgement",
+          "note": "The pattern works because it is familiar, but a new seller copying it will look like every other seller, so differentiation has to come from what is on the cards, not the frame."
+        }
+      ],
+      "id": "visual-sameness",
+      "moment": "browse",
+      "observed": "Carwow's homepage is a black hero with a yellow car and white cards below. cinch's homepage is a purple hero with three cars and a white search card. Auto Trader's store screens are a dark navy band with a white car photo and white cards. Tesla and Polestar ownership screens are black or white with a large car photo. The layout is the same in every case; only the accent colour changes.",
+      "seenIn": [
+        "carwow",
+        "cinch",
+        "autotrader",
+        "tesla",
+        "polestar"
+      ],
+      "shots": [
+        "images/carwow-site-desktop.jpg",
+        "images/cinch-site-desktop.jpg",
+        "images/autotrader-2.jpg",
+        "images/tesla-1.jpg",
+        "images/polestar-site-desktop.jpg"
+      ],
+      "takeaway": "Keep the familiar dark hero and white card frame, but make the cards carry the differentiator: range with its real-world figure, charging speed, grant status and monthly cost on the first card the buyer sees.",
+      "title": "Every homepage is the same shape: dark hero, big car photo, white cards",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "cinch shows cash and monthly together on the same card; Auto Trader shows the same cash figure twice and no monthly figure."
+        },
+        {
+          "kind": "judgement",
+          "note": "Repeating the same number twice wastes the one row that could have carried the monthly cost the buyer actually budgets by."
+        }
+      ],
+      "id": "monthly-behind-a-tap",
+      "moment": "detail",
+      "observed": "Auto Trader's Polestar 4 detail screen lists 'Car price \u00a367,990' and 'Total price \u00a367,990' as two separate rows, both the same figure, and offers only a 'Get monthly price' link. The two seller buttons, 'Call seller' and 'Email seller', sit at the bottom.",
+      "seenIn": [
+        "autotrader",
+        "cinch"
+      ],
+      "shots": [
+        "images/autotrader-3.jpg",
+        "images/cinch-3.jpg"
+      ],
+      "takeaway": "On a detail page, show one cash price row and one monthly price row, each with its own figure, and never repeat the same figure in two rows.",
+      "title": "Auto Trader's detail page lists the cash price twice and the monthly price zero times",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "1 of 2 reserve flows shows progress; the other shows a form with no indication of how many steps remain."
+        },
+        {
+          "kind": "judgement",
+          "note": "A buyer part-way through configuring a car needs to know how much is left before the price is final."
+        }
+      ],
+      "id": "configurator-progress",
+      "moment": "reserve",
+      "observed": "Carwow's 'Customise your car' screen has a progress bar at the top reading '68% completed' above the colour options. cinch's Finance calculator has deposit, mileage and term fields and no progress indicator, and no button is visible.",
+      "seenIn": [
+        "carwow",
+        "cinch"
+      ],
+      "shots": [
+        "images/carwow-3.jpg",
+        "images/cinch-6.jpg"
+      ],
+      "takeaway": "Show a progress bar with a percent and a step label ('Step 2 of 4: colour') at the top of every multi-step reserve and finance flow, and keep it visible on every step.",
+      "title": "Carwow's configurator shows 68 percent completed; cinch's finance form shows no progress at all",
+      "verdict": "works"
+    },
+    {
+      "aspect": "copy",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "0 of 15 maker ownership screenshots show any charging cost, while every one of them shows energy numbers in kW or kWh."
+        },
+        {
+          "kind": "judgement",
+          "note": "kWh means little to a new EV buyer; pence per mile and the cost of a full charge are the numbers that answer 'what will this cost me to run'."
+        }
+      ],
+      "id": "charging-cost-absent",
+      "moment": "ownership",
+      "observed": "Tesla's energy screens show kW and kWh flows with no price. Polestar's Charge screen shows percent, kilometres, kW and a schedule with no cost. BYD's home screen shows kilometres and battery percent with no cost. No screenshot from a car seller shows a price per kWh, a home charging cost or a cost per mile.",
+      "seenIn": [
+        "tesla",
+        "polestar",
+        "byd"
+      ],
+      "shots": [
+        "images/tesla-5.jpg",
+        "images/polestar-4.jpg",
+        "images/byd-1.jpg"
+      ],
+      "takeaway": "Show the cost of a full charge at home and the cost per mile beside every range and charging figure, using the buyer's own tariff where known.",
+      "title": "No seller screen shows what charging costs",
+      "verdict": "fails"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "2 of 2 BYD status screens mark the single fault in red and everything normal in green."
+        },
+        {
+          "kind": "judgement",
+          "note": "One red item among green ticks is readable at a glance; a list of identical rows is not."
+        }
+      ],
+      "id": "status-states-clear",
+      "moment": "ownership",
+      "observed": "BYD's 'Door and windows' screen gives every opening a green tick and the word Closed, except Windows, which gets a red exclamation mark and the word Open. BYD's tyre pressure screen shows all four pressures and a red 'Abnormal Tire pressure!' warning at the bottom. In both cases the one problem is the only red thing on screen.",
+      "seenIn": [
+        "byd",
+        "polestar"
+      ],
+      "shots": [
+        "images/byd-3.jpg",
+        "images/byd-5.jpg",
+        "images/polestar-4.jpg"
+      ],
+      "takeaway": "On every status list, mark each item green for normal and red for the fault, and put a one-line red summary at the bottom naming the fault and what to do about it.",
+      "title": "BYD's status screens use one red item to point at the single problem",
+      "verdict": "works"
+    },
+    {
+      "aspect": "layout",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "2 of 3 maker home or charge screens make the range or charge figure the largest number; 1 of 3 makes it small type."
+        },
+        {
+          "kind": "judgement",
+          "note": "The number an owner checks most often deserves the largest type on the screen they open most often."
+        }
+      ],
+      "id": "range-biggest-number",
+      "moment": "ownership",
+      "observed": "BYD 1 shows '736 km' in huge type above the car. Polestar 4 shows '60%' and '273 km' as the largest text on the Charge screen. Tesla 1 shows '317 mi' in small type at the top, smaller than the car photo and the 'My Model S' heading.",
+      "seenIn": [
+        "byd",
+        "polestar",
+        "tesla"
+      ],
+      "shots": [
+        "images/byd-1.jpg",
+        "images/polestar-4.jpg",
+        "images/tesla-1.jpg"
+      ],
+      "takeaway": "Make the remaining range the largest number on the ownership home screen, larger than the car image caption and any heading.",
+      "title": "BYD and Polestar make the charge figure the biggest number; Tesla does not",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "review",
+          "quote": "when selecting \"lowest price first\" the list is confusing - there are so many ads for cars at various price ranges and out of scope filters (ie mileage)",
+          "source": "carwow-s4"
+        },
+        {
+          "kind": "convergence",
+          "note": "1 of 2 deal or results lists shows a price on every card; the other shows a review score and cuts the price off."
+        }
+      ],
+      "id": "deal-list-hides-price",
+      "moment": "compare",
+      "observed": "Carwow's 'Today's hot deals' cards show the car name, trim, a '7/10' review score with a link to the review, a car photo and a '9.2' deal score tag. The monthly lease figure is cut off at the bottom of the card, and no cash price is visible. Auto Trader's results list, by contrast, leads each card with the price.",
+      "seenIn": [
+        "carwow",
+        "autotrader"
+      ],
+      "shots": [
+        "images/carwow-4.jpg",
+        "images/autotrader-2.jpg"
+      ],
+      "takeaway": "Put the monthly cost and the cash price on every deal card above the fold, with the review score below the price, never above it.",
+      "title": "Carwow's hot deals cards show a review score but no price",
+      "verdict": "mixed"
+    },
+    {
+      "aspect": "component",
+      "evidence": [
+        {
+          "kind": "convergence",
+          "note": "2 of 2 sellers with a full search form put the live result count inside the search button."
+        },
+        {
+          "kind": "judgement",
+          "note": "A count on the button tells the buyer whether their filters have left them anything to look at, before they commit to the results page."
+        }
+      ],
+      "id": "filter-count-feedback",
+      "moment": "browse",
+      "observed": "Auto Trader's filter panel ends in a blue button reading 'Search 21 cars', with '5 options selected' above it. cinch's desktop search card ends in a blue button reading 'Search 12,526 cars'. In both cases the button carries the live result count.",
+      "seenIn": [
+        "autotrader",
+        "cinch"
+      ],
+      "shots": [
+        "images/autotrader-4.jpg",
+        "images/cinch-site-desktop.jpg"
+      ],
+      "takeaway": "Put the live result count inside the search button on every search form, updating it as each filter changes, and show '0 cars match' with a one-tap 'clear filters' action instead of an empty results page.",
+      "title": "The search button tells the buyer how many cars match before they tap it",
+      "verdict": "works"
+    }
+  ],
+  "journeys": [
+    {
+      "competitor": "tesla",
+      "friction": [
+        1,
+        3
+      ],
+      "id": "tesla-buy",
+      "name": "Buy a new Tesla online",
+      "notes": "Step 2 is a choice of two models only; Model S and Model X are withdrawn in the UK. Step 4: the deposit amount is not stated in the sources used, so its position and size are not confirmed here. No model qualifies for the Electric Car Grant: the cheapest Model 3 is \u00a3990 above the \u00a337,000 cap, which is a cost the buyer discovers from the price, not from any grant message on screen.",
+      "sources": [
+        "tesla-s1",
+        "tesla-s2",
+        "tesla-s3"
+      ],
+      "steps": [
+        "Open tesla.com/en_gb",
+        "Choose Model 3 or Model Y",
+        "Configure colour, wheels and interior",
+        "Pay a deposit to order",
+        "Arrange delivery or collection"
+      ]
+    },
+    {
+      "competitor": "polestar",
+      "friction": [
+        1
+      ],
+      "id": "polestar-buy",
+      "name": "Buy a new Polestar online",
+      "notes": "Step 2: the range is top-heavy in price, from \u00a345,210 to \u00a389,500, and none of the four models qualifies for the Electric Car Grant. The deposit amount, payment steps and delivery options are not stated in the sources used, so they are not described here. The site capture used for this competitor is a 404 page footer, so no step is drawn from it.",
+      "sources": [
+        "polestar-s1",
+        "polestar-s2"
+      ],
+      "steps": [
+        "Open polestar.com/gb",
+        "Choose from Polestar 2, 3, 4 or 5",
+        "Configure and order online",
+        "Arrange collection from a Polestar location"
+      ]
+    },
+    {
+      "competitor": "byd",
+      "friction": [
+        2,
+        3
+      ],
+      "id": "byd-buy",
+      "name": "Buy a new BYD through a dealer",
+      "notes": "Steps 3 and 4 are the friction: BYD is sold through dealers, not through a single online checkout, so the online journey ends at finding a dealer. The online price is visible, but the purchase itself happens offline.",
+      "sources": [
+        "byd-s1",
+        "byd-s2"
+      ],
+      "steps": [
+        "Open byd.com/gb",
+        "Browse the range from Dolphin Surf to Seal",
+        "Find a dealer",
+        "Visit the dealer to test drive and buy"
+      ]
+    },
+    {
+      "competitor": "autotrader",
+      "friction": [
+        1,
+        4
+      ],
+      "id": "autotrader-buy",
+      "name": "Find a car and contact the seller",
+      "notes": "Step 2 is the friction reviewers report: the redesigned search menu takes three times as long, sort is buried in a menu, and model variants sit in a menu within a menu. Step 5 is the friction of the model itself: there is no single checkout, and each deal is with a different seller, so the listing price and the deal depend on that seller.",
+      "sources": [
+        "autotrader-s1",
+        "autotrader-s4"
+      ],
+      "steps": [
+        "Open the Auto Trader app or site",
+        "Search and filter cars",
+        "Open a listing",
+        "Call or email the seller",
+        "Complete the deal with the seller directly"
+      ]
+    },
+    {
+      "competitor": "cinch",
+      "friction": [
+        4
+      ],
+      "id": "cinch-buy",
+      "name": "Buy a car online from cinch",
+      "notes": "Step 5 is the friction: the buy screen shows \u00a3641 a month as a representative example with a \u00a399 admin fee but no APR, deposit, term or total, so the buyer commits before seeing the full finance terms. Step 6 is stated in cinch's own description (home delivery or collection from 100+ locations) but no screenshot shows it, so the exact step is not confirmed from the screens.",
+      "sources": [
+        "cinch-s1",
+        "cinch-s2"
+      ],
+      "steps": [
+        "Open cinch.co.uk",
+        "Search by monthly or total budget",
+        "Shortlist favourites",
+        "Choose Pay monthly or Pay in full",
+        "Tap Buy now or use the finance calculator",
+        "Arrange home delivery or collection"
+      ]
+    },
+    {
+      "competitor": "carwow",
+      "friction": [
+        1,
+        2,
+        5
+      ],
+      "id": "carwow-buy",
+      "name": "Compare deals and buy from a dealer",
+      "notes": "Step 2 is the friction reviewers report: search does not retain choices and returns cars outside the chosen filters. Step 3: the headline saving is not the price paid, since deal prices depend on the dealer. Step 6: there is no single seller, so the buyer still completes the purchase with a dealer.",
+      "sources": [
+        "carwow-s1",
+        "carwow-s2",
+        "carwow-s4"
+      ],
+      "steps": [
+        "Open carwow.co.uk",
+        "Search by model or browse deals",
+        "Compare deals across dealers",
+        "Customise the car",
+        "Get the offer and contact the dealer",
+        "Buy from the dealer"
+      ]
+    }
+  ],
+  "implications": [
+    "Show every range figure with its basis in the same line, for example '393 km WLTP, about 320 km in winter', with the real-world figure the same size as the WLTP figure on every card.",
+    "Put peak charging speed in kW and the 10 to 80 percent time in minutes on every car card and detail page, next to the range figure.",
+    "Show the monthly figure and the cash price together on every listing card, with a single toggle to switch the whole site between monthly and total.",
+    "Put the APR, deposit, term and total payable on the same screen as the monthly figure and the Buy button, and make the deposit an editable field that updates the monthly figure live.",
+    "On every car card and detail page, show a 'Grant: yes, \u00a33,750 off' or 'Grant: no, above the cap' line under the price, with the grant-adjusted price as the headline where it applies.",
+    "Show delivery or collection, with date and cost, on the detail page and again beside the Buy button.",
+    "Keep sort and the five most-used filters visible at the top of the results list, keep filters applied across searches and sorts, and show active filters as removable chips.",
+    "Put warranty length, money-back period and inspection promise on every car card as three short lines, and repeat them beside the Buy button.",
+    "Give every shortlist a Compare button that opens a table with the cars in columns and the same rows for each: price, monthly cost, range, charging speed, warranty and delivery.",
+    "Put the live result count inside the search button, and show '0 cars match' with a one-tap clear-filters action instead of an empty results page.",
+    "Show a progress bar with a percent and a step label at the top of every multi-step reserve and finance flow.",
+    "Show the cost of a full charge at home and the cost per mile beside every range and charging figure."
+  ],
+  "direction": {
+    "summary": "A seller that does the buying maths in one place. Every car card carries range with its real-world figure, charging speed and 10 to 80 percent time, monthly and cash price together, grant yes or no, and delivery or collection, so the buyer never has to assemble the price of a car from three screens. Filters stay put, finance shows its terms before the Buy button, and trust is stated as warranty, money-back and inspection terms rather than stars.",
+    "principles": [
+      {
+        "id": "range-with-its-basis",
+        "title": "Every range figure carries its basis and its real-world figure",
+        "detail": "Range is never a bare number. The card shows WLTP and a real-world figure in the same size, with peak charging speed in kW, the 10 to 80 percent time in minutes, and the cost of a full charge at home and per mile beside them.",
+        "basis": [
+          "range-wltp-only",
+          "charging-speed-hidden",
+          "range-biggest-number",
+          "charging-cost-absent"
+        ]
+      },
+      {
+        "id": "price-with-everything-on-it",
+        "title": "The price on the card is the whole price",
+        "detail": "Monthly and cash together, grant yes or no with the grant-adjusted price as the headline where it applies, and on the finance screen the APR, deposit, term and total payable in plain text under the monthly figure before the Buy button. The deposit is an editable field that updates the monthly figure live.",
+        "basis": [
+          "monthly-price-first",
+          "finance-apr-invisible",
+          "deposit-control",
+          "grant-hero-only",
+          "monthly-behind-a-tap",
+          "deal-list-hides-price"
+        ]
+      },
+      {
+        "id": "filters-that-stay-put",
+        "title": "Filters stay applied and say how many cars they leave",
+        "detail": "Sort and the five most-used filters are visible at the top of the results, one tap to change, never nested in another menu. Active filters show as removable chips, the search button carries the live result count, and no car that breaks a chosen filter enters the results.",
+        "basis": [
+          "search-filters-buried",
+          "search-retains-nothing",
+          "filter-count-feedback"
+        ]
+      },
+      {
+        "id": "trust-as-terms-not-stars",
+        "title": "Trust is stated as terms, not stars",
+        "detail": "Every car card carries warranty length, money-back period and inspection promise as three short lines, repeated beside the Buy button, and delivery or collection with date and cost is shown on the detail page before the buyer commits. A shortlist gets a Compare button that opens one table with the same rows for every car.",
+        "basis": [
+          "trust-stars-not-proof",
+          "delivery-collection-absent",
+          "compare-side-by-side"
+        ]
+      },
+      {
+        "id": "ownership-that-stays-signed-in",
+        "title": "Ownership opens on the number that matters and never locks the owner out",
+        "detail": "Charge percent and remaining range are the largest text on the ownership screen, above the car image, with time to full beneath. The owner stays signed in with biometric unlock, a set charging schedule shows its next start time and confirms any change, and a status list marks each item green or red with a one-line summary of the fault.",
+        "basis": [
+          "charge-state-hidden",
+          "charge-schedule-unreliable",
+          "logout-breaks-ownership",
+          "status-states-clear"
+        ]
+      },
+      {
+        "id": "progress-you-can-see",
+        "title": "Every multi-step flow shows how much is left",
+        "detail": "A progress bar with a percent and a step label sits at the top of every reserve and finance flow and stays visible on every step, so the buyer knows how much stands between them and the price.",
+        "basis": [
+          "configurator-progress",
+          "deposit-control"
+        ]
+      }
+    ]
+  }
+}

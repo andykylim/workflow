@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse cars · All In</title>
+  <link rel="stylesheet" href="../../../../styles/base.css">
+  <link rel="stylesheet" href="../../../../styles/swiss/tokens.css">
+  <style>
+    .screen { width: 100%; min-height: 844px; background: var(--color-bg); padding: var(--space-5) var(--space-5) var(--space-7); }
+    .bar { display: flex; justify-content: space-between; align-items: baseline; }
+    .brand { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-md); letter-spacing: var(--tracking-display); }
+    .meta { font-size: var(--text-xs); color: var(--color-text-muted); }
+    h1 { margin-top: var(--space-4); font-size: var(--text-2xl); line-height: var(--leading-tight); }
+    .sub { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .filters { display: flex; gap: var(--space-2); margin-top: var(--space-4); flex-wrap: wrap; }
+    .chip { border: var(--border-width) solid var(--color-border); border-radius: 999px; padding: 6px 12px; font-size: var(--text-xs); background: var(--color-surface); }
+    .chip.on { background: var(--color-text); color: var(--color-bg); border-color: var(--color-text); }
+    .count { margin-top: var(--space-4); font-size: var(--text-xs); color: var(--color-text-muted); }
+    .card { margin-top: var(--space-4); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; }
+    .photo { height: 150px; background: var(--color-surface-2); display: flex; align-items: center; justify-content: center; color: var(--color-text-muted); font-size: var(--text-sm); }
+    .card-body { padding: var(--space-4); }
+    .card-body h2 { font-size: var(--text-lg); }
+    .price-row { display: flex; justify-content: space-between; align-items: baseline; margin-top: var(--space-3); }
+    .monthly { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-xl); }
+    .cash { font-size: var(--text-sm); color: var(--color-text-muted); }
+    .grant { margin-top: 2px; font-size: var(--text-xs); font-weight: var(--weight-strong); color: var(--color-positive); }
+    .grant.no { color: var(--color-text-muted); font-weight: var(--weight-body); }
+    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2) var(--space-3); margin-top: var(--space-3); padding-top: var(--space-3); border-top: var(--border-width) solid var(--color-border); font-size: var(--text-xs); line-height: 1.4; }
+    .facts b { display: block; font-size: var(--text-sm); }
+    .facts span { color: var(--color-text-muted); }
+    .deliver { margin-top: var(--space-3); font-size: var(--text-xs); color: var(--color-text-muted); }
+    .actions { display: flex; gap: var(--space-2); margin-top: var(--space-3); }
+    .btn { flex: 1; height: 44px; border-radius: var(--radius-md); background: var(--color-accent); color: var(--color-accent-text); font-weight: var(--weight-strong); font-size: var(--text-md); }
+    .btn.ghost { flex: none; padding: 0 14px; background: var(--color-surface); color: var(--color-text); border: var(--border-width) solid var(--color-border); }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <div class="bar"><span class="brand">All In</span><span class="meta">Compare · Saved</span></div>
+    <h1>Every car, priced with everything on it.</h1>
+    <p class="sub">Range in winter, charging time, monthly and cash, grant, delivery. No second screen.</p>
+    <div class="filters">
+      <span class="chip on">All cars</span><span class="chip">Under £30k</span><span class="chip">300+ miles</span><span class="chip">Grant applies</span><span class="chip">Monthly</span>
+    </div>
+    <p class="count">3 cars match · sorted by monthly cost, low first</p>
+
+    <div class="card">
+      <div class="photo">Alder E1 · hatchback, glacier white</div>
+      <div class="card-body">
+        <h2>Alder E1</h2>
+        <div class="price-row"><span class="monthly">£289 / month</span><span class="cash">£24,500 cash</span></div>
+        <p class="grant">Grant: yes, £3,750 off · £20,750 after grant</p>
+        <div class="facts">
+          <div><b>214 miles WLTP</b><span>about 178 miles in winter</span></div>
+          <div><b>72 kW · 28 min</b><span>10 to 80% charge</span></div>
+          <div><b>£9.40 a full charge</b><span>at home · 5p a mile</span></div>
+          <div><b>6.9% APR</b><span>48 months · £3,000 deposit</span></div>
+        </div>
+        <p class="deliver">Delivered to your door in 12 days · free · 3-year warranty · 14-day money back</p>
+        <div class="actions"><button class="btn">See this car</button><button class="btn ghost">Compare</button></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="photo">Kestrel Air · saloon, slate blue</div>
+      <div class="card-body">
+        <h2>Kestrel Air</h2>
+        <div class="price-row"><span class="monthly">£349 / month</span><span class="cash">£31,900 cash</span></div>
+        <p class="grant">Grant: yes, £3,750 off · £28,150 after grant</p>
+        <div class="facts">
+          <div><b>292 miles WLTP</b><span>about 245 miles in winter</span></div>
+          <div><b>135 kW · 18 min</b><span>10 to 80% charge</span></div>
+          <div><b>£11.20 a full charge</b><span>at home · 5p a mile</span></div>
+          <div><b>6.9% APR</b><span>48 months · £3,000 deposit</span></div>
+        </div>
+        <p class="deliver">Delivered to your door in 9 days · free · 3-year warranty · 14-day money back</p>
+        <div class="actions"><button class="btn">See this car</button><button class="btn ghost">Compare</button></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="photo">Fernway Grand · SUV, forest green</div>
+      <div class="card-body">
+        <h2>Fernway Grand</h2>
+        <div class="price-row"><span class="monthly">£459 / month</span><span class="cash">£42,500 cash</span></div>
+        <p class="grant no">Grant: no, this car is above the £37,000 cap</p>
+        <div class="facts">
+          <div><b>355 miles WLTP</b><span>about 300 miles in winter</span></div>
+          <div><b>150 kW · 22 min</b><span>10 to 80% charge</span></div>
+          <div><b>£13.80 a full charge</b><span>at home · 5p a mile</span></div>
+          <div><b>6.9% APR</b><span>48 months · £3,000 deposit</span></div>
+        </div>
+        <p class="deliver">Delivered to your door in 14 days · free · 3-year warranty · 14-day money back</p>
+        <div class="actions"><button class="btn">See this car</button><button class="btn ghost">Compare</button></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All In · Store listing · The Long Way</title>
+  <link rel="stylesheet" href="../../../styles/base.css">
+  <link rel="stylesheet" href="../styles/long-way/tokens.css">
+  <style>
+    .page { max-width: 1200px; margin: 0 auto; padding: 0 var(--space-4) var(--space-8); }
+
+    /* Store header */
+    .store-head { display: flex; gap: var(--space-4); align-items: flex-start; margin-top: var(--space-5); }
+    .app-icon { flex: 0 0 auto; width: 88px; height: 88px; border-radius: var(--radius-lg); background: var(--color-accent); color: var(--color-accent-text); box-shadow: var(--shadow-md); display: flex; align-items: center; justify-content: center; }
+    .store-head h1 { font-size: var(--text-2xl); }
+    .store-head .tagline { margin-top: var(--space-1); font-size: var(--text-md); color: var(--color-text-muted); }
+    .store-meta { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .get { margin-top: var(--space-4); display: inline-block; min-width: 120px; min-height: 52px; border: 0; border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-text); font: 600 var(--text-md)/52px var(--font-body); text-align: center; text-decoration: none; padding: 0 var(--space-5); }
+
+    /* Journey line (Signature) */
+    .journey { margin-top: var(--space-5); }
+    .j-from { font-size: var(--text-sm); }
+    .j-from span { color: var(--color-text-muted); }
+    .j-line { position: relative; height: 2px; margin: var(--space-3) 0 var(--space-2); background: var(--color-border); }
+    .j-line i { position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--color-accent); }
+    .j-line .j-start { left: 0; background: var(--color-text); }
+    .j-line .j-end { left: 100%; background: var(--color-text); }
+    .j-stops { font-size: var(--text-xs); color: var(--color-text-muted); }
+
+    /* The three lines */
+    .lines { margin-top: var(--space-5); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-md); padding: var(--space-4); }
+    .lines li { display: flex; gap: var(--space-3); align-items: flex-start; padding: var(--space-2) 0; font-size: var(--text-md); }
+    .lines li svg { flex: 0 0 auto; margin-top: 4px; color: var(--color-accent); }
+    .price-line { margin-top: var(--space-4); font-size: var(--text-md); font-weight: var(--weight-strong); }
+
+    /* Screenshots */
+    .shots { margin-top: var(--space-6); }
+    .shots h2 { font-size: var(--text-lg); }
+    .shot { margin-top: var(--space-4); }
+    .shot-frame { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; background: var(--color-surface); box-shadow: var(--shadow-md); }
+    .mini { height: 340px; overflow: hidden; padding: var(--space-4); }
+    .mini img { width: 100%; height: 150px; object-fit: cover; border-radius: var(--radius-md); }
+    .mini h3 { margin-top: var(--space-3); font-size: var(--text-lg); }
+    .mini .m-price { margin-top: var(--space-1); font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); }
+    .mini .m-price span { font: var(--weight-body) var(--text-sm)/1.4 var(--font-body); color: var(--color-text-muted); }
+    .mini p { margin-top: var(--space-1); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .mini .j-line { position: relative; height: 2px; margin: var(--space-3) 0 var(--space-2); background: var(--color-border); }
+    .mini .j-line i { position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--color-accent); }
+    .mini .j-line .j-start { left: 0; background: var(--color-text); }
+    .mini .j-line .j-end { left: 100%; background: var(--color-text); }
+    .shot figcaption { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); text-align: center; }
+
+    @media (min-width: 900px) {
+      .page { padding: 0 var(--space-5) var(--space-8); }
+      .store-head h1 { font-size: var(--text-3xl); }
+      .store-top { display: flex; gap: var(--space-6); align-items: flex-start; }
+      .store-top .get { margin-top: var(--space-5); margin-left: auto; }
+      .shots-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+      .mini { height: 420px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="store-top">
+      <div class="store-head">
+        <div class="app-icon" aria-hidden="true">
+          <svg width="56" height="40" viewBox="0 0 56 40" fill="none">
+            <circle cx="6" cy="20" r="5" fill="currentColor"/>
+            <circle cx="28" cy="20" r="5" fill="currentColor"/>
+            <circle cx="50" cy="20" r="5" fill="currentColor"/>
+            <line x1="6" y1="20" x2="50" y2="20" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div>
+          <h1>All In</h1>
+          <p class="tagline">Every car, priced with everything on it.</p>
+          <p class="store-meta">Shopping · Free</p>
+        </div>
+      </div>
+      <a class="get" href="browse.html">Get</a>
+    </div>
+
+    <div class="journey">
+      <p class="j-from">London <span>· 280 miles to Cornwall</span></p>
+      <div class="j-line"><i class="j-start"></i><i class="j-stop" style="left: 64%"></i><i class="j-end"></i></div>
+      <p class="j-stops">1 stop · Exeter services · 18 min · £12.40</p>
+    </div>
+
+    <ul class="lines">
+      <li>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 9.5 8 12 12.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Range with its winter figure, charging speed and 10 to 80% time on every card.</span>
+      </li>
+      <li>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 9.5 8 12 12.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Monthly and cash together, with APR, deposit and total before you tap Buy.</span>
+      </li>
+      <li>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 9.5 8 12 12.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Grant yes or no on the car, and delivery with date and cost.</span>
+      </li>
+    </ul>
+
+    <p class="price-line">Free to browse. No account needed to compare cars.</p>
+
+    <section class="shots">
+      <h2>See it in the app</h2>
+      <div class="shots-grid">
+        <figure class="shot">
+          <div class="shot-frame"><div class="mini">
+            <h3>Every car, priced with everything on it.</h3>
+            <div class="j-line"><i class="j-start"></i><i class="j-stop" style="left: 64%"></i><i class="j-end"></i></div>
+            <p>1 stop · Exeter services · 18 min · £12.40</p>
+            <img src="../assets/long-way/alder-e1.jpg" alt="Alder E1, glacier white">
+            <h3>Alder E1</h3>
+            <p class="m-price">£289 <span>/ month · £24,500 cash</span></p>
+          </div></div>
+          <figcaption>The whole price on one card</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame"><div class="mini">
+            <img src="../assets/long-way/kestrel-air.jpg" alt="Kestrel Air, slate blue">
+            <h3>Kestrel Air</h3>
+            <p class="m-price">£349 <span>/ month · £31,900 cash</span></p>
+            <p>292 miles WLTP · about 245 miles in winter</p>
+            <p>135 kW · 10 to 80% in 18 minutes</p>
+          </div></div>
+          <figcaption>The winter range, not just WLTP</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame"><div class="mini">
+            <h3>Reserve the Kestrel Air</h3>
+            <p>Step 2 of 4 · Finance</p>
+            <div class="j-line"><i class="j-start"></i><i class="j-stop" style="left: 50%"></i><i class="j-end"></i></div>
+            <p class="m-price">£349 <span>/ month</span></p>
+            <p>6.9% APR · 48 months · £3,000 deposit · £19,752 total payable</p>
+          </div></div>
+          <figcaption>Finance with its terms on show</figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

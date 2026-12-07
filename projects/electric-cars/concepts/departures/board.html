@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Departures board · Departures</title>
+  <link rel="stylesheet" href="../../../../styles/base.css">
+  <link rel="stylesheet" href="../../../../styles/swiss/tokens.css">
+  <style>
+    .screen { width: 100%; min-height: 844px; background: var(--color-bg); padding: var(--space-5) var(--space-5) var(--space-7); }
+    .bar { display: flex; justify-content: space-between; align-items: baseline; }
+    .brand { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-md); letter-spacing: var(--tracking-display); }
+    .meta { font-size: var(--text-xs); color: var(--color-text-muted); }
+    h1 { margin-top: var(--space-4); font-size: var(--text-2xl); line-height: var(--leading-tight); }
+    .sub { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .board-head { display: grid; grid-template-columns: 64px 1fr auto; gap: var(--space-2); margin-top: var(--space-5); padding-bottom: var(--space-2); border-bottom: 2px solid var(--color-text); font-size: var(--text-xs); color: var(--color-text-muted); }
+    .dep { display: grid; grid-template-columns: 64px 1fr auto; gap: var(--space-2); padding: var(--space-4) 0; border-bottom: var(--border-width) solid var(--color-border); align-items: start; }
+    .date { font-family: var(--font-mono); font-size: var(--text-sm); font-weight: var(--weight-strong); }
+    .date span { display: block; font-weight: var(--weight-body); color: var(--color-text-muted); font-size: var(--text-xs); }
+    .dep h2 { font-size: var(--text-md); }
+    .dep p { font-size: var(--text-xs); color: var(--color-text-muted); margin-top: 2px; line-height: 1.4; }
+    .dep .status { font-size: var(--text-xs); font-weight: var(--weight-strong); color: var(--color-positive); }
+    .price { text-align: right; }
+    .price b { display: block; font-family: var(--font-display); font-size: var(--text-md); }
+    .price span { font-size: var(--text-xs); color: var(--color-text-muted); }
+    .note { margin-top: var(--space-5); font-size: var(--text-sm); line-height: 1.5; color: var(--color-text-muted); }
+    .note b { color: var(--color-text); }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <div class="bar"><span class="brand">Departures</span><span class="meta">Deliveries · London</span></div>
+    <h1>Cars listed like departures, by when they arrive.</h1>
+    <p class="sub">Every car is a departure: a date, a place, a price. The soonest first.</p>
+    <div class="board-head"><span>Arrives</span><span>Car</span><span>From</span></div>
+    <div class="dep">
+      <div class="date">16 Dec<span>Tue · 9 days</span></div>
+      <div><h2>Kestrel Air</h2><p>292 miles WLTP · 135 kW · Grant: yes, £3,750 off</p><p class="status">On time · 3 in stock</p></div>
+      <div class="price"><b>£349 / mo</b><span>£31,900</span></div>
+    </div>
+    <div class="dep">
+      <div class="date">19 Dec<span>Fri · 12 days</span></div>
+      <div><h2>Alder E1</h2><p>214 miles WLTP · 72 kW · Grant: yes, £3,750 off</p><p class="status">On time · 5 in stock</p></div>
+      <div class="price"><b>£289 / mo</b><span>£24,500</span></div>
+    </div>
+    <div class="dep">
+      <div class="date">21 Dec<span>Sun · 14 days</span></div>
+      <div><h2>Fernway Grand</h2><p>355 miles WLTP · 150 kW · Grant: no, above the cap</p><p class="status">On time · 2 in stock</p></div>
+      <div class="price"><b>£459 / mo</b><span>£42,500</span></div>
+    </div>
+    <p class="note"><b>Need it by Christmas?</b> Two cars arrive before 25 December. Filter the board by your date and only cars that can actually be delivered show up.</p>
+  </div>
+</body>
+</html>

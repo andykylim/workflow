@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Car detail · Showroom</title>
+  <link rel="stylesheet" href="../../../styles/base.css">
+  <link rel="stylesheet" href="../styles/showroom/tokens.css">
+  <style>
+    body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); font-size: var(--text-md); line-height: var(--leading-body); }
+    .masthead { display: flex; align-items: baseline; justify-content: space-between; padding: var(--space-4) var(--space-4) 0; max-width: 1240px; margin: 0 auto; }
+    .wordmark { font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); letter-spacing: var(--tracking-display); }
+    .wordmark span { color: var(--color-accent); }
+    .tagline { font-size: var(--text-xs); color: var(--color-text-muted); font-family: var(--font-mono); text-transform: uppercase; }
+    nav.top { display: none; }
+    main { padding: 0 var(--space-4) var(--space-8); max-width: 1240px; margin: 0 auto; }
+    .intro { padding: var(--space-5) 0 var(--space-2); }
+    .intro h1 { font: var(--weight-display) var(--text-2xl)/var(--leading-tight) var(--font-display); letter-spacing: var(--tracking-display); }
+    .intro p { margin-top: var(--space-2); color: var(--color-text-muted); }
+    .back { display: inline-block; margin-top: var(--space-4); font-size: var(--text-sm); color: var(--color-text-muted); text-decoration: none; }
+    .window { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); margin-top: var(--space-4); }
+    .window img { display: block; width: 100%; height: 240px; object-fit: cover; }
+    .ticket { position: relative; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-md); padding: var(--space-5); margin-top: var(--space-4); }
+    .seal { position: absolute; top: var(--space-4); right: var(--space-4); width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--color-accent); color: var(--color-accent); display: flex; align-items: center; justify-content: center; font: 600 var(--text-xs)/1.2 var(--font-mono); text-transform: uppercase; text-align: center; transform: rotate(8deg); }
+    .ticket h2 { font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); padding-right: 72px; }
+    .price { margin-top: var(--space-2); font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); }
+    .price span { font: var(--weight-body) var(--text-sm)/1.4 var(--font-body); color: var(--color-text-muted); }
+    .grant { margin-top: 2px; font-size: var(--text-sm); font-weight: var(--weight-strong); color: var(--color-positive); }
+    .finance { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .terms { margin-top: var(--space-3); padding-top: var(--space-3); border-top: var(--border-width) solid var(--color-border); font-size: var(--text-sm); }
+    .deliver { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .block { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-sm); padding: var(--space-5); margin-top: var(--space-4); }
+    .block h2 { font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); }
+    .range-line { margin-top: var(--space-2); font: var(--weight-display) var(--text-lg)/1.4 var(--font-display); }
+    .range-line span { font: var(--weight-body) var(--text-md)/1.4 var(--font-body); color: var(--color-text-muted); }
+    .block p.fact { margin-top: var(--space-2); font-size: var(--text-md); }
+    .block p.fact b { font-weight: var(--weight-strong); }
+    .journey p { margin-top: var(--space-2); }
+    .journey b { font-weight: var(--weight-strong); }
+    .actions { display: grid; gap: var(--space-2); margin-top: var(--space-5); }
+    .primary { display: block; width: 100%; min-height: 52px; border: 0; border-radius: var(--radius-md); background: var(--color-accent); color: var(--color-accent-text); font: 600 var(--text-md)/1.2 var(--font-body); text-align: center; text-decoration: none; line-height: 52px; }
+    .ghost { display: block; width: 100%; min-height: 52px; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text); font: 600 var(--text-md)/1.2 var(--font-body); text-align: center; text-decoration: none; line-height: 52px; }
+    .terms-under { margin: var(--space-2) 0 0; text-align: center; font-size: var(--text-xs); color: var(--color-text-muted); }
+    .compare-table, .chargers { display: none; }
+    @media (min-width: 900px) {
+      .masthead { padding: var(--space-5) var(--space-6) 0; }
+      nav.top { display: flex; gap: var(--space-5); font: var(--weight-display) var(--text-md)/1.4 var(--font-display); }
+      nav.top a { color: var(--color-text); text-decoration: none; }
+      nav.top a.on { color: var(--color-accent); border-bottom: 2px solid var(--color-accent); }
+      main { padding: 0 var(--space-6) var(--space-8); }
+      .intro h1 { font-size: var(--text-3xl); }
+      .layout { display: grid; grid-template-columns: 1fr 360px; gap: var(--space-6); align-items: start; }
+      .window img { height: 340px; }
+      .ticket { position: sticky; top: var(--space-4); }
+      .compare-table { display: block; margin-top: var(--space-6); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-sm); padding: var(--space-5); }
+      .compare-table h2 { font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); margin-bottom: var(--space-3); }
+      .compare-table table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+      .compare-table th, .compare-table td { text-align: left; padding: var(--space-2) var(--space-3); border-top: var(--border-width) solid var(--color-border); vertical-align: top; }
+      .compare-table th { font: var(--weight-display) var(--text-md)/1.2 var(--font-display); }
+      .compare-table td b { font-weight: var(--weight-strong); }
+      .compare-table tr:first-child th, .compare-table tr:first-child td { border-top: 0; }
+      .chargers { display: block; margin-top: var(--space-4); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-sm); padding: var(--space-5); }
+      .chargers h2 { font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); }
+      .chargers ul { list-style: none; margin-top: var(--space-3); display: grid; gap: var(--space-3); }
+      .chargers li { font-size: var(--text-sm); border-top: var(--border-width) solid var(--color-border); padding-top: var(--space-3); }
+      .chargers li:first-child { border-top: 0; padding-top: 0; }
+      .chargers b { font-weight: var(--weight-strong); }
+      .chargers span { display: block; color: var(--color-text-muted); font-family: var(--font-mono); font-size: var(--text-xs); margin-top: 2px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <p class="wordmark">All In<span>.</span></p>
+    <nav class="top" aria-label="Top navigation">
+      <a class="on" href="browse.html">Browse</a>
+      <a href="browse.html">Compare</a>
+      <a href="browse.html">How it works</a>
+      <a href="browse.html">Charging</a>
+      <a href="browse.html">Help</a>
+    </nav>
+    <p class="tagline">The showroom</p>
+  </header>
+  <main>
+    <a class="back" href="browse.html">&larr; Back to all cars</a>
+    <section class="intro">
+      <h1>Kestrel Air</h1>
+      <p>Saloon · slate blue · 5 seats · 4 doors</p>
+    </section>
+    <div class="layout">
+      <div class="story">
+        <div class="window"><img src="../assets/showroom/kestrel-air.jpg" alt="Kestrel Air, slate blue"></div>
+        <section class="block" aria-label="Range">
+          <h2>How far it goes</h2>
+          <p class="range-line">292 miles WLTP <span>· about 245 miles in winter</span></p>
+          <p class="fact"><b>135 kW peak</b> · 10 to 80% in 18 minutes</p>
+          <p class="fact"><b>£11.20</b> a full charge at home · 5p a mile</p>
+        </section>
+        <section class="block journey" aria-label="A journey">
+          <h2>London to Cornwall</h2>
+          <p><b>London to Cornwall, 280 miles:</b> 1 stop, 18 minutes at Exeter services, £12.40 charging on the way. You arrive with 85 miles left.</p>
+        </section>
+        <section class="compare-table" aria-label="Compare with the other cars">
+          <h2>Against the other two</h2>
+          <table>
+            <tr><th></th><th>Alder E1</th><th>Kestrel Air</th><th>Fernway Grand</th></tr>
+            <tr><td>Price</td><td>£24,500 cash · £20,750 after grant</td><td><b>£31,900 cash · £28,150 after grant</b></td><td>£42,500 cash · no grant</td></tr>
+            <tr><td>Monthly</td><td>£289 a month</td><td><b>£349 a month</b></td><td>£459 a month</td></tr>
+            <tr><td>Range</td><td>214 miles WLTP · about 178 miles in winter</td><td><b>292 miles WLTP · about 245 miles in winter</b></td><td>355 miles WLTP · about 300 miles in winter</td></tr>
+            <tr><td>Charging</td><td>72 kW peak · 10 to 80% in 28 min</td><td><b>135 kW peak · 10 to 80% in 18 min</b></td><td>150 kW peak · 10 to 80% in 22 min</td></tr>
+            <tr><td>Warranty</td><td>3-year warranty</td><td><b>3-year warranty</b></td><td>3-year warranty</td></tr>
+            <tr><td>Delivery</td><td>12 days · free</td><td><b>9 days · free</b></td><td>14 days · free</td></tr>
+          </table>
+        </section>
+        <section class="chargers" aria-label="Charging near you">
+          <h2>Charging near you</h2>
+          <ul>
+            <li><b>High Street rapid charger</b><span>150 kW · 0.3 miles</span></li>
+            <li><b>Supermarket car park charger</b><span>50 kW · 1.2 miles</span></li>
+            <li><b>Motorway services charger</b><span>135 kW · 4 miles</span></li>
+          </ul>
+        </section>
+      </div>
+      <div class="ticket">
+        <div class="seal">Inspected</div>
+        <h2>Kestrel Air</h2>
+        <p class="price">£349 a month <span>· £31,900 cash</span></p>
+        <p class="grant">Grant: yes, £3,750 off · £28,150 after grant</p>
+        <p class="finance">6.9% APR · 48 months · £3,000 deposit · £19,752 total payable</p>
+        <p class="terms">3-year warranty · 14-day money back · inspected</p>
+        <p class="deliver">Delivered to your door in 9 days, free</p>
+        <div class="actions">
+          <a class="primary" href="reserve.html">Reserve this car</a>
+          <a class="ghost" href="browse.html">Compare with Alder E1</a>
+          <a class="ghost" href="browse.html">Save for later</a>
+        </div>
+        <p class="terms-under">6.9% APR · 48 months · £3,000 deposit · £19,752 total payable</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

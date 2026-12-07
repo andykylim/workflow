@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse cars · Showroom</title>
+  <link rel="stylesheet" href="../../../styles/base.css">
+  <link rel="stylesheet" href="../styles/showroom/tokens.css">
+  <style>
+    body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); font-size: var(--text-md); line-height: var(--leading-body); }
+    .masthead { display: flex; align-items: baseline; justify-content: space-between; padding: var(--space-4) var(--space-4) 0; }
+    .wordmark { font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); letter-spacing: var(--tracking-display); }
+    .wordmark span { color: var(--color-accent); }
+    .tagline { font-size: var(--text-xs); color: var(--color-text-muted); font-family: var(--font-mono); text-transform: uppercase; }
+    nav.top { display: none; }
+    main { padding: 0 var(--space-4) var(--space-8); max-width: 1240px; margin: 0 auto; }
+    .intro { padding: var(--space-5) 0 var(--space-2); }
+    .intro h1 { font: var(--weight-display) var(--text-2xl)/var(--leading-tight) var(--font-display); letter-spacing: var(--tracking-display); max-width: 20ch; }
+    .intro p { margin-top: var(--space-2); color: var(--color-text-muted); max-width: 46ch; }
+    .filters { display: flex; gap: var(--space-2); flex-wrap: wrap; margin-top: var(--space-4); }
+    .chip { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-pill); padding: 8px 14px; font-size: var(--text-sm); background: var(--color-surface); }
+    .chip.on { background: var(--color-accent); color: var(--color-accent-text); border-color: var(--color-accent); }
+    .sort { margin-top: var(--space-3); font-size: var(--text-sm); color: var(--color-text-muted); font-family: var(--font-mono); }
+    .filter-panel, .week { display: none; }
+    .cars { display: grid; gap: var(--space-6); margin-top: var(--space-4); }
+    .window { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); }
+    .window img { display: block; width: 100%; height: 180px; object-fit: cover; }
+    .ticket { position: relative; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-md); padding: var(--space-5); margin-top: var(--space-4); }
+    .seal { position: absolute; top: var(--space-4); right: var(--space-4); width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--color-accent); color: var(--color-accent); display: flex; align-items: center; justify-content: center; font: 600 var(--text-xs)/1.2 var(--font-mono); text-transform: uppercase; text-align: center; transform: rotate(8deg); }
+    .ticket h2 { font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); padding-right: 72px; }
+    .bodyline { margin-top: 2px; font-size: var(--text-sm); color: var(--color-text-muted); }
+    .price { margin-top: var(--space-2); font: var(--weight-display) var(--text-xl)/1.2 var(--font-display); }
+    .price span { font: var(--weight-body) var(--text-sm)/1.4 var(--font-body); color: var(--color-text-muted); }
+    .grant { margin-top: 2px; font-size: var(--text-sm); font-weight: var(--weight-strong); color: var(--color-positive); }
+    .grant.no { color: var(--color-text-muted); font-weight: var(--weight-body); }
+    .facts { list-style: none; margin: var(--space-4) 0 0; padding: var(--space-3) 0 0; border-top: var(--border-width) solid var(--color-border); display: grid; gap: var(--space-3); }
+    .facts li { display: flex; gap: var(--space-3); align-items: flex-start; font-size: var(--text-sm); }
+    .facts svg { flex: none; width: 18px; height: 18px; margin-top: 2px; color: var(--color-accent); }
+    .facts b { font-weight: var(--weight-strong); }
+    .terms { margin-top: var(--space-3); padding-top: var(--space-3); border-top: var(--border-width) solid var(--color-border); font-size: var(--text-sm); }
+    .deliver { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+    .actions { display: flex; gap: var(--space-2); margin-top: var(--space-4); }
+    .primary { display: block; flex: 1; min-height: 52px; border: 0; border-radius: var(--radius-md); background: var(--color-accent); color: var(--color-accent-text); font: 600 var(--text-md)/1.2 var(--font-body); text-align: center; text-decoration: none; line-height: 52px; }
+    .ghost { display: block; flex: 1; min-height: 52px; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text); font: 600 var(--text-md)/1.2 var(--font-body); text-align: center; text-decoration: none; line-height: 52px; }
+    .compare-bar { position: static; margin-top: var(--space-6); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-md); padding: var(--space-4) var(--space-5); display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+    .compare-bar p { font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); }
+    .compare-bar .primary { flex: none; padding: 0 var(--space-5); line-height: 52px; }
+    @media (min-width: 900px) {
+      .masthead { padding: var(--space-5) var(--space-6) 0; max-width: 1240px; margin: 0 auto; }
+      nav.top { display: flex; gap: var(--space-5); font: var(--weight-display) var(--text-md)/1.4 var(--font-display); }
+      nav.top a { color: var(--color-text); text-decoration: none; }
+      nav.top a.on { color: var(--color-accent); border-bottom: 2px solid var(--color-accent); }
+      main { padding: 0 var(--space-6) var(--space-8); }
+      .intro h1 { font-size: var(--text-3xl); }
+      .layout { display: grid; grid-template-columns: 220px 1fr 240px; gap: var(--space-6); align-items: start; margin-top: var(--space-4); }
+      .filter-panel { display: block; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-sm); padding: var(--space-5); position: sticky; top: var(--space-4); }
+      .filter-panel h2 { font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); margin-bottom: var(--space-3); }
+      .filter-panel h3 { font-size: var(--text-xs); font-family: var(--font-mono); text-transform: uppercase; color: var(--color-text-muted); margin-top: var(--space-4); }
+      .filter-panel label { display: block; font-size: var(--text-sm); margin-top: var(--space-2); }
+      .filter-panel .primary { width: 100%; margin-top: var(--space-5); line-height: 52px; }
+      .week { display: block; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-sm); padding: var(--space-5); position: sticky; top: var(--space-4); }
+      .week h2 { font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); }
+      .week p.note { font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-2); }
+      .week ul { list-style: none; margin-top: var(--space-3); padding-top: var(--space-3); border-top: var(--border-width) solid var(--color-border); display: grid; gap: var(--space-3); }
+      .week li { font-size: var(--text-sm); }
+      .week li b { display: block; font: var(--weight-display) var(--text-lg)/1.2 var(--font-display); }
+      .cars { grid-template-columns: repeat(3, 1fr); gap: var(--space-5); margin-top: 0; }
+      .window img { height: 150px; }
+      .compare-bar { grid-column: 2; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <p class="wordmark">All In<span>.</span></p>
+    <nav class="top" aria-label="Top navigation">
+      <a class="on" href="browse.html">Browse</a>
+      <a href="browse.html">Compare</a>
+      <a href="browse.html">How it works</a>
+      <a href="browse.html">Charging</a>
+      <a href="browse.html">Help</a>
+    </nav>
+    <p class="tagline">The showroom</p>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>Every car, priced with everything on it.</h1>
+      <p>Range in winter, charging time, monthly and cash, grant, delivery. No second screen.</p>
+    </section>
+    <div class="filters">
+      <span class="chip on">All cars</span>
+      <span class="chip">Under £30k</span>
+      <span class="chip">300+ miles</span>
+      <span class="chip">Grant applies</span>
+      <span class="chip">Monthly</span>
+    </div>
+    <p class="sort">3 cars match · sorted by monthly cost, low first</p>
+    <div class="layout">
+      <aside class="filter-panel" aria-label="Filters">
+        <h2>Find your car</h2>
+        <h3>Price</h3>
+        <label><input type="checkbox"> Under £25,000</label>
+        <label><input type="checkbox"> £25,000 to £35,000</label>
+        <label><input type="checkbox"> Over £35,000</label>
+        <h3>Monthly budget</h3>
+        <label><input type="checkbox"> Under £300</label>
+        <label><input type="checkbox"> £300 to £400</label>
+        <label><input type="checkbox"> Over £400</label>
+        <h3>Range</h3>
+        <label><input type="checkbox"> 200+ miles</label>
+        <label><input type="checkbox"> 300+ miles</label>
+        <h3>Make</h3>
+        <label><input type="checkbox"> Alder</label>
+        <label><input type="checkbox"> Kestrel</label>
+        <label><input type="checkbox"> Fernway</label>
+        <h3>Grant</h3>
+        <label><input type="checkbox"> Grant applies</label>
+        <label><input type="checkbox"> No grant</label>
+        <h3>Delivery by date</h3>
+        <label><input type="checkbox"> Within 10 days</label>
+        <label><input type="checkbox"> Within 14 days</label>
+        <button class="primary" type="button">Search · 3 cars match</button>
+      </aside>
+      <section class="cars" aria-label="Cars">
+        <article>
+          <div class="window"><img src="../assets/showroom/alder-e1.jpg" alt="Alder E1, glacier white"></div>
+          <div class="ticket">
+            <div class="seal">Inspected</div>
+            <h2>Alder E1</h2>
+            <p class="bodyline">Hatchback · glacier white</p>
+            <p class="price">£289 <span>/ month · £24,500 cash</span></p>
+            <p class="grant">Grant: yes, £3,750 off · £20,750 after grant</p>
+            <ul class="facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18M5 17l1.5-5h11L19 17M7 12l1-4h8l1 4"/></svg><span><b>214 miles WLTP</b> · about 178 miles in winter</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg><span><b>72 kW peak</b> · 10 to 80% in 28 min</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>£9.40</b> a full charge at home · 5p a mile</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M17 6.5c0-1.9-2.2-3-5-3s-5 1.1-5 3 1.6 2.6 5 3.2 5 1.4 5 3.3-2.2 3-5 3-5-1.1-5-3"/></svg><span><b>6.9% APR</b> · 48 months · £3,000 deposit</span></li>
+            </ul>
+            <p class="terms">3-year warranty · 14-day money back · inspected</p>
+            <p class="deliver">Total payable £16,872 over 48 months, plus £3,000 deposit</p>
+            <p class="deliver">Delivered to your door in 12 days · free · 3-year warranty · 14-day money back</p>
+            <div class="actions">
+              <a class="primary" href="detail.html">See this car</a>
+              <a class="ghost" href="browse.html">Compare</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <div class="window"><img src="../assets/showroom/kestrel-air.jpg" alt="Kestrel Air, slate blue"></div>
+          <div class="ticket">
+            <div class="seal">Inspected</div>
+            <h2>Kestrel Air</h2>
+            <p class="bodyline">Saloon · slate blue</p>
+            <p class="price">£349 <span>/ month · £31,900 cash</span></p>
+            <p class="grant">Grant: yes, £3,750 off · £28,150 after grant</p>
+            <ul class="facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18M5 17l1.5-5h11L19 17M7 12l1-4h8l1 4"/></svg><span><b>292 miles WLTP</b> · about 245 miles in winter</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg><span><b>135 kW peak</b> · 10 to 80% in 18 min</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>£11.20</b> a full charge at home · 5p a mile</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M17 6.5c0-1.9-2.2-3-5-3s-5 1.1-5 3 1.6 2.6 5 3.2 5 1.4 5 3.3-2.2 3-5 3-5-1.1-5-3"/></svg><span><b>6.9% APR</b> · 48 months · £3,000 deposit</span></li>
+            </ul>
+            <p class="terms">3-year warranty · 14-day money back · inspected</p>
+            <p class="deliver">Total payable £19,752 over 48 months, plus £3,000 deposit</p>
+            <p class="deliver">Delivered to your door in 9 days · free · 3-year warranty · 14-day money back</p>
+            <div class="actions">
+              <a class="primary" href="detail.html">See this car</a>
+              <a class="ghost" href="browse.html">Compare</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <div class="window"><img src="../assets/showroom/fernway-grand.jpg" alt="Fernway Grand, forest green"></div>
+          <div class="ticket">
+            <div class="seal">Inspected</div>
+            <h2>Fernway Grand</h2>
+            <p class="bodyline">SUV · forest green</p>
+            <p class="price">£459 <span>/ month · £42,500 cash</span></p>
+            <p class="grant no">Grant: no, this car is above the £37,000 cap</p>
+            <ul class="facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18M5 17l1.5-5h11L19 17M7 12l1-4h8l1 4"/></svg><span><b>355 miles WLTP</b> · about 300 miles in winter</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg><span><b>150 kW peak</b> · 10 to 80% in 22 min</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>£13.80</b> a full charge at home · 5p a mile</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M17 6.5c0-1.9-2.2-3-5-3s-5 1.1-5 3 1.6 2.6 5 3.2 5 1.4 5 3.3-2.2 3-5 3-5-1.1-5-3"/></svg><span><b>6.9% APR</b> · 48 months · £3,000 deposit</span></li>
+            </ul>
+            <p class="terms">3-year warranty · 14-day money back · inspected</p>
+            <p class="deliver">Total payable £25,032 over 48 months, plus £3,000 deposit</p>
+            <p class="deliver">Delivered to your door in 14 days · free · 3-year warranty · 14-day money back</p>
+            <div class="actions">
+              <a class="primary" href="detail.html">See this car</a>
+              <a class="ghost" href="browse.html">Compare</a>
+            </div>
+          </div>
+        </article>
+      </section>
+      <aside class="week" aria-label="Your week">
+        <h2>Your week: 180 miles</h2>
+        <p class="note">What 180 miles a week costs to charge at home, at 5p a mile.</p>
+        <ul>
+          <li>Alder E1<b>£9.00 a week</b>180 miles · 5p a mile</li>
+          <li>Kestrel Air<b>£9.00 a week</b>180 miles · 5p a mile</li>
+          <li>Fernway Grand<b>£9.00 a week</b>180 miles · 5p a mile</li>
+        </ul>
+      </aside>
+      <div class="compare-bar">
+        <p>Compare 2 cars</p>
+        <a class="primary" href="browse.html">Compare</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

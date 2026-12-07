@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse cars · Departures</title>
+  <link rel="stylesheet" href="../../../styles/base.css">
+  <link rel="stylesheet" href="../styles/departures/tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); margin: 0; }
+    a { color: inherit; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: var(--space-4); }
+
+    /* Top board header */
+    .topbar { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); padding: var(--space-3) 0; border-bottom: 2px solid var(--color-text); }
+    .brand { font: var(--weight-display) var(--text-xl)/1 var(--font-display); text-transform: var(--case-display); letter-spacing: var(--tracking-display); margin: 0; }
+    .brand span { color: var(--color-positive); }
+    .clock { font: 500 var(--text-xs)/1.4 var(--font-mono); color: var(--color-text-muted); text-transform: uppercase; text-align: right; }
+    .clock b { display: block; color: var(--color-text); font-size: var(--text-sm); }
+    .topnav { display: none; }
+
+    h1 { font: var(--weight-display) var(--text-2xl)/var(--leading-tight) var(--font-display); text-transform: var(--case-display); letter-spacing: var(--tracking-display); margin: var(--space-5) 0 var(--space-2); }
+    .subtitle { color: var(--color-text-muted); font-size: var(--text-md); line-height: var(--leading-body); margin: 0 0 var(--space-5); }
+
+    /* Board head + filters */
+    .board-head { display: grid; grid-template-columns: 64px 1fr auto; gap: var(--space-2); padding-bottom: var(--space-2); border-bottom: 2px solid var(--color-text); font: 500 var(--text-xs)/1.4 var(--font-mono); color: var(--color-text-muted); text-transform: uppercase; }
+    .board-head span:last-child { text-align: right; }
+    .filters { display: flex; gap: var(--space-2); flex-wrap: wrap; margin-top: var(--space-3); }
+    .chip { border: var(--border-width) solid var(--color-border); border-radius: var(--radius-sm); padding: 6px 10px; font: 500 var(--text-xs)/1.4 var(--font-mono); text-transform: uppercase; background: var(--color-surface); color: var(--color-text); }
+    .chip.on { background: var(--color-accent); color: var(--color-accent-text); border-color: var(--color-accent); }
+    .sort { font: 500 var(--text-xs)/1.4 var(--font-mono); color: var(--color-text-muted); margin: var(--space-3) 0 var(--space-4); text-transform: uppercase; }
+    .sort b { color: var(--color-text); }
+
+    /* Board row (Signature) */
+    .dep { display: grid; grid-template-columns: 64px 1fr auto; gap: var(--space-2); padding: var(--space-4) 0; border-bottom: var(--border-width) solid var(--color-border); align-items: start; }
+    .date { font: 500 var(--text-sm)/1.3 var(--font-mono); }
+    .date span { display: block; font-weight: var(--weight-body); color: var(--color-text-muted); font-size: var(--text-xs); }
+    .dep h2 { font: var(--weight-display) var(--text-md)/1.2 var(--font-display); text-transform: var(--case-display); letter-spacing: var(--tracking-display); margin: 0; }
+    .dep h2 small { display: block; font: 500 var(--text-xs)/1.4 var(--font-mono); text-transform: none; letter-spacing: 0; color: var(--color-text-muted); margin-top: 2px; }
+    .dep .sub { font-size: var(--text-xs); color: var(--color-text-muted); margin: 2px 0 0; line-height: 1.4; }
+    .price { text-align: right; }
+    .price b { display: block; font: var(--weight-display) var(--text-md)/1.2 var(--font-display); }
+    .price span { font-size: var(--text-xs); color: var(--color-text-muted); }
+    .status { grid-column: 2 / 4; font: 600 var(--text-xs)/1.4 var(--font-mono); text-transform: uppercase; }
+    .status.ok { color: var(--color-positive); }
+    .status.late { color: var(--color-negative); }
+
+    .facts { grid-column: 1 / 4; margin-top: var(--space-3); }
+    .timetable p { display: flex; justify-content: space-between; gap: var(--space-3); padding: var(--space-2) 0; border-bottom: var(--border-width) solid var(--color-border); font-size: var(--text-sm); margin: 0; }
+    .timetable p span { color: var(--color-text-muted); }
+    .timetable b { font-family: var(--font-mono); font-weight: 600; text-align: right; }
+    .grant { font-size: var(--text-sm); margin: var(--space-3) 0 0; line-height: 1.4; }
+    .grant.yes { color: var(--color-positive); }
+    .grant.no { color: var(--color-negative); }
+    .grant b { font-family: var(--font-mono); font-weight: 700; }
+    .delivery { font-size: var(--text-xs); color: var(--color-text-muted); margin: var(--space-2) 0 0; line-height: 1.5; }
+    .row-actions { grid-column: 1 / 4; display: flex; gap: var(--space-2); margin-top: var(--space-3); }
+    .btn { flex: 1; min-height: 48px; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-surface); color: var(--color-text); font: 700 var(--text-xs)/1.2 var(--font-mono); text-transform: uppercase; letter-spacing: 0.05em; cursor: pointer; text-align: center; text-decoration: none; display: flex; align-items: center; justify-content: center; padding: var(--space-2); }
+    .btn.primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-text); }
+    .btn.on { background: var(--color-accent-soft); border-color: var(--color-accent); color: var(--color-text); }
+
+    /* Compare bar */
+    .compare-bar { position: static; margin-top: var(--space-5); background: var(--color-surface-2); border-top: 2px solid var(--color-text); padding: var(--space-3) var(--space-4); display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); }
+    .compare-bar p { margin: 0; font: 600 var(--text-sm)/1.4 var(--font-mono); text-transform: uppercase; }
+    .compare-bar p span { display: block; font-weight: var(--weight-body); font-size: var(--text-xs); color: var(--color-text-muted); text-transform: none; }
+    .compare-bar .btn { flex: 0 0 auto; min-width: 150px; }
+
+    .filter-panel, .week-panel { display: none; }
+
+    @media (min-width: 900px) {
+      .wrap { padding: var(--space-5) var(--space-6); }
+      .topbar { align-items: center; }
+      .topnav { display: flex; gap: var(--space-5); font: 600 var(--text-sm)/1.4 var(--font-mono); text-transform: uppercase; }
+      .topnav a { text-decoration: none; color: var(--color-text-muted); padding-bottom: 4px; }
+      .topnav a.on { color: var(--color-text); border-bottom: 2px solid var(--color-accent); }
+      .layout { display: grid; grid-template-columns: 220px 1fr 240px; gap: var(--space-6); align-items: start; margin-top: var(--space-5); }
+      .filter-panel, .week-panel { display: block; background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-sm); padding: var(--space-4); }
+      .filter-panel h3, .week-panel h3 { font: var(--weight-display) var(--text-sm)/1.2 var(--font-display); text-transform: var(--case-display); margin: 0 0 var(--space-3); }
+      .filter-panel label { display: block; font: 500 var(--text-xs)/1.4 var(--font-mono); text-transform: uppercase; color: var(--color-text-muted); margin-top: var(--space-3); }
+      .filter-panel select { width: 100%; margin-top: 4px; background: var(--color-surface-2); color: var(--color-text); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-sm); padding: 8px; font: 500 var(--text-sm)/1.4 var(--font-mono); }
+      .filter-panel .btn { width: 100%; margin-top: var(--space-4); }
+      .week-panel p { font-size: var(--text-sm); margin: 0 0 var(--space-2); color: var(--color-text-muted); line-height: 1.5; }
+      .week-panel .timetable p { color: var(--color-text); }
+      .week-panel .timetable p span { color: var(--color-text-muted); }
+      h1 { margin-top: 0; }
+      .board { display: block; }
+      .dep { grid-template-columns: 90px 1fr auto; background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-sm); padding: var(--space-4); margin-top: var(--space-4); }
+      .dep .date { display: block; }
+      .dep .date span { display: block; }
+      .dep h2 { margin-top: 0; }
+      .dep .price { text-align: right; margin-top: 0; }
+      .dep .price b { display: block; margin-right: 0; }
+      .dep .status { display: block; margin-top: 0; }
+      .dep .facts { margin-top: var(--space-3); }
+      .compare-bar { grid-column: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <p class="brand">All In<span>.</span></p>
+      <nav class="topnav" aria-label="Main">
+        <a href="browse.html" class="on">Browse</a>
+        <a href="browse.html">Compare</a>
+        <a href="browse.html">How it works</a>
+        <a href="browse.html">Charging</a>
+        <a href="browse.html">Help</a>
+      </nav>
+      <p class="clock"><b>20:10</b>Mon 7 Dec · Departures</p>
+    </header>
+
+    <h1>Every car, priced with everything on it.</h1>
+    <p class="subtitle">Range in winter, charging time, monthly and cash, grant, delivery. No second screen.</p>
+
+    <div class="layout">
+      <aside class="filter-panel" aria-label="Filters">
+        <h3>Filter departures</h3>
+        <label for="f-price">Price</label>
+        <select id="f-price"><option>Any price</option><option>Under £30k</option></select>
+        <label for="f-monthly">Monthly budget</label>
+        <select id="f-monthly"><option>Any monthly</option><option>Under £300</option><option>Under £400</option></select>
+        <label for="f-range">Range</label>
+        <select id="f-range"><option>Any range</option><option>300+ miles</option></select>
+        <label for="f-make">Make</label>
+        <select id="f-make"><option>All makes</option><option>Alder</option><option>Kestrel</option><option>Fernway</option></select>
+        <label for="f-grant">Grant</label>
+        <select id="f-grant"><option>Any</option><option>Grant applies</option></select>
+        <label for="f-delivery">Delivery by date</label>
+        <select id="f-delivery"><option>Any date</option><option>By 16 December</option></select>
+        <button class="btn primary" type="button">Search · 3 cars match</button>
+      </aside>
+
+      <main>
+        <div class="board-head"><span>Arrives</span><span>Car</span><span>From</span></div>
+        <div class="filters" role="group" aria-label="Filters">
+          <span class="chip on">All cars</span>
+          <span class="chip">Under £30k</span>
+          <span class="chip">300+ miles</span>
+          <span class="chip">Grant applies</span>
+          <span class="chip">Monthly</span>
+        </div>
+        <p class="sort"><b>3 cars match</b> · sorted by monthly cost, low first</p>
+
+        <div class="board">
+          <article class="dep">
+            <div class="date">19 Dec<span>Sat · 12 days</span></div>
+            <div class="car">
+              <h2>Alder E1<small>Hatchback · glacier white</small></h2>
+              <p class="sub">214 miles WLTP · 72 kW · Grant: yes, £3,750 off</p>
+            </div>
+            <div class="price"><b>£289 / mo</b><span>£24,500</span></div>
+            <div class="status ok">On time · 3 in stock</div>
+            <div class="facts">
+              <div class="timetable">
+                <p><span>Range, WLTP</span><b>214 miles</b></p>
+                <p><span>Range, winter</span><b>about 178 miles</b></p>
+                <p><span>Charge, 10 to 80%</span><b>28 min · 72 kW</b></p>
+                <p><span>Full charge at home</span><b>£9.40 · 5p a mile</b></p>
+                <p><span>Finance</span><b>6.9% APR · 48 months · £3,000 deposit</b></p>
+              </div>
+              <p class="grant yes">Grant: yes, £3,750 off · <b>£20,750 after grant</b></p>
+              <p class="delivery">Delivered to your door in 12 days · free · 3-year warranty · 14-day money back</p>
+            </div>
+            <div class="row-actions">
+              <a class="btn primary" href="detail.html">See this car</a>
+              <button class="btn on" type="button">Compare ✓</button>
+            </div>
+          </article>
+
+          <article class="dep">
+            <div class="date">16 Dec<span>Wed · 9 days</span></div>
+            <div class="car">
+              <h2>Kestrel Air<small>Saloon · slate blue</small></h2>
+              <p class="sub">292 miles WLTP · 135 kW · Grant: yes, £3,750 off</p>
+            </div>
+            <div class="price"><b>£349 / mo</b><span>£31,900</span></div>
+            <div class="status ok">On time</div>
+            <div class="facts">
+              <div class="timetable">
+                <p><span>Range, WLTP</span><b>292 miles</b></p>
+                <p><span>Range, winter</span><b>about 245 miles</b></p>
+                <p><span>Charge, 10 to 80%</span><b>18 min · 135 kW</b></p>
+                <p><span>Full charge at home</span><b>£11.20 · 5p a mile</b></p>
+                <p><span>Finance</span><b>6.9% APR · 48 months · £3,000 deposit</b></p>
+              </div>
+              <p class="grant yes">Grant: yes, £3,750 off · <b>£28,150 after grant</b></p>
+              <p class="delivery">Delivered to your door in 9 days · free · 3-year warranty · 14-day money back</p>
+            </div>
+            <div class="row-actions">
+              <a class="btn primary" href="detail.html">See this car</a>
+              <button class="btn on" type="button">Compare ✓</button>
+            </div>
+          </article>
+
+          <article class="dep">
+            <div class="date">21 Dec<span>Mon · 14 days</span></div>
+            <div class="car">
+              <h2>Fernway Grand<small>SUV · forest green</small></h2>
+              <p class="sub">355 miles WLTP · 150 kW · Grant: no, above the £37,000 cap</p>
+            </div>
+            <div class="price"><b>£459 / mo</b><span>£42,500</span></div>
+            <div class="status ok">On time</div>
+            <div class="facts">
+              <div class="timetable">
+                <p><span>Range, WLTP</span><b>355 miles</b></p>
+                <p><span>Range, winter</span><b>about 300 miles</b></p>
+                <p><span>Charge, 10 to 80%</span><b>22 min · 150 kW</b></p>
+                <p><span>Full charge at home</span><b>£13.80 · 5p a mile</b></p>
+                <p><span>Finance</span><b>6.9% APR · 48 months · £3,000 deposit</b></p>
+              </div>
+              <p class="grant no">Grant: no, this car is above the £37,000 cap</p>
+              <p class="delivery">Delivered to your door in 14 days · free · 3-year warranty · 14-day money back</p>
+            </div>
+            <div class="row-actions">
+              <a class="btn primary" href="detail.html">See this car</a>
+              <button class="btn" type="button">Compare</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="compare-bar">
+          <p>Compare 2 cars<span>Alder E1 · Kestrel Air</span></p>
+          <button class="btn primary" type="button">Compare 2 cars</button>
+        </div>
+      </main>
+
+      <aside class="week-panel" aria-label="Your week">
+        <h3>Your week: 180 miles</h3>
+        <p>What 180 miles a week costs to charge at home, at 5p a mile.</p>
+        <div class="timetable">
+          <p><span>Alder E1</span><b>£9.00 / week</b></p>
+          <p><span>Kestrel Air</span><b>£9.00 / week</b></p>
+          <p><span>Fernway Grand</span><b>£9.00 / week</b></p>
+        </div>
+        <p>Every car here costs 5p a mile at home. The difference is range, not running cost.</p>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>
